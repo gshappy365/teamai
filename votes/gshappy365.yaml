@@ -29,14 +29,15 @@ votes:
     last_recalled_at: 2026-11-17T07:44:18.495Z
     recalled_session_count: 8
   本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2:
-    recalled_count: 6
+    recalled_count: 7
     upvoted_count: 0
-    last_recalled_at: 2026-10-10T07:46:31.229Z
+    last_recalled_at: 2026-11-12T08:24:03.222Z
+    recalled_session_count: 7
   kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24:
-    recalled_count: 2
+    recalled_count: 3
     upvoted_count: 0
     last_recalled_at: 2026-11-16T06:12:56.371Z
-    recalled_session_count: 2
+    recalled_session_count: 3
   git-push-网络容错:
     recalled_count: 3
     upvoted_count: 0
@@ -84,11 +85,11 @@ votes:
     last_recalled_at: 2026-11-17T07:44:26.580Z
     recalled_session_count: 2
   wigolo-mcp-map:
-    recalled_count: 6
+    recalled_count: 7
     upvoted_count: 1
     last_recalled_at: 2026-11-17T07:44:26.580Z
     last_upvoted_at: 2026-11-16T06:13:42.709Z
-    recalled_session_count: 7
+    recalled_session_count: 8
   setup-matt-pocock-skills:
     recalled_count: 1
     upvoted_count: 0
@@ -158,3 +159,4 @@ deliveredSyncIds:
   - 941a5af8-5109-46e8-8734-c001ac06e972
   - f5f8aa41-ae60-43e5-ac76-625133e1ffb7
   - 83035809-b437-4b15-b8f9-417cd10768f8
+  - 1db1450b-af56-4e8c-8fd4-e273b9dbd4a6
