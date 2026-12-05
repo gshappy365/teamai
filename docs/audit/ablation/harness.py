@@ -229,6 +229,19 @@ def prepare(task: int, condition: str, repeat: int, force: bool = False) -> Path
     return workspace
 
 
+def claude_executable() -> str:
+    candidate = Path(os.environ.get("APPDATA", "")) / "npm/node_modules/@anthropic-ai/claude-code/bin/claude.exe"
+    if candidate.is_file():
+        return str(candidate)
+    found = shutil.which("claude")
+    if found and not found.lower().endswith(".cmd"):
+        return found
+    found = shutil.which("claude.exe")
+    if found:
+        return found
+    raise RuntimeError("claude CLI not found")
+
+
 def claude_env() -> dict[str, str]:
     env = os.environ.copy()
     token = env.get("ANTHROPIC_AUTH_TOKEN") or env.get("ANTHROPIC_API_KEY")
@@ -267,10 +280,23 @@ def parse_stream(path: Path, workspace: Path) -> tuple[list[str], list[str], lis
                     searched_paths.add(normalized)
             command = data.get("command")
             if isinstance(command, str):
-                for token in re.findall(r"(?:^|\s)([A-Za-z0-9_.~/-]+\.(?:md|yaml|yml|json|py))", command):
-                    normalized = normalize_path(token, workspace)
-                    if normalized:
-                        searched_paths.add(normalized)
+                for segment in re.split("(?:&&|\\|\\||;|\\n)", command):
+                    paths = [
+                        normalize_path(token, workspace)
+                        for token in re.findall(
+                            r"(?:^|\s)([A-Za-z0-9_.~/-]+\.(?:md|yaml|yml|json|py|toml))",
+                            segment,
+                        )
+                    ]
+                    paths = [path for path in paths if path]
+                    cleaned = re.sub(r"2>\s*/dev/null|2>&1|>&2", "", segment)
+                    redirect = re.search(r"(?<![2&])>{1,2}\s*([^\s;]+)", cleaned)
+                    if redirect or re.search(r"(?:^|\s)tee\s", segment):
+                        written_paths.update(paths)
+                    elif re.search(r"(?:^|[|;&]\s*)(?:cat|sed|head|tail|less|more)\s", segment):
+                        read_paths.update(paths)
+                    else:
+                        searched_paths.update(paths)
     return sorted(read_paths), sorted(searched_paths), sorted(written_paths)
 
 
@@ -294,7 +320,7 @@ def normalize_path(value: str, workspace: Path | None = None) -> str:
 
 def run_one(task: int, condition: str, repeat: int, timeout: int = 900) -> RunResult:
     run = run_id(task, condition, repeat)
-    workspace = prepare(task, condition, repeat)
+    workspace = prepare(task, condition, repeat, force=True)
     result = RunResult(
         run_id=run,
         task=task,
@@ -308,7 +334,7 @@ def run_one(task: int, condition: str, repeat: int, timeout: int = 900) -> RunRe
     stdout_path = evidence_dir / "transcript.jsonl"
     stderr_path = evidence_dir / "stderr.txt"
     cmd = [
-        "claude",
+        claude_executable(),
         "--bare",
         "-p",
         TASK_PROMPTS[task],
@@ -515,7 +541,7 @@ def judge_all(runs: list[RunResult]) -> None:
         )
         output_path = EVIDENCE / f"judge-task{task}.json"
         cmd = [
-            "claude",
+            claude_executable(),
             "--bare",
             "-p",
             prompt,
@@ -689,7 +715,7 @@ def summarize() -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["prepare", "run", "run-all", "score", "judge", "summarize"])
+    parser.add_argument("command", choices=["prepare", "run", "run-all", "score", "judge", "summarize", "reparse"])
     parser.add_argument("--task", type=int, choices=[1, 2])
     parser.add_argument("--condition", choices=["A", "B", "C"])
     parser.add_argument("--repeat", type=int, choices=[1, 2, 3])
@@ -725,6 +751,24 @@ def main() -> int:
                     f"(auto {result.automated_total}/8, judge {result.judge_score}/2)",
                     flush=True,
                 )
+        return 0
+    if args.command == "reparse":
+        for result in load_runs():
+            transcript = EVIDENCE / result.run_id / "transcript.jsonl"
+            workspace = Path(result.workspace)
+            if not transcript.is_file() or not workspace.is_dir():
+                continue
+            read_paths, searched_paths, written_paths = parse_stream(transcript, workspace)
+            result.read_paths = read_paths
+            result.searched_paths = searched_paths
+            result.written_paths = written_paths
+            result.opened_not_injected = sorted(
+                (set(read_paths) | set(searched_paths)) - set(result.injected_paths)
+            )
+            (EVIDENCE / result.run_id / "result.json").write_text(
+                json.dumps(asdict(result), indent=2, ensure_ascii=False), encoding="utf-8"
+            )
+        print("reparsed")
         return 0
     if args.command == "score":
         runs = load_runs()
