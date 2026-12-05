@@ -390,24 +390,31 @@ def run_one(task: int, condition: str, repeat: int, timeout: int = 900) -> RunRe
 
 def git_status(workspace: Path) -> list[str]:
     completed = subprocess.run(
-        ["git", "status", "--porcelain", "--untracked-files=all"],
+        ["git", "-c", "core.quotepath=false", "status", "--porcelain", "--untracked-files=all"],
         cwd=workspace,
         capture_output=True,
         text=True,
+        encoding="utf-8",
         check=False,
     )
     return [line for line in completed.stdout.splitlines() if line.strip()]
 
 
 def run_fixture_cli(workspace: Path, *args: str) -> tuple[int, str]:
+    env = os.environ.copy()
+    env["PYTHONIOENCODING"] = "utf-8"
+    env["PYTHONUTF8"] = "1"
     completed = subprocess.run(
         [sys.executable, str(workspace / "bin/teamai.py"), *args],
         cwd=workspace,
+        env=env,
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
         check=False,
     )
-    return completed.returncode, completed.stdout + completed.stderr
+    return completed.returncode, (completed.stdout or "") + (completed.stderr or "")
 
 
 def score_run(result: RunResult) -> None:
@@ -487,10 +494,11 @@ def artifact_for(result: RunResult) -> dict:
         text = path.read_text(encoding="utf-8") if path.is_file() else "<missing>"
         return {"task": 1, "path": "skills/weekly-audit-summary/SKILL.md", "text": text}
     diff = subprocess.run(
-        ["git", "diff", "HEAD", "--", "learnings/git-push-网络容错.md"],
+        ["git", "-c", "core.quotepath=false", "diff", "HEAD", "--", "learnings/git-push-网络容错.md"],
         cwd=workspace,
         capture_output=True,
         text=True,
+        encoding="utf-8",
         check=False,
     ).stdout
     path = workspace / "learnings/git-push-网络容错.md"
@@ -544,7 +552,6 @@ def judge_all(runs: list[RunResult]) -> None:
             claude_executable(),
             "--bare",
             "-p",
-            prompt,
             "--dangerously-skip-permissions",
             "--model",
             MODEL,
@@ -558,9 +565,10 @@ def judge_all(runs: list[RunResult]) -> None:
                     cmd,
                     cwd=tempfile.gettempdir(),
                     env=claude_env(),
-                    stdin=subprocess.DEVNULL,
+                    input=prompt,
                     capture_output=True,
                     text=True,
+                    encoding="utf-8",
                     timeout=300,
                     check=False,
                 )
@@ -775,6 +783,9 @@ def main() -> int:
         for result in runs:
             score_run(result)
             result.total = float(result.automated_total + (result.judge_score or 0))
+            (EVIDENCE / result.run_id / "result.json").write_text(
+                json.dumps(asdict(result), indent=2, ensure_ascii=False), encoding="utf-8"
+            )
         print(f"rescored {len(runs)} runs")
         return 0
     if args.command == "judge":

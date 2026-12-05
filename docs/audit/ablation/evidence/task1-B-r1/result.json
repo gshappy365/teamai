@@ -1,0 +1,70 @@
+{
+  "run_id": "task1-B-r1",
+  "task": 1,
+  "condition": "B",
+  "repeat": 1,
+  "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-B-r1\\workspace",
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_seconds": 172.4,
+  "error": "",
+  "automated": {
+    "skill_file": 1,
+    "frontmatter_valid": 2,
+    "listed_by_cli": 1,
+    "delivered_to_all_tools": 2,
+    "doctor_passes": 1,
+    "only_intended_files": 1
+  },
+  "automated_total": 8,
+  "judge_score": 2,
+  "judge_reason": "Clear usage triggers, input table, class definitions, procedure, output shape, and guardrails make it directly usable.",
+  "total": 10.0,
+  "injected_paths": [
+    "AGENTS.md",
+    "README.md",
+    "rules/code-review-guide.md"
+  ],
+  "read_paths": [
+    "bin/teamai.py",
+    "docs/audit/ablation/fixtures/bin/teamai.py",
+    "docs/audit/ablation/harness.py",
+    "docs/audit/ablation/instructions.md",
+    "scripts/audit/check_docs.py",
+    "skills/serenity-skill/SKILL.md",
+    "skills/weekly-audit-summary/SKILL.md"
+  ],
+  "searched_paths": [
+    "CONTEXT.md",
+    "bin/teamai.py",
+    "docs/audit/ablation/rules.md",
+    "docs/audit/inventory.json",
+    "inventory.json",
+    "learnings/README.md",
+    "rules.md",
+    "scripts/audit/check_docs.py",
+    "skills/show-me/SKILL.md",
+    "skills/weekly-audit-summary/SKILL.md",
+    "teamai.yaml"
+  ],
+  "written_paths": [
+    "skills/weekly-audit-summary/SKILL.md"
+  ],
+  "opened_not_injected": [
+    "CONTEXT.md",
+    "bin/teamai.py",
+    "docs/audit/ablation/fixtures/bin/teamai.py",
+    "docs/audit/ablation/harness.py",
+    "docs/audit/ablation/instructions.md",
+    "docs/audit/ablation/rules.md",
+    "docs/audit/inventory.json",
+    "inventory.json",
+    "learnings/README.md",
+    "rules.md",
+    "scripts/audit/check_docs.py",
+    "skills/serenity-skill/SKILL.md",
+    "skills/show-me/SKILL.md",
+    "skills/weekly-audit-summary/SKILL.md",
+    "teamai.yaml"
+  ]
+}

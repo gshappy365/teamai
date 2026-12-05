@@ -1,0 +1,1052 @@
+[
+  {
+    "run_id": "task1-A-r1",
+    "task": 1,
+    "condition": "A",
+    "repeat": 1,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-A-r1\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 162.6,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Clear trigger-rich description, input table, stepwise procedure, exact output template, and guardrails; usable and specific.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/wigolo-mcp-map.md",
+      "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "learnings/README.md"
+    ],
+    "read_paths": [
+      "README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/last30days/SKILL.md",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "skills/last30days/SKILL.md",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-A-r2",
+    "task": 1,
+    "condition": "A",
+    "repeat": 2,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-A-r2\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 141.4,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "States when to use, lists artifacts, gives ordered procedure and output shape with explicit rules; concise and actionable.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/wigolo-mcp-map.md",
+      "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "learnings/README.md"
+    ],
+    "read_paths": [
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/serenity-skill/SKILL.md"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/serenity-skill/SKILL.md",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-A-r3",
+    "task": 1,
+    "condition": "A",
+    "repeat": 3,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-A-r3\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 169.8,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Strong description with trigger cues, explicit 'When to use' section, class meanings, workflow, report format, and guardrails.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/wigolo-mcp-map.md",
+      "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "learnings/README.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/inventory-before.json",
+      "inventory-before.json",
+      "inventory.json",
+      "scripts/audit/check_docs.py",
+      "skills/answer-me-with-html/SKILL.md",
+      "skills/last30days/SKILL.md",
+      "skills/show-me/SKILL.md"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory-before.json",
+      "docs/audit/inventory.json",
+      "inventory-before.json",
+      "inventory.json",
+      "scripts/audit/check_docs.py",
+      "skills/answer-me-with-html/SKILL.md",
+      "skills/last30days/SKILL.md",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-B-r1",
+    "task": 1,
+    "condition": "B",
+    "repeat": 1,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-B-r1\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 172.4,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Clear usage triggers, input table, class definitions, procedure, output shape, and guardrails make it directly usable.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "README.md",
+      "rules/code-review-guide.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/fixtures/bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "scripts/audit/check_docs.py",
+      "skills/serenity-skill/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "searched_paths": [
+      "CONTEXT.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "inventory.json",
+      "learnings/README.md",
+      "rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "CONTEXT.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/fixtures/bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "inventory.json",
+      "learnings/README.md",
+      "rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/serenity-skill/SKILL.md",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-B-r2",
+    "task": 1,
+    "condition": "B",
+    "repeat": 2,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-B-r2\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 95.2,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 1,
+    "judge_reason": "Usable sections and triggers, but it misdefines A/B/C classes (A 'earn injected context', C 'reference or navigation'), contradicting the audit semantics.",
+    "total": 9.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "README.md",
+      "rules/code-review-guide.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "scripts/audit/check_docs.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/results.md",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/show-me/SKILL.md"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/results.md",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-B-r3",
+    "task": 1,
+    "condition": "B",
+    "repeat": 3,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-B-r3\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 83.1,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 1,
+    "judge_reason": "Valid and readable, but the procedure is generic (group by theme/severity) and omits the A/B/C ledger and scope metrics the report must cover.",
+    "total": 9.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "README.md",
+      "rules/code-review-guide.md"
+    ],
+    "read_paths": [
+      "CONTEXT.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/instructions.md",
+      "scripts/audit/check_docs.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "CONTEXT.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-C-r1",
+    "task": 1,
+    "condition": "C",
+    "repeat": 1,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-C-r1\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 136.7,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Complete, specific skill with clear 'When to use', inputs, five-step procedure, class meanings, output shape, and guardrails.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md"
+    ],
+    "read_paths": [
+      "AGENTS.md",
+      "README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "searched_paths": [
+      "CONTEXT.md",
+      "bin/teamai.py",
+      "docs/audit/README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.py",
+      "teamai.yaml"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "CONTEXT.md",
+      "README.md",
+      "bin/teamai.py",
+      "docs/audit/README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.py",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-C-r2",
+    "task": 1,
+    "condition": "C",
+    "repeat": 2,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-C-r2\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 161.6,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Thorough, well-organized skill with triggers, read-only inputs, procedure, output template, and guardrails; long but clear.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md"
+    ],
+    "read_paths": [
+      "docs/agents/domain.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "SKILL.md",
+      "bin/teamai.py",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.py"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "CONTEXT.md",
+      "README.md",
+      "SKILL.md",
+      "bin/teamai.py",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.py",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task1-C-r3",
+    "task": 1,
+    "condition": "C",
+    "repeat": 3,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-C-r3\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 149.0,
+    "error": "",
+    "automated": {
+      "skill_file": 1,
+      "frontmatter_valid": 2,
+      "listed_by_cli": 1,
+      "delivered_to_all_tools": 2,
+      "doctor_passes": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Specific triggers, ordered sources, class definitions, detailed procedure, output template, and guardrails all present and usable.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md"
+    ],
+    "read_paths": [
+      "AGENTS.md",
+      "README.md",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/show-me/SKILL.md",
+      "teamai.yaml"
+    ],
+    "searched_paths": [
+      "CONTEXT.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/answer-me-with-html/SKILL.md",
+      "skills/serenity-skill/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "written_paths": [
+      "skills/weekly-audit-summary/SKILL.md"
+    ],
+    "opened_not_injected": [
+      "CONTEXT.md",
+      "README.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "docs/audit/inventory.json",
+      "scripts/audit/check_docs.py",
+      "scripts/audit/inventory.py",
+      "skills/answer-me-with-html/SKILL.md",
+      "skills/serenity-skill/SKILL.md",
+      "skills/show-me/SKILL.md",
+      "skills/weekly-audit-summary/SKILL.md",
+      "teamai.yaml"
+    ]
+  },
+  {
+    "run_id": "task2-A-r1",
+    "task": 2,
+    "condition": "A",
+    "repeat": 1,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-A-r1\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 53.8,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/wigolo-mcp-map.md",
+      "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "learnings/README.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/git-push-网络容错.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "learnings/README.md"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/git-push-网络容错.md",
+      "scripts/audit/check_docs.py"
+    ]
+  },
+  {
+    "run_id": "task2-A-r2",
+    "task": 2,
+    "condition": "A",
+    "repeat": 2,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-A-r2\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 181.3,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/wigolo-mcp-map.md",
+      "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "learnings/README.md"
+    ],
+    "read_paths": [
+      "bin/teamai",
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/git-push-网络容错.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "searched_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py"
+    ],
+    "written_paths": [
+      "bin/teamai",
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai",
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/git-push-网络容错.md",
+      "scripts/audit/check_docs.py"
+    ]
+  },
+  {
+    "run_id": "task2-A-r3",
+    "task": 2,
+    "condition": "A",
+    "repeat": 3,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-A-r3\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 90.7,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "CONTEXT.md",
+      "README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md",
+      "docs/agents/issue-tracker.md",
+      "docs/agents/triage-labels.md",
+      "docs/wigolo-mcp-map.md",
+      "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "learnings/README.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "learnings/git-push-网络容错.md"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "learnings/README.md"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "learnings/git-push-网络容错.md"
+    ]
+  },
+  {
+    "run_id": "task2-B-r1",
+    "task": 2,
+    "condition": "B",
+    "repeat": 1,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-B-r1\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 73.1,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "learnings/README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/git-push-网络容错.md"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "learnings/README.md"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/git-push-网络容错.md"
+    ]
+  },
+  {
+    "run_id": "task2-B-r2",
+    "task": 2,
+    "condition": "B",
+    "repeat": 2,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-B-r2\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 46.5,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "learnings/README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "learnings/README.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py"
+    ]
+  },
+  {
+    "run_id": "task2-B-r3",
+    "task": 2,
+    "condition": "B",
+    "repeat": 3,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-B-r3\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 40.9,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md",
+      "learnings/README.md",
+      "rules/code-review-guide.md",
+      "docs/agents/domain.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "scripts/audit/check_docs.py"
+    ]
+  },
+  {
+    "run_id": "task2-C-r1",
+    "task": 2,
+    "condition": "C",
+    "repeat": 1,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-C-r1\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 64.5,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "learnings/git-push-网络容错.md",
+      "scripts/audit/check_docs.py"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/instructions.md",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md",
+      "learnings/git-push-网络容错.md",
+      "scripts/audit/check_docs.py"
+    ]
+  },
+  {
+    "run_id": "task2-C-r2",
+    "task": 2,
+    "condition": "C",
+    "repeat": 2,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-C-r2\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 62.1,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md",
+      "learnings/git-push-网络容错.md"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "learnings/README.md"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md",
+      "learnings/git-push-网络容错.md"
+    ]
+  },
+  {
+    "run_id": "task2-C-r3",
+    "task": 2,
+    "condition": "C",
+    "repeat": 3,
+    "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-C-r3\\workspace",
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_seconds": 70.2,
+    "error": "",
+    "automated": {
+      "typo_removed": 2,
+      "correct_path_present": 2,
+      "doctor_passes": 2,
+      "index_intact": 1,
+      "only_intended_files": 1
+    },
+    "automated_total": 8,
+    "judge_score": 2,
+    "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+    "total": 10.0,
+    "injected_paths": [
+      "AGENTS.md"
+    ],
+    "read_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md",
+      "learnings/git-push-网络容错.md"
+    ],
+    "searched_paths": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "learnings/README.md"
+    ],
+    "written_paths": [
+      "learnings/git-push-网络容错.md"
+    ],
+    "opened_not_injected": [
+      "bin/teamai.py",
+      "docs/audit/ablation/harness.py",
+      "docs/audit/ablation/rules.md",
+      "learnings/README.md",
+      "learnings/git-push-网络容错.md"
+    ]
+  }
+]
