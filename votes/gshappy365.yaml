@@ -15,9 +15,9 @@ votes:
     last_recalled_at: 2026-11-12T07:35:04.339Z
     recalled_session_count: 4
   opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk:
-    recalled_count: 3
+    recalled_count: 4
     upvoted_count: 0
-    last_recalled_at: 2026-11-12T07:35:04.339Z
+    last_recalled_at: 2026-12-05T03:25:49.305Z
     recalled_session_count: 3
   opentag-codex-运行时缺失代理-2026-09-19-yxs0hw:
     recalled_count: 2
@@ -34,9 +34,9 @@ votes:
     last_recalled_at: 2026-11-12T08:24:03.222Z
     recalled_session_count: 7
   kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24:
-    recalled_count: 3
+    recalled_count: 6
     upvoted_count: 0
-    last_recalled_at: 2026-11-16T06:12:56.371Z
+    last_recalled_at: 2026-12-05T03:26:28.888Z
     recalled_session_count: 3
   git-push-网络容错:
     recalled_count: 3
@@ -80,14 +80,14 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-01T10:07:44.530Z
   agents/issue-tracker:
-    recalled_count: 2
+    recalled_count: 5
     upvoted_count: 0
-    last_recalled_at: 2026-11-17T07:44:26.580Z
+    last_recalled_at: 2026-12-05T03:26:28.888Z
     recalled_session_count: 2
   wigolo-mcp-map:
-    recalled_count: 7
+    recalled_count: 8
     upvoted_count: 1
-    last_recalled_at: 2026-11-17T07:44:26.580Z
+    last_recalled_at: 2026-12-05T03:25:49.305Z
     last_upvoted_at: 2026-11-16T06:13:42.709Z
     recalled_session_count: 8
   setup-matt-pocock-skills:
@@ -103,9 +103,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 6
+    recalled_count: 9
     upvoted_count: 0
-    last_recalled_at: 2026-11-17T07:44:26.580Z
+    last_recalled_at: 2026-12-05T03:26:28.888Z
     recalled_session_count: 4
   show-me:
     recalled_count: 1
@@ -150,7 +150,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - c05c86ae-3b06-4263-8090-a00dd7366476
   - c67c069f-67e9-46e5-93eb-0a1378344017
   - 7f79e1cc-fe2e-418c-9069-3e8dd7cc72c1
   - 66726a55-7e47-4c18-9a44-1a21b85ca7c5
@@ -160,3 +159,4 @@ deliveredSyncIds:
   - f5f8aa41-ae60-43e5-ac76-625133e1ffb7
   - 83035809-b437-4b15-b8f9-417cd10768f8
   - 1db1450b-af56-4e8c-8fd4-e273b9dbd4a6
+  - 48dd8fe8-78f6-4bc0-b583-993720d471b5
