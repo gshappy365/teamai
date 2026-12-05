@@ -22,7 +22,6 @@
 | `opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md` | WSL Codex 代理继承与离线 |
 | `opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md` | agent provider failed 全链排障 |
 | `opentag-飞书不回复排障.md` | 飞书不回复 |
-| `teamai-contribute-网络失败后的重试处理-2026-09-15-s86iph.md` | contribute 网络失败重试 |
 | `wsl-daemon故障速查.md` | WSL daemon 故障速查 |
 
 ### 操作指南
@@ -38,7 +37,6 @@
 | 文件 | 主题 |
 |---|---|
 | `session-notes-2026-09-15-832k48.md` | 会话笔记 |
-| `使用-teamai-将-session-经验沉淀为团队知识-2026-09-15-67oo4n.md` | session 经验沉淀为团队知识 |
 
 ## 维护
 

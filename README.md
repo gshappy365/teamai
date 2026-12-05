@@ -1,29 +1,39 @@
 # teamai
 
-Shared TeamAI resources for the team: agent skills, team knowledge, operating notes, and configuration. This repository contains guidance and shared resources; it is not an application source tree or runtime.
+Shared TeamAI resources for the team: agent skills, team knowledge, operating notes, and configuration. This repository is not an application source tree or runtime.
 
 ## Repository contents
 
-- `docs/` — agent-facing domain, issue-tracker, and triage guidance.
-- `env/` — currently a placeholder directory (`.gitkeep` only).
+- `docs/` — agent-facing domain, issue-tracker, and triage guidance, plus audits and ADRs.
+- `env/` — team environment-variable declarations; no secrets.
 - `learnings/` — accumulated troubleshooting notes, how-to guides, and operational lessons.
 - `mcp/` — MCP server configuration.
 - `members/` — team member metadata.
-- `rules/` — currently a placeholder directory (`.gitkeep` only).
+- `rules/` — rules injected into every session of the tools that receive them.
+- `scripts/` — repository checks (`scripts/audit/check_docs.py`).
 - `sessions/` — dated team and member session notes.
 - `skills/` — skill instructions and their supporting files.
 - `stats/` — member skill-usage and activity statistics.
 
-At the repository root, `AGENTS.md` provides agent guidance and `teamai.yaml` identifies the team and shared-resource configuration.
+At the root, `AGENTS.md` provides agent guidance and `teamai.yaml` identifies the team and shared-resource configuration. `docs/agents/triage-labels.json` is the machine-readable label mapping; the Markdown table mirrors it.
+
+## Verification
+
+```bash
+python -m pip install pyyaml
+python scripts/audit/check_docs.py --strict
+```
+
+The same command runs in `.github/workflows/docs-audit.yml`. On a machine where teamai is installed, add `--doctor` to also confirm that resources are still delivered.
 
 ## Local AI tools (user scope)
 
-`teamai-cli` (v0.30+) merges `toolPaths` in `teamai.yaml` per tool over its built-in defaults rather than replacing the full table, so excluding built-in agents is configured per machine in `~/.teamai/config.yaml` (`disabledAgents`).
+`teamai-cli` merges `toolPaths` per tool with its built-in defaults; the per-machine exclusion mechanism is `disabledAgents` in `~/.teamai/config.yaml`. The rationale is in the comment in `teamai.yaml`.
 
 - **Recommended active agents:** `claude`, `codex`, `pi`, `dsh`, `agy`
 - **Excluded agents:** `zcode`, `hermes`, `opencode`, `cursor`
 
-On a new machine, initialize only the active agents:
+Initialize only the active agents:
 
 ```bash
 teamai init https://github.com/gshappy365/teamai.git --scope user --agent claude,codex,pi,dsh,agy

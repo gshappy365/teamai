@@ -55,7 +55,3 @@ _Avoid_: 检查、诊断（命令名用 doctor）
 **Team repo**:
 本仓库：团队 AI 资源的唯一远端来源。
 _Avoid_: repository、codebase
-
-**Junction**:
-历史手动部署时代用于分发 skill 的目录符号链接；官方 CLI 接管后仅保留在历史文档中。
-_Avoid_: symlink（Windows 上实际是 junction，避免混用术语）

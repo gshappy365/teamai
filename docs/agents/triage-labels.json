@@ -1,0 +1,15 @@
+{
+  "source": "https://github.com/gshappy365/teamai/labels",
+  "rule": "Every triaged issue has exactly one category label and one state label.",
+  "categories": [
+    { "role": "bug", "label": "bug", "meaning": "Something is broken or not working." },
+    { "role": "enhancement", "label": "enhancement", "meaning": "A new feature or improvement." }
+  ],
+  "states": [
+    { "role": "needs-triage", "label": "needs-triage", "meaning": "A maintainer needs to evaluate this issue." },
+    { "role": "needs-info", "label": "needs-info", "meaning": "Waiting on the reporter to provide more information." },
+    { "role": "ready-for-agent", "label": "ready-for-agent", "meaning": "Fully specified and ready for an agent." },
+    { "role": "ready-for-human", "label": "ready-for-human", "meaning": "Requires human implementation." },
+    { "role": "wontfix", "label": "wontfix", "meaning": "Will not be actioned." }
+  ]
+}

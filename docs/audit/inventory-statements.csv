@@ -1,0 +1,377 @@
+file,kind,line,class,reason,statement
+AGENTS.md,entry,5,C,navigation or historical context; the check is not triggered by this sentence,Issues and specs for this repo live as GitHub Issues; use the `gh` CLI.
+AGENTS.md,entry,5,C,navigation or historical context; the check is not triggered by this sentence,See `docs/agents/issue-tracker.md`.
+AGENTS.md,entry,9,C,navigation or historical context; the check is not triggered by this sentence,Use the five canonical triage labels configured for this repo.
+AGENTS.md,entry,9,C,navigation or historical context; the check is not triggered by this sentence,See `docs/agents/triage-labels.md`.
+AGENTS.md,entry,13,C,navigation or historical context; the check is not triggered by this sentence,single-context.
+AGENTS.md,entry,13,C,navigation or historical context; the check is not triggered by this sentence,See `docs/agents/domain.md`.
+CONTEXT.md,entry,3,C,navigation or historical context; the check is not triggered by this sentence,本仓库承载团队的 AI 协作资源：可复用技能、强制规则、经验知识与工具配置。它由 teamai-cli 分发到各 AI 工具，本身不是应用代码树。
+CONTEXT.md,entry,7,C,navigation or historical context; the check is not triggered by this sentence,**Skill**:
+CONTEXT.md,entry,8,C,navigation or historical context; the check is not triggered by this sentence,一个可被 AI 工具自动发现的指令单元：目录内含 `SKILL.md`，frontmatter 带 `name` 与 `description`，使模型能按需调用。
+CONTEXT.md,entry,9,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: command、tool、插件
+CONTEXT.md,entry,11,C,navigation or historical context; the check is not triggered by this sentence,**Rule**:
+CONTEXT.md,entry,12,C,navigation or historical context; the check is not triggered by this sentence,团队约定，随会话强制注入 AI 工具（`rules/<name>.md`）。
+CONTEXT.md,entry,13,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 规范、指南文件（特指非强制类文档时用 docs）
+CONTEXT.md,entry,15,C,navigation or historical context; the check is not triggered by this sentence,**Learning**:
+CONTEXT.md,entry,16,C,navigation or historical context; the check is not triggered by this sentence,从真实会话沉淀的经验笔记（排障、操作指南、教训），经 `teamai contribute` 提交到 learnings 目录或 teamai-learnings 分支。
+CONTEXT.md,entry,17,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: note、日记、随笔
+CONTEXT.md,entry,19,C,navigation or historical context; the check is not triggered by this sentence,**ADR**:
+CONTEXT.md,entry,20,C,navigation or historical context; the check is not triggered by this sentence,"记录""难逆转、缺上下文会惊讶、有真实权衡""的决策的文档（`docs/adr/NNNN-slug.md`）。"
+CONTEXT.md,entry,21,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 决定、决策备忘
+CONTEXT.md,entry,23,C,navigation or historical context; the check is not triggered by this sentence,**MCP server**:
+CONTEXT.md,entry,24,C,navigation or historical context; the check is not triggered by this sentence,在 `mcp/mcp.yaml` 声明、由 teamai pull 注入各工具配置的模型上下文协议服务器。
+CONTEXT.md,entry,25,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 插件、连接器
+CONTEXT.md,entry,27,C,navigation or historical context; the check is not triggered by this sentence,**Source**:
+CONTEXT.md,entry,28,C,navigation or historical context; the check is not triggered by this sentence,外部公开 skill 订阅源（`teamai.yaml` 的 `sources` 列表），订阅方的 skills 经 pull 自动同步。
+CONTEXT.md,entry,29,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 上游、外部仓库（特指 skill 订阅时用 source）
+CONTEXT.md,entry,31,C,navigation or historical context; the check is not triggered by this sentence,**Scope**:
+CONTEXT.md,entry,32,C,navigation or historical context; the check is not triggered by this sentence,安装范围。user scope 将资源安装到用户主目录（本机全局）；project scope 安装到项目目录。
+CONTEXT.md,entry,33,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 模式、级别
+CONTEXT.md,entry,35,C,navigation or historical context; the check is not triggered by this sentence,**Pull**:
+CONTEXT.md,entry,36,C,navigation or historical context; the check is not triggered by this sentence,将团队仓库的最新资源拉取并注入本机各 AI 工具。
+CONTEXT.md,entry,37,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 同步、更新（特指 teamai pull 动作用 pull）
+CONTEXT.md,entry,39,C,navigation or historical context; the check is not triggered by this sentence,**Push**:
+CONTEXT.md,entry,40,C,navigation or historical context; the check is not triggered by this sentence,将本机对团队资源的贡献推回仓库（经 PR/MR）。
+CONTEXT.md,entry,41,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 提交、上传
+CONTEXT.md,entry,43,C,navigation or historical context; the check is not triggered by this sentence,**Contribute**:
+CONTEXT.md,entry,44,C,navigation or historical context; the check is not triggered by this sentence,将 session 经验沉淀为 learning 的动作。
+CONTEXT.md,entry,45,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 分享、记录
+CONTEXT.md,entry,47,C,navigation or historical context; the check is not triggered by this sentence,**Recall**:
+CONTEXT.md,entry,48,C,navigation or historical context; the check is not triggered by this sentence,对团队知识库的语义检索（BM25 + 图谱增强），`teamai recall <query>`。
+CONTEXT.md,entry,49,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 搜索、查找
+CONTEXT.md,entry,51,C,navigation or historical context; the check is not triggered by this sentence,**Doctor**:
+CONTEXT.md,entry,52,C,navigation or historical context; the check is not triggered by this sentence,全量体检命令，验证团队配置与资源是否真正送达各工具（`teamai doctor`）。
+CONTEXT.md,entry,53,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: 检查、诊断（命令名用 doctor）
+CONTEXT.md,entry,55,C,navigation or historical context; the check is not triggered by this sentence,**Team repo**:
+CONTEXT.md,entry,56,C,navigation or historical context; the check is not triggered by this sentence,本仓库：团队 AI 资源的唯一远端来源。
+CONTEXT.md,entry,57,C,navigation or historical context; the check is not triggered by this sentence,_Avoid_: repository、codebase
+README.md,entry,3,C,"judgment, history, trigger or trade-off; no check can settle it","Shared TeamAI resources for the team: agent skills, team knowledge, operating notes, and configuration."
+README.md,entry,3,C,"judgment, history, trigger or trade-off; no check can settle it",This repository is not an application source tree or runtime.
+README.md,entry,7,C,"judgment, history, trigger or trade-off; no check can settle it","- `docs/` — agent-facing domain, issue-tracker, and triage guidance, plus audits and ADRs."
+README.md,entry,8,B,secret scanner,- `env/` — team environment-variable declarations; no secrets.
+README.md,entry,9,C,"judgment, history, trigger or trade-off; no check can settle it","- `learnings/` — accumulated troubleshooting notes, how-to guides, and operational lessons."
+README.md,entry,10,C,"judgment, history, trigger or trade-off; no check can settle it",- `mcp/` — MCP server configuration.
+README.md,entry,11,C,"judgment, history, trigger or trade-off; no check can settle it",- `members/` — team member metadata.
+README.md,entry,12,C,"judgment, history, trigger or trade-off; no check can settle it",- `rules/` — rules injected into every session of the tools that receive them.
+README.md,entry,13,B,documentation check script,- `scripts/` — repository checks (`scripts/audit/check_docs.py`).
+README.md,entry,14,C,"judgment, history, trigger or trade-off; no check can settle it",- `sessions/` — dated team and member session notes.
+README.md,entry,15,C,"judgment, history, trigger or trade-off; no check can settle it",- `skills/` — skill instructions and their supporting files.
+README.md,entry,16,C,"judgment, history, trigger or trade-off; no check can settle it",- `stats/` — member skill-usage and activity statistics.
+README.md,entry,18,C,"judgment, history, trigger or trade-off; no check can settle it","At the root, `AGENTS.md` provides agent guidance and `teamai.yaml` identifies the team and shared-resource configuration."
+README.md,entry,18,B,triage label checker,`docs/agents/triage-labels.json` is the machine-readable label mapping; the Markdown table mirrors it.
+README.md,entry,24,C,"judgment, history, trigger or trade-off; no check can settle it",The same command runs in `.github/workflows/docs-audit.yml`.
+README.md,entry,24,C,"judgment, history, trigger or trade-off; no check can settle it","On a machine where teamai is installed, add `--doctor` to also confirm that resources are still delivered."
+README.md,entry,28,C,"judgment, history, trigger or trade-off; no check can settle it",`teamai-cli` merges `toolPaths` per tool with its built-in defaults; the per-machine exclusion mechanism is `disabledAgents` in `~/.teamai/config.yaml`.
+README.md,entry,28,C,"judgment, history, trigger or trade-off; no check can settle it",The rationale is in the comment in `teamai.yaml`.
+README.md,entry,30,C,"judgment, history, trigger or trade-off; no check can settle it","- **Recommended active agents:** `claude`, `codex`, `pi`, `dsh`, `agy`"
+README.md,entry,31,C,"judgment, history, trigger or trade-off; no check can settle it","- **Excluded agents:** `zcode`, `hermes`, `opencode`, `cursor`"
+README.md,entry,33,C,"judgment, history, trigger or trade-off; no check can settle it",Initialize only the active agents:
+README.md,entry,37,C,"judgment, history, trigger or trade-off; no check can settle it","On an existing machine where excluded agents were already detected, stop delivery and record them in `disabledAgents`:"
+rules/code-review-guide.md,rule,3,C,"judgment, history, trigger or trade-off; no check can settle it","Before every change to code, configuration, or this repository's resources (including AI-generated changes), and when reviewing someone else's change:"
+rules/code-review-guide.md,rule,5,C,"judgment, history, trigger or trade-off; no check can settle it","- **Scope:** name the modules, tools, and files the change touches. For shared configuration (MCP, hooks, env, `teamai.yaml`), say how installed tools are affected."
+rules/code-review-guide.md,rule,6,C,"judgment, history, trigger or trade-off; no check can settle it",- **Vocabulary:** use the canonical terms in `CONTEXT.md`; add a new term to the glossary before using it.
+rules/code-review-guide.md,rule,7,B,secret scanner,- **Safety:** no credentials in files or configuration; do not overwrite unrelated user configuration.
+rules/code-review-guide.md,rule,8,B,documentation check script,"- **Verification:** run `python scripts/audit/check_docs.py --strict`. After changing `skills/`, `rules/`, `mcp/` or `env/`, also run `teamai doctor`. If a check cannot run, state the gap."
+rules/code-review-guide.md,rule,9,C,"judgment, history, trigger or trade-off; no check can settle it","- **Documentation:** keep README, docs, and learnings in step with behavior changes; record hard-to-reverse decisions in `docs/adr/`."
+rules/code-review-guide.md,rule,10,C,"judgment, history, trigger or trade-off; no check can settle it",- **Minimal diff:** submit only the requested change; keep formatting and refactors separate.
+rules/code-review-guide.md,rule,11,C,"judgment, history, trigger or trade-off; no check can settle it",- **Removal:** remove resources with `teamai remove` so no orphan references remain.
+docs/adr/0001-迁移到-teamai-cli-user-scope.md,doc,3,C,navigation or historical context; the check is not triggered by this sentence,此前本机以手动方式部署团队资源：仓库克隆到 `~/.agents/teamai`，用 Windows junction 将 53 个 skill 链接进 5 个 AI 工具的扫描目录（claude/codex/opencode/workbuddy/豆包工作），并手工编辑 4 个工具的 MCP 配置文件。我们决定全面迁移到官方 teamai-cli（npm 包 `teamai-cli`），以 user scope 安装，仓库由 CLI 克隆到 `~/.teamai/team-repo`，skills/rules/docs/env/MCP 全部自动分发。
+docs/adr/0001-迁移到-teamai-cli-user-scope.md,doc,5,C,navigation or historical context; the check is not triggered by this sentence,"替代方案：保留手动 junction 体系仅修补仓库内容——被放弃，因为它没有诊断能力（无从验证资源真正送达）、每次资源变更需手工同步 5 个目录，且 `teamai.yaml` 本就是官方 CLI 格式，维护两套分发机制成本更高。project scope——被放弃，因为需求是""本机全局的公共路径自动发现""，user scope 正是官方定义的对应机制。"
+docs/adr/0001-迁移到-teamai-cli-user-scope.md,doc,7,C,navigation or historical context; the check is not triggered by this sentence,后果：手动部署已退役（内容备份于 `~/.agents/teamai-manual-backup`，配置备份于 `~/.agents/_teamai-migrate-20261004-062439`）；weknora 知识库暂不安装（已从 `mcp/mcp.yaml` 移除，待需要时再接入）；豆包工作不在官方工具列表，通过 `.agents/skills` 下的 junction 指向官方 clone 继续消费同一份资源。
+docs/agents/domain.md,doc,3,C,"judgment, history, trigger or trade-off; no check can settle it",Read this before exploring the repository for a design or naming decision.
+docs/agents/domain.md,doc,5,C,"judgment, history, trigger or trade-off; no check can settle it",- Read `CONTEXT.md` at the repository root. It is the glossary; use its terms and avoid the synonyms it marks.
+docs/agents/domain.md,doc,6,C,"judgment, history, trigger or trade-off; no check can settle it","- Read the ADRs under `docs/adr/` that touch the area you are about to change. If a file is missing, proceed silently; do not ask for it to be created."
+docs/agents/domain.md,doc,7,C,"judgment, history, trigger or trade-off; no check can settle it","- Use a term from `CONTEXT.md` in issue titles, refactor proposals, hypotheses, and test names. If the concept you need is not defined, say so rather than inventing a synonym."
+docs/agents/domain.md,doc,8,C,"judgment, history, trigger or trade-off; no check can settle it","- If your output contradicts an existing ADR, surface the conflict explicitly instead of silently overriding it."
+docs/agents/issue-tracker.md,doc,3,C,"judgment, history, trigger or trade-off; no check can settle it",Issues and specs for this repository live as GitHub issues.
+docs/agents/issue-tracker.md,doc,3,C,"judgment, history, trigger or trade-off; no check can settle it",Use the `gh` CLI from inside the clone; it infers the repository from the remote.
+docs/agents/issue-tracker.md,doc,3,C,"judgment, history, trigger or trade-off; no check can settle it",Run `gh issue --help` for command syntax.
+docs/agents/issue-tracker.md,doc,7,B,triage label checker,- Issue labels come from `docs/agents/triage-labels.json`; the Markdown table in `docs/agents/triage-labels.md` mirrors it. Every triaged issue gets exactly one category label and one state label.
+docs/agents/issue-tracker.md,doc,8,C,"judgment, history, trigger or trade-off; no check can settle it",- Pull requests as a request surface: **no**. External PRs are not treated as feature requests.
+docs/agents/issue-tracker.md,doc,9,C,"judgment, history, trigger or trade-off; no check can settle it","- A bare `#42` can be an issue or a PR (GitHub shares one number space): try `gh pr view 42`, then `gh issue view 42`."
+docs/agents/issue-tracker.md,doc,10,C,"judgment, history, trigger or trade-off; no check can settle it","- When a skill says ""publish to the issue tracker"", create a GitHub issue. When it says ""fetch the relevant ticket"", run `gh issue view <number> --comments`."
+docs/agents/triage-labels.md,doc,3,B,triage label checker,Machine-readable source: `docs/agents/triage-labels.json`.
+docs/agents/triage-labels.md,doc,3,B,documentation check script,This table mirrors it; `scripts/audit/check_docs.py` fails if the two drift.
+docs/agents/triage-labels.md,doc,5,C,"judgment, history, trigger or trade-off; no check can settle it",Every triaged issue has exactly one category label and one state label.
+docs/agents/triage-labels.md,doc,7,C,"judgment, history, trigger or trade-off; no check can settle it",| Role | Label | Meaning |
+docs/agents/triage-labels.md,doc,8,C,"judgment, history, trigger or trade-off; no check can settle it",| --- | --- | --- |
+docs/agents/triage-labels.md,doc,9,C,"judgment, history, trigger or trade-off; no check can settle it",| `bug` | `bug` | Something is broken or not working. |
+docs/agents/triage-labels.md,doc,10,C,"judgment, history, trigger or trade-off; no check can settle it",| `enhancement` | `enhancement` | A new feature or improvement. |
+docs/agents/triage-labels.md,doc,11,C,"judgment, history, trigger or trade-off; no check can settle it",| `needs-triage` | `needs-triage` | A maintainer needs to evaluate this issue. |
+docs/agents/triage-labels.md,doc,12,C,"judgment, history, trigger or trade-off; no check can settle it",| `needs-info` | `needs-info` | Waiting on the reporter to provide more information. |
+docs/agents/triage-labels.md,doc,13,C,"judgment, history, trigger or trade-off; no check can settle it",| `ready-for-agent` | `ready-for-agent` | Fully specified and ready for an agent. |
+docs/agents/triage-labels.md,doc,14,C,"judgment, history, trigger or trade-off; no check can settle it",| `ready-for-human` | `ready-for-human` | Requires human implementation. |
+docs/agents/triage-labels.md,doc,15,C,"judgment, history, trigger or trade-off; no check can settle it",| `wontfix` | `wontfix` | Will not be actioned. |
+docs/agents/triage-labels.md,doc,17,C,"judgment, history, trigger or trade-off; no check can settle it","When a skill mentions a role, use the label string in the table."
+docs/agents/triage-labels.md,doc,17,C,"judgment, history, trigger or trade-off; no check can settle it","If the tracker vocabulary changes, update the JSON first, then the table."
+docs/wigolo-mcp-map.md,doc,3,C,"judgment, history, trigger or trade-off; no check can settle it",Wigolo 是本地优先的 web 智能体：`mcp/mcp.yaml` 里的 `wigolo` MCP server 提供执行工具，`skills/wigolo-*`（来自 cross-team source）告诉模型何时用哪个工具、怎么用。
+docs/wigolo-mcp-map.md,doc,5,C,"judgment, history, trigger or trade-off; no check can settle it",| Skill | MCP 工具 | 用途 | 典型触发 |
+docs/wigolo-mcp-map.md,doc,6,C,"judgment, history, trigger or trade-off; no check can settle it",|---|---|---|---|
+docs/wigolo-mcp-map.md,doc,7,C,"judgment, history, trigger or trade-off; no check can settle it",| `wigolo` | 全部（总入口） | 工具选择与优先级（优于内置 WebSearch/WebFetch） | 任何 web 操作 |
+docs/wigolo-mcp-map.md,doc,8,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-search` | `search` | 无具体 URL 时的信息发现（多查询、ML 重排） | ""搜索…""、""查一下…"" |"
+docs/wigolo-mcp-map.md,doc,9,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-fetch` | `fetch` | 有 URL 时获取干净 markdown | ""抓取这个页面…"" |"
+docs/wigolo-mcp-map.md,doc,10,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-crawl` | `crawl` | 获取整个站点的多页面 | ""爬一下这个网站…"" |"
+docs/wigolo-mcp-map.md,doc,11,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-cache` | `cache` | 检索已缓存内容（免费且即时，先查缓存再搜索） | ""检查缓存…"" |"
+docs/wigolo-mcp-map.md,doc,12,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-extract` | `extract` | 从页面抽取结构化数据（表格、JSON-LD、定义） | ""提取…数据"" |"
+docs/wigolo-mcp-map.md,doc,13,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-find-similar` | `find_similar` | 有一篇好页面，找更多相似内容 | ""找类似的…"" |"
+docs/wigolo-mcp-map.md,doc,14,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-research` | `research` | 多源深度研究 | ""深度研究…"" |"
+docs/wigolo-mcp-map.md,doc,15,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-agent` | `agent` | 按自然语言计划 + JSON Schema 跨源采集 | ""收集…信息""、""按这个 schema 抓数据"" |"
+docs/wigolo-mcp-map.md,doc,16,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-diff` | `diff` | 对比两个页面或页面与缓存版本的差异 | ""对比这两个版本…"" |"
+docs/wigolo-mcp-map.md,doc,17,C,"judgment, history, trigger or trade-off; no check can settle it","| `wigolo-watch` | `watch` | 持续监控页面变化并通知 | ""盯着这个页面…"" |"
+docs/wigolo-mcp-map.md,doc,19,C,"judgment, history, trigger or trade-off; no check can settle it",选择顺序是缓存优先、skill 先行：先按 skill 的指引调用对应 MCP 工具，不跨过 skill 盲调。新增 wigolo 能力时同步本表；skill 与 MCP 工具数量不一致时，本表是唯一对应关系。
+learnings/git-push-网络容错.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,使用 `teamai contribute` 将 Session 经验写入团队知识库时，第一次推送可能因为网络、代理或 Git 认证失败。需要确认失败后本地仓库到底处于什么状态，避免重试时产生重复知识条目或把无关提交一起推送。
+learnings/git-push-网络容错.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,1. 正式提交前先检查当前分支和未推送提交：
+learnings/git-push-网络容错.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,2. 先使用全局 dry-run 预览目标路径：
+learnings/git-push-网络容错.md,learning,16,C,retrieval-only learning; no always-on check enforces this claim,3. 网络失败后重新检查 Git 状态。`teamai contribute` 可能已经在本地完成了 commit，只是在 push 阶段失败；再次执行时会重新生成随机文件名，可能产生重复文档。
+learnings/git-push-网络容错.md,learning,18,C,retrieval-only learning; no always-on check enforces this claim,4. 网络恢复后重试前，确认已有本地 commit 是否属于本次授权范围，并检查工作树中是否有无关文件。成功推送后确认：
+learnings/git-push-网络容错.md,learning,24,C,retrieval-only learning; no always-on check enforces this claim,- `--dry-run` 只预览目标文件名和路径，不验证远程网络是否可用。
+learnings/git-push-网络容错.md,learning,25,C,retrieval-only learning; no always-on check enforces this claim,- 推送失败不一定代表本地没有 commit；必须同时检查 `git log origin/main..main`。
+learnings/git-push-网络容错.md,learning,26,C,retrieval-only learning; no always-on check enforces this claim,- 普通远程仓库模式下，TeamAI 沿用当前分支推送，已有的 ahead commits 可能在重试时一并上传。
+learnings/git-push-网络容错.md,learning,27,C,retrieval-only learning; no always-on check enforces this claim,- 贡献文档应保持简短、中文、可复用，并包含 YAML frontmatter；不要把访问令牌、密码或个人敏感信息写入文档。
+learnings/git-push-网络容错.md,learning,28,C,retrieval-only learning; no always-on check enforces this claim,- Git remote 建议使用 SSH 或 credential helper，避免在 remote URL 中直接保存访问令牌。
+learnings/git-push-网络容错.md,learning,32,C,retrieval-only learning; no always-on check enforces this claim,- teamai-share-learnings
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,Kimaki 已将频道模型切换为 `freellmapi/deepseek-v4-pro`，但 OpenCode session 持续返回 `Invalid API key (401)`。同时，本机 TeamAI hook 调用的 `teamai` CLI 报 `MODULE_NOT_FOUND`。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,1. 检查 Kimaki 的 systemd 服务环境，而不是只检查交互式 shell。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,9,C,retrieval-only learning; no always-on check enforces this claim,2. 用本地 FreeLLMAPI 的 `/v1/models` 做最小鉴权验证：无凭证请求返回 401；带 shell 中已有凭证请求返回 200，且 `deepseek-v4-pro` 可用。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,3. 检查 TeamAI 启动器指向的全局 Node 模块路径是否存在。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,- OpenCode 配置使用 `{env:FREELLMAPI_API_KEY}`，但 Kimaki 的 systemd 服务没有继承交互式 shell 环境变量。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,15,C,retrieval-only learning; no always-on check enforces this claim,- `~/.teamai/bin/teamai` 指向 `teamai-cli/dist/index.js`，但对应的全局 `teamai-cli` 包已被删除。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,19,C,retrieval-only learning; no always-on check enforces this claim,- 使用 systemd user service drop-in 的 `EnvironmentFile` 注入 FreeLLMAPI 密钥；密钥文件权限设置为 `600`，不写入 OpenCode 配置或日志。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,20,C,retrieval-only learning; no always-on check enforces this claim,- 执行 `systemctl --user daemon-reload` 后重启 Kimaki；进程环境和带凭证的 `/v1/models` 请求均恢复正常。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,21,C,retrieval-only learning; no always-on check enforces this claim,- 安装 `teamai-cli@0.24.0` 到当前 Node 全局目录，使 `teamai --version` 恢复为 `0.24.0`，OpenCode/Kimaki PATH 可以解析该命令。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,25,C,retrieval-only learning; no always-on check enforces this claim,- TeamAI doctor 仍提示 GitHub CLI 未认证；远程 push/pull 需要先完成 `gh auth login` 或修复 SSH credential helper。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,26,C,retrieval-only learning; no always-on check enforces this claim,- TeamAI 状态显示本地有未推送的 skills，贡献知识前应检查分支和无关改动。
+learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md,learning,27,C,retrieval-only learning; no always-on check enforces this claim,- 不要在 learnings、日志或聊天中记录实际 API Key。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,OpenTag daemon 正常启动、WebSocket 连接正常、turn 正常启动，但所有 turn 全部 `provider_failed`，usage 中 input/output tokens 均为 0。飞书机器人无回复。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,**daemon 启动 codex app-server 时没有传递代理环境变量**。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,诊断路径：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,1. 检查 codex 进程网络连接：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,发现 codex 进程 (PID 13565) 有两条到 OpenAI IP 的连接卡在 `SYN-SENT`：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,17,C,retrieval-only learning; no always-on check enforces this claim,2. 检查 daemon 的环境变量 vs codex 的环境变量：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,20,C,retrieval-only learning; no always-on check enforces this claim,3. 检查 daemon 启动 codex 时的环境过滤器：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,21,C,retrieval-only learning; no always-on check enforces this claim,"daemon 用 `shell_environment_policy.inherit=""all""` + 白名单 filters 控制 codex 环境："
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,23,C,retrieval-only learning; no always-on check enforces this claim,**HTTPS_PROXY / HTTP_PROXY / NO_PROXY 不在白名单中**。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,25,C,retrieval-only learning; no always-on check enforces this claim,4. 对比独立运行的 codex (PID 19337)，它有完整的代理变量并通过代理正常工作。代理 `127.0.0.1:7897` 本身正常。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,29,C,retrieval-only learning; no always-on check enforces this claim,- 影响：所有需要通过代理访问 OpenAI API 的环境
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,30,C,retrieval-only learning; no always-on check enforces this claim,- 现象：turn started → provider_failed → 0 token → 无回复
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,31,C,retrieval-only learning; no always-on check enforces this claim,- codex app-server 直连 OpenAI 失败，SYN 包无应答
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,37,C,retrieval-only learning; no always-on check enforces this claim,在 provider credential env file 中添加代理变量：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,42,C,retrieval-only learning; no always-on check enforces this claim,编辑 `~/.config/systemd/user/opentag.service`，在 `[Service]` 段添加：
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,44,C,retrieval-only learning; no always-on check enforces this claim,然后 `systemctl --user daemon-reload && systemctl --user restart opentag.service`。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,46,C,retrieval-only learning; no always-on check enforces this claim,**注意**：方案 B 只能确保 daemon 有代理变量，但 codex 子进程是否继承取决于 daemon 的 shell_environment_policy.filter 是否放行。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,50,C,retrieval-only learning; no always-on check enforces this claim,daemon 需要在 `shell_environment_policy.filters` 白名单中添加 `HTTPS_PROXY`、`HTTP_PROXY`、`NO_PROXY` 及其小写版本。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,58,C,retrieval-only learning; no always-on check enforces this claim,- **provider_failed + 0 token 不止是缺 settings.json**。还有一个原因：codex 运行时缺少代理环境变量，导致网络不通。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,59,C,retrieval-only learning; no always-on check enforces this claim,- **比对 daemon 和 codex 子进程的环境变量**是快速定位这类问题的关键。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,60,C,retrieval-only learning; no always-on check enforces this claim,- **`shell_environment_policy.filters` 白名单**会静默丢弃不在列表中的环境变量，即使 daemon 自身有这些变量。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,61,C,retrieval-only learning; no always-on check enforces this claim,- 代理 `127.0.0.1:7897` 正常时，`curl` 能通过它访问 OpenAI，但 codex 不使用代理 → 就是环境变量未传递的问题。
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,65,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk]] — settings.json 缺失导致的 provider_failed
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,66,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-飞书不回复排障]] — WebSocket silent hang 导致的无回复
+learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md,learning,67,C,retrieval-only learning; no always-on check enforces this claim,- [[wsl-daemon故障速查]] — daemon 故障通用诊断
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,"飞书群里 @ `qdr-wsl-claude` agent 后无回复。daemon 日志显示 turn 正常启动（`Turn started`），但所有 turn `outcome=failed, errorReason=provider_failed`，`usage.inputTokens=0 / outputTokens=0`，`outgoingReplies.replies=[]`。从 09-15 到 09-19 持续复现。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,agent workspace 缺 `.claude/settings.json` → claude-code provider 零凭证 → 不向模型 API 发请求 → 合成 `<synthetic>` 空响应 → opentag 判定 `provider_failed`。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,证据链（全部来自本地文件，已交叉验证）：
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,1. **agent 身份** — `effective-snapshots/…/s-481323…json`：`qdr-wsl-claude` = agentId `5a5e8f59…`，provider `claude-code`，跑在 prod 实例。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,13,C,retrieval-only learning; no always-on check enforces this claim,2. **飞书消息已送达** — `~/.opentag/logs/client.log`：多次 `Turn started`，binding 正常。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,"3. **每个 turn 失败、零 token、无回复** — `session-bindings/…/s-cef3f14….json` 的 `recentRecordedInputs[].report`：5 次 turn 全部 `outcome=failed, errorReason=provider_failed, usage.inputTokens=0/outputTokens=0, outgoingReplies.replies=[]`。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,15,C,retrieval-only learning; no always-on check enforces this claim,"4. **claude-code 根本没发 API 请求** — `~/.claude/projects/…/0f58c62a….jsonl`：assistant 行 `""model"":""<synthetic>""`，`usage.input_tokens=0/output_tokens=0`，`stop_reason:""stop_sequence""`。`<synthetic>` 是 claude-code 在无凭证时合成的空响应，不是真实模型输出。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,16,C,retrieval-only learning; no always-on check enforces this claim,5. **workspace 没有配置** — `~/.opentag/data/workspaces/a-15a0e83…/` 是纯空目录，无 `.claude/`，无 `settings.json`。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,17,C,retrieval-only learning; no always-on check enforces this claim,6. **provider 凭证目录也空** — `~/.opentag/data/runtime/provider-credentials/` 无任何文件。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,19,C,retrieval-only learning; no always-on check enforces this claim,机制：daemon 用 `--setting-sources project` 启动 claude-code，只读 workspace 下的 project 级配置。workspace 是空目录 → 零凭证 → claude 不发任何 HTTP → `<synthetic>` 空响应 → turn 0 token → `provider_failed`。这是 [[opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk]] 和 [[opentag-飞书不回复排障]] 根因在新 agent 上的又一次重现。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,23,C,retrieval-only learning; no always-on check enforces this claim,"1. 看 `session-bindings` 中对应 agent 的 `recentRecordedInputs[].report`：若 `outcome=failed, errorReason=provider_failed, usage.inputTokens=0` → 几乎一定是 workspace 缺 settings.json。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,24,C,retrieval-only learning; no always-on check enforces this claim,"2. 看 claude transcript（`~/.claude/projects/…workspace…/<sessionId>.jsonl`）里 assistant 行：`""model"":""<synthetic>""` + `input_tokens=0` → 确认零凭证、未发请求。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,25,C,retrieval-only learning; no always-on check enforces this claim,3. 看 workspace 目录 `~/.opentag/data/workspaces/<workspace-id>/` 是否空、有无 `.claude/settings.json`。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,29,C,retrieval-only learning; no always-on check enforces this claim,在该 agent 的 workspace 下补一个 `.claude/settings.json`，指向本地 FreeLLMAPI：
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,33,C,retrieval-only learning; no always-on check enforces this claim,本次 qdr-wsl-claude 的 workspace-id 是 `a-15a0e83fb90dc85ec01544954f06187f984384fa`。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,35,C,retrieval-only learning; no always-on check enforces this claim,**无需重启 opentag.service**：claude-code provider 在每次 turn 启动时拉起 claude 进程并读 project 级 settings，新文件下一次 turn 即生效。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,39,C,retrieval-only learning; no always-on check enforces this claim,补文件后在飞书 @ agent 一次，下一个 turn 报告（`~/.opentag/data/runtime/durability/turn-report.json` 最新条）：
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,40,C,retrieval-only learning; no always-on check enforces this claim,- `outcome` 不再是 `failed`
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,41,C,retrieval-only learning; no always-on check enforces this claim,"- `usage.inputTokens=998, outputTokens=400`（真实模型调用）"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,42,C,retrieval-only learning; no always-on check enforces this claim,- `outgoingReplies.replies[]` 含飞书 messageId（如 `om_x100b65d4345130a4b3dd6f854223cf9`）
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,43,C,retrieval-only learning; no always-on check enforces this claim,- `traceSummary.lastSequence=15`（失败时是 5）
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,44,C,retrieval-only learning; no always-on check enforces this claim,"- agent 实际回复：""收到 ✅ 测试正常，我在线。…抱歉让你久等。有什么我可以帮你的吗？"""
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,48,C,retrieval-only learning; no always-on check enforces this claim,- **新建 agent 必须补 settings.json** — `opentag connect` 不会自动为新 workspace 创建 `.claude/settings.json`。这是最高频的坑：飞书消息能下发到 daemon（turn started），但 claude-code 零凭证导致 provider_failed。每次新建 agent 后都要手动放配置。这与 [[opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk]] 的结论一致，是 recurring 根因。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,49,C,retrieval-only learning; no always-on check enforces this claim,"- **`<synthetic>` 是零凭证的指纹** — claude transcript 里 assistant 行 `model: ""<synthetic>""` + `input_tokens=0` 是 claude-code 没向 API 发请求的确定性证据，区别于""发请求被拒""（那会有真实 model 名和非零 token 或明确错误）。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,50,C,retrieval-only learning; no always-on check enforces this claim,- **诊断 provider_failed 的快速路径** — 看 `session-bindings` 的 `recentRecordedInputs[].report`：`provider_failed + inputTokens=0` 几乎一定是缺 settings.json；再读 transcript 确认 `<synthetic>` 即可定论，不用反复试。
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,51,C,retrieval-only learning; no always-on check enforces this claim,"- **多 agent 同机时的陷阱** — 同一台机器上 prod 和 dev 两个 opentag 实例各自有独立 workspace 目录，且不同 agent 用不同 workspace。日志里 im-delivery 的 agentId 要和目标 agent 的 agentId 核对一致，否则会误判""消息没到""。"
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,55,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk]] — 同一根因的首篇全链排障，4 层叠加分析
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,56,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-飞书不回复排障]] — 首次记录 `--setting-sources project` 只读 project 级的机制
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,57,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-codex-运行时缺失代理-2026-09-19-yxs0hw]] — 同日另一 agent 的 provider_failed（codex 侧，缺失代理环境变量）
+learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md,learning,58,C,retrieval-only learning; no always-on check enforces this claim,- [[wsl-daemon故障速查]] — daemon 故障通用诊断
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,`qdr-wsl-codex` agent 出现反复不回复：刚重启 daemon 后能回复 1-2 条消息，随后再次静默。飞书发消息无响应，daemon 日志无新条目，无 connection lost 事件。
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,两层问题叠加：
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,- daemon 到 opentag server 的 WebSocket 连接状态显示 `registered` 且 TCP ESTABLISHED，但消息无法投递
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,13,C,retrieval-only learning; no always-on check enforces this claim,- 日志特征：超过 5-10 分钟无任何 `turn` / `connection` / `recovery` 活动
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,- 无 `connection lost` 或 `retry` 事件 → daemon 认为连接正常，不会自动重连
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,15,C,retrieval-only learning; no always-on check enforces this claim,- 修复：`systemctl --user restart opentag-dev.service`
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,19,C,retrieval-only learning; no always-on check enforces this claim,- session `e7e5fd83` 已运行超过 5 天（9月14日 ~ 9月20日）
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,20,C,retrieval-only learning; no always-on check enforces this claim,- 累计 input tokens 超过 10 万（最后一轮 `in=107490`）
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,21,C,retrieval-only learning; no always-on check enforces this claim,- 大上下文 → codex 处理变慢 / 可能触达上下文窗口上限 → 后续 turn 挂住
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,22,C,retrieval-only learning; no always-on check enforces this claim,- 修复：删除旧 session 绑定，让 daemon 创建新 session
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,34,C,retrieval-only learning; no always-on check enforces this claim,- **WebSocket silent hang 在 .opentag 和 .opentag-dev 都会发生**，是 opentag daemon 的已知 recurring issue
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,35,C,retrieval-only learning; no always-on check enforces this claim,- **重启 daemon 是快速临时修复**，但要彻底解决需要**开启新 session** 清除积压上下文
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,36,C,retrieval-only learning; no always-on check enforces this claim,- **观察 token 消耗趋势**可以预判 session 生命周期：超过 8 万 tokens 建议考虑新 session
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,37,C,retrieval-only learning; no always-on check enforces this claim,- **不要同时排查两个 home**：`.opentag` 和 `.opentag-dev` 是不同的 opentag 实例，先确认 agent 用哪个
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,38,C,retrieval-only learning; no always-on check enforces this claim,- **代理问题 + silent hang 可能同时存在**：先用 `ss -tnp | grep codex | grep SYN-SENT` 排除网络问题，再排查 hang
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,42,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-飞书不回复排障]] — 首次记录的 WebSocket silent hang
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,43,C,retrieval-only learning; no always-on check enforces this claim,- [[wsl-daemon故障速查]] — daemon 故障通用诊断
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,44,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk]] — provider_failed 全链排障
+learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md,learning,45,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-codex-运行时缺失代理-2026-09-19-yxs0hw]] — codex 代理缺失
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,OpenTag 后台显示“Computer 已关闭”，飞书消息无法正常触发或回复；同时 Codex turn 长时间显示进行中，没有已发送的回复。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,这是两个网络层级容易混淆的问题：
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,1. OpenTag daemon 自己有代理环境，但 OpenTag 0.0.5 启动 Codex app-server 时，`codexAgentRuntimeEnvironment()` 没有保留 `HTTP_PROXY`、`HTTPS_PROXY`、`NO_PROXY` 及小写变量。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,11,C,retrieval-only learning; no always-on check enforces this claim,2. Codex app-server 因此绕过本地代理，直接连接模型服务，连接长期停在 `SYN-SENT`；独立启动的 Codex 则通过 `127.0.0.1:7897` 正常连接。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,3. daemon 重启后，后台可能短暂显示旧的“Computer 已关闭”状态；应以本地 daemon 的注册日志和 WebSocket 状态为准，而不是立即重新 `connect`。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,18,C,retrieval-only learning; no always-on check enforces this claim,关键判据：daemon 环境有代理、Codex app-server 环境没有代理，同时 Codex socket 对模型地址为 `SYN-SENT`，而独立 Codex 连接本地代理并为 `ESTAB`。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,22,C,retrieval-only learning; no always-on check enforces this claim,1. 先修复服务定义：
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,26,C,retrieval-only learning; no always-on check enforces this claim,验证 `drifted:false`，并确认日志出现 `Runtime connection registered` 和 `Computer runtime is ready`。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,28,C,retrieval-only learning; no always-on check enforces this claim,2. 如果仍使用 OpenTag 0.0.5，需要让 Codex runtime 白名单保留代理变量。当前没有更高的 prod channel target；本机对安装 bundle 做了可回滚的补丁，加入大写和小写的 HTTP(S) proxy 变量。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,30,C,retrieval-only learning; no always-on check enforces this claim,3. 重启 daemon 会取消正在进行的 turn，因此应先确认该 turn 已经没有进展，再执行重启。重启后重新提交消息，不要依赖旧 turn 自动恢复。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,34,C,retrieval-only learning; no always-on check enforces this claim,- 每次重启或 WSL 恢复后，先运行 `opentag doctor`，确保 daemon、Server health、Context Tree 全部通过。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,35,C,retrieval-only learning; no always-on check enforces this claim,- 不要只检查 daemon 的代理；必须比较 daemon 和 Codex app-server 的 `/proc/<pid>/environ`。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,36,C,retrieval-only learning; no always-on check enforces this claim,- 看到“Computer 已关闭”时，先检查最近是否有 `Runtime connection registered`、WebSocket `ESTAB` 和 `drifted:false`；这些都正常时先强制刷新后台页面，不要重复 `opentag connect`，以免生成新的 Computer identity。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,37,C,retrieval-only learning; no always-on check enforces this claim,- 若日志超过 10 分钟无新连接或 turn 事件，再考虑 `systemctl --user restart opentag.service`。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,38,C,retrieval-only learning; no always-on check enforces this claim,- OpenTag 升级可能覆盖本地 bundle 补丁；升级后要重新执行上述 Codex 子进程代理继承检查。
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,42,C,retrieval-only learning; no always-on check enforces this claim,- `opentag-codex-运行时缺失代理-2026-09-19-yxs0hw`
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,43,C,retrieval-only learning; no always-on check enforces this claim,- `wsl-daemon故障速查`
+learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md,learning,44,C,retrieval-only learning; no always-on check enforces this claim,- `opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk`
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,"在 app.opentag.build setup 页面为飞书机器人绑定新 Agent（agentId 3c95775c）后，飞书群里 @ agent 无回复。daemon 日志显示 turn 正常启动，但所有 turn `outcome=failed, errorReason=provider_failed`，usage 全为 0 token。setup 页面""检查本地 Claude 环境""长时间无响应。"
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,1. **WebSocket silent hang** — daemon 到 app.opentag.build 的 WebSocket 跑久了假活：状态显示 `registered`，但收不到新消息。诊断特征：日志超过 10 分钟无新条目，但 connection 不报 lost。这是 [[opentag-飞书不回复排障]] 已记录的同一个坑。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,2. **systemd service definition drift** — `opentag doctor` 报 `Daemon service: drifted or unverifiable`。drift 导致 daemon 行为与预期不一致，setup 页面下发的探测请求无法路由到本地。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,"3. **飞书机器人绑定冲突** — 错误提示""此飞书机器人已连接到另一个 Agent""。根因是旧 computer identity（e1defc8e）上有残留的飞书机器人绑定，新 agent 无法复用同一个机器人。"
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,4. **新 workspace 零凭证** — `opentag connect` 成功后，新 agent 的 workspace（`a-f4c5eac1...`）是空目录，没有 `.claude/settings.json`。daemon 用 `--setting-sources project` 启动 claude-code，只读 workspace 下的 project 级配置 → 零凭证 → 不发任何 HTTP → `provider_failed`，0 token。这是 [[opentag-飞书不回复排障]] 已记录的根因在新 agent 上的重现。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,22,C,retrieval-only learning; no always-on check enforces this claim,验证：日志出现 `Runtime connection registered` + `Computer runtime is ready`。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,28,C,retrieval-only learning; no always-on check enforces this claim,可能报 `systemd restart failed: timed out after 15000ms`（因 slack provider probe 卡住），但 service 实际已重启。验证：`opentag daemon status --json` 中 `drifted: false`。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,32,C,retrieval-only learning; no always-on check enforces this claim,在 setup 页面获取一次性 connect code，执行：
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,36,C,retrieval-only learning; no always-on check enforces this claim,这会创建新 computer identity（d5d58196），消除旧 identity 的绑定冲突。connect 同时会自动配置 lark-cli（飞书）和尝试配置 slack-cli。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,38,C,retrieval-only learning; no always-on check enforces this claim,验证：输出 `Connected Computer ...
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,38,C,retrieval-only learning; no always-on check enforces this claim,and bound Agent ...`，`[im-cli:lark] ready`。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,42,C,retrieval-only learning; no always-on check enforces this claim,找到新 agent 的 workspace 目录（通过 session-bindings 或 effective-snapshots 中的 workspaceId），从已知可用的 workspace 复制 `.claude/settings.json`：
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,46,C,retrieval-only learning; no always-on check enforces this claim,settings.json 内容（指向本地 FreeLLMAPI）：
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,50,C,retrieval-only learning; no always-on check enforces this claim,验证：下一个 turn `outcome=completed`，`inputTokens > 0`，`outputTokens > 0`。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,54,C,retrieval-only learning; no always-on check enforces this claim,- **新建 agent 必须补 settings.json** — `opentag connect` 不会自动为新 workspace 创建 `.claude/settings.json`。这是最高频的坑：飞书消息能下发到 daemon（turn started），但 claude-code provider 零凭证导致 provider_failed。每次新建 agent 后都要手动放配置。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,55,C,retrieval-only learning; no always-on check enforces this claim,- **WebSocket silent hang 是 recurring issue** — daemon 跑久了必然出现。诊断方法：看日志最后一条时间戳与当前时间差，超过 10 分钟且无 connection lost 报警即为假活。修复：重启 daemon。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,56,C,retrieval-only learning; no always-on check enforces this claim,- **service drift 用 `opentag daemon install` 修** — 不是手动改 unit 文件。install 可能因 slack probe 超时但实际已修复 drift。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,57,C,retrieval-only learning; no always-on check enforces this claim,- **飞书机器人绑定冲突用 `opentag connect` 解决** — 新 connect code 会创建新 computer identity，绕过旧绑定。不需要在服务端手动解绑。
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,58,C,retrieval-only learning; no always-on check enforces this claim,"- **诊断 provider_failed 的快速路径** — 检查 session-bindings 中对应 agent 的 `recentRecordedInputs[].report`：如果 `outcome=failed, errorReason=provider_failed, usage.inputTokens=0`，几乎一定是 workspace 缺 settings.json。"
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,62,C,retrieval-only learning; no always-on check enforces this claim,- [[opentag-飞书不回复排障]] — 首次记录的根因和修复
+learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md,learning,63,C,retrieval-only learning; no always-on check enforces this claim,- [[wsl-daemon故障速查]] — daemon 故障通用诊断
+learnings/opentag-飞书不回复排障.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,飞书群里 @ 506-wsl-claude agent 后无回复，提示 `provider_failed`，transcript 显示 `Not logged in · Please run /login`。
+learnings/opentag-飞书不回复排障.md,learning,7,C,retrieval-only learning; no always-on check enforces this claim,1. Agent `506-wsl-claude` 用 `provider: claude-code`
+learnings/opentag-飞书不回复排障.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,2. Daemon 起 claude 时带 `--setting-sources project`，只读 `<cwd>/.claude/settings.json`（project 级），忽略 `~/.claude/settings.json`（user 级）
+learnings/opentag-飞书不回复排障.md,learning,9,C,retrieval-only learning; no always-on check enforces this claim,3. CWD 是 agent workspace `~/.opentag/data/workspaces/a-3ccc97.../`，里面没有该文件 → claude 零凭证
+learnings/opentag-飞书不回复排障.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,4. 零凭证时 claude 输出 synthetic 消息 `Not logged in`，不发任何 HTTP → 网关零记录、turn 0 token
+learnings/opentag-飞书不回复排障.md,learning,13,C,retrieval-only learning; no always-on check enforces this claim,在 workspace 下创建 `.claude/settings.json`（从 `~/.claude/settings.json` 复制 env 块），包含 `ANTHROPIC_BASE_URL` 指向本地 FreeLLMAPI
+learnings/opentag-飞书不回复排障.md,learning,16,C,retrieval-only learning; no always-on check enforces this claim,- daemon 到 `app.opentag.build` 的 WebSocket 跑久了假活（不 trigger connection lost，但收不到新消息）
+learnings/opentag-飞书不回复排障.md,learning,17,C,retrieval-only learning; no always-on check enforces this claim,- 诊断：日志超过 10 分钟无新条目
+learnings/opentag-飞书不回复排障.md,learning,18,C,retrieval-only learning; no always-on check enforces this claim,- 修复：`systemctl --user restart opentag.service`
+learnings/opentag-飞书不回复排障.md,learning,19,C,retrieval-only learning; no always-on check enforces this claim,- 验证：重启后积压消息涌入，turn `e9b5cb1b` completed（288k in / 4k out token）
+learnings/README.md,learning-index,3,C,"judgment, history, trigger or trade-off; no check can settle it",本目录沉淀会话经验：排障记录、操作指南与流程教训。learnings 由 `teamai contribute` 写入（官方会生成 `主题-YYYY-MM-DD-随机后缀.md` 命名并维护检索索引），也可手动创建后经 push 提交。
+learnings/README.md,learning-index,7,C,"judgment, history, trigger or trade-off; no check can settle it",- 官方自动生成：`<主题>-<YYYY-MM-DD>-<6位随机>.md`（主题用连字符拼接，避免空格与特殊字符）。
+learnings/README.md,learning-index,8,C,"judgment, history, trigger or trade-off; no check can settle it",- 手动创建：遵循同一格式；主题用中文或英文均可，但同一条 learning 内不要混用命名模式。
+learnings/README.md,learning-index,9,C,"judgment, history, trigger or trade-off; no check can settle it",- 一个文件只记录一个问题；排障类在标题中直接写现象（如 `wsl-中-codex-代理继承与-computer-离线排障`）。
+learnings/README.md,learning-index,15,C,"judgment, history, trigger or trade-off; no check can settle it",| 文件 | 主题 |
+learnings/README.md,learning-index,16,C,"judgment, history, trigger or trade-off; no check can settle it",|---|---|
+learnings/README.md,learning-index,17,B,learnings index checker,| `git-push-网络容错.md` | git push 网络失败的处理 |
+learnings/README.md,learning-index,18,B,learnings index checker,| `kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md` | freellmapi 鉴权与 CLI 恢复 |
+learnings/README.md,learning-index,19,B,learnings index checker,| `opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md` | Codex 运行时缺代理 |
+learnings/README.md,learning-index,20,B,learnings index checker,| `opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md` | WSL Claude provider 零凭证 |
+learnings/README.md,learning-index,21,B,learnings index checker,| `opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md` | WebSocket 挂起与会话上下文累积 |
+learnings/README.md,learning-index,22,B,learnings index checker,| `opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md` | WSL Codex 代理继承与离线 |
+learnings/README.md,learning-index,23,B,learnings index checker,| `opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md` | agent provider failed 全链排障 |
+learnings/README.md,learning-index,24,B,learnings index checker,| `opentag-飞书不回复排障.md` | 飞书不回复 |
+learnings/README.md,learning-index,25,B,learnings index checker,| `wsl-daemon故障速查.md` | WSL daemon 故障速查 |
+learnings/README.md,learning-index,29,C,"judgment, history, trigger or trade-off; no check can settle it",| 文件 | 主题 |
+learnings/README.md,learning-index,30,C,"judgment, history, trigger or trade-off; no check can settle it",|---|---|
+learnings/README.md,learning-index,31,B,learnings index checker,| `WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md` | WSL2 整机备份迁移 |
+learnings/README.md,learning-index,32,B,learnings index checker,| `本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md` | context-tree 搭建使用 |
+learnings/README.md,learning-index,33,B,learnings index checker,| `teamai-contribute工作流.md` | contribute 工作流 |
+learnings/README.md,learning-index,37,C,"judgment, history, trigger or trade-off; no check can settle it",| 文件 | 主题 |
+learnings/README.md,learning-index,38,C,"judgment, history, trigger or trade-off; no check can settle it",|---|---|
+learnings/README.md,learning-index,39,B,learnings index checker,| `session-notes-2026-09-15-832k48.md` | 会话笔记 |
+learnings/README.md,learning-index,43,C,"judgment, history, trigger or trade-off; no check can settle it",- 新增 learning 优先用 `teamai contribute`（自动进检索索引）。
+learnings/README.md,learning-index,44,C,"judgment, history, trigger or trade-off; no check can settle it",- 定期用 `teamai recall maintenance` 清理低置信度条目、回写置信度。
+learnings/README.md,learning-index,45,C,"judgment, history, trigger or trade-off; no check can settle it",- 高置信度 learning 可 `teamai recall promote` 晋升为正式 skills/rules/docs。
+learnings/session-notes-2026-09-15-832k48.md,learning,5,C,retrieval-only learning; no always-on check enforces this claim,"使用 ""teach"" skill 从团队管理员视角学习 teamai-cli，产出一个包含 5 节课的教学 workspace，覆盖安装、仓库结构、skills、知识管理和端到端流程。"
+learnings/session-notes-2026-09-15-832k48.md,learning,11,C,retrieval-only learning; no always-on check enforces this claim,- Skills、rules、hooks、MCP、env 存放在共享 Git repo 中；push → MR → pull 把配置分发给团队成员。
+learnings/session-notes-2026-09-15-832k48.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,- SessionStart hook 在 AI session 开始时拉取最新团队配置。
+learnings/session-notes-2026-09-15-832k48.md,learning,13,C,retrieval-only learning; no always-on check enforces this claim,- `skills/` 按需触发（YAML frontmatter：`name`、`description`）；`rules/` 始终注入；`env/` 只放共享变量，不能放 secrets。
+learnings/session-notes-2026-09-15-832k48.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,- `teamai.yaml` 持有 repo 元数据、npm 包和 recall 默认配置。
+learnings/session-notes-2026-09-15-832k48.md,learning,18,C,retrieval-only learning; no always-on check enforces this claim,- 同步顺序：角色命名空间 → 标签订阅 → 个人排除列表（`teamai skill exclude`）→ 写入本地 AI 工具。
+learnings/session-notes-2026-09-15-832k48.md,learning,19,C,retrieval-only learning; no always-on check enforces this claim,"- 管理员用 `teamai roles add <id> --namespaces a,b,c` 定义角色，成员用 `teamai roles set <id>` 选择角色；删除角色会回退到全量同步并警告。"
+learnings/session-notes-2026-09-15-832k48.md,learning,20,C,retrieval-only learning; no always-on check enforces this claim,- `teamai push --role` 只发布某个命名空间。
+learnings/session-notes-2026-09-15-832k48.md,learning,24,C,retrieval-only learning; no always-on check enforces this claim,- Recall 需在 `teamai.yaml` 或 `teamai recall enable` 显式开启。
+learnings/session-notes-2026-09-15-832k48.md,learning,25,C,retrieval-only learning; no always-on check enforces this claim,- Learnings 由摩擦信号（interrupt、toolReject、correction、retries）触发采集。
+learnings/session-notes-2026-09-15-832k48.md,learning,26,C,retrieval-only learning; no always-on check enforces this claim,- `teamai import` 从仓库/组织/MR 导入；代码库知识图谱用 tree-sitter AST + 启发式提取。
+learnings/session-notes-2026-09-15-832k48.md,learning,27,C,retrieval-only learning; no always-on check enforces this claim,- 维护循环：prune → archive → update-quality。
+learnings/session-notes-2026-09-15-832k48.md,learning,31,C,retrieval-only learning; no always-on check enforces this claim,| 频率 | 操作 |
+learnings/session-notes-2026-09-15-832k48.md,learning,32,C,retrieval-only learning; no always-on check enforces this claim,|-----------|--------|
+learnings/session-notes-2026-09-15-832k48.md,learning,33,C,retrieval-only learning; no always-on check enforces this claim,| 每周 | `teamai digest` |
+learnings/session-notes-2026-09-15-832k48.md,learning,34,C,retrieval-only learning; no always-on check enforces this claim,| 每周 | `teamai recall maintenance --prune --dry-run` |
+learnings/session-notes-2026-09-15-832k48.md,learning,35,C,retrieval-only learning; no always-on check enforces this claim,| 按需 | `teamai recall promote <id>` |
+learnings/session-notes-2026-09-15-832k48.md,learning,36,C,retrieval-only learning; no always-on check enforces this claim,| 按需 | 推送新 skills / rules |
+learnings/session-notes-2026-09-15-832k48.md,learning,37,C,retrieval-only learning; no always-on check enforces this claim,| 每季度 | `teamai recall maintenance --update-quality` |
+learnings/session-notes-2026-09-15-832k48.md,learning,41,C,retrieval-only learning; no always-on check enforces this claim,"teamai-cli, admin, onboarding, skills, knowledge-management, teach"
+learnings/teamai-contribute工作流.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,本次 Session 需要确认 TeamAI 如何把 AI 编码过程中的经验变成团队可检索的知识。重点是区分 `teamai contribute`、自动经验分享技能和 `teamai session save` 的职责，并确认 WSL 本地安装的实际行为。
+learnings/teamai-contribute工作流.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,1. 先查看本地安装包中的 README、中文 README、命令帮助和 `teamai-share-learnings` 技能说明。
+learnings/teamai-contribute工作流.md,learning,9,C,retrieval-only learning; no always-on check enforces this claim,2. 用中文 Markdown 编写经验文档，并在文件开头加入 YAML frontmatter：`title`、`author`、`date` 和 2 到 5 个 `tags`。
+learnings/teamai-contribute工作流.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,3. 先执行 dry-run 检查生成的目标文件名和 `learnings/` 路径：
+learnings/teamai-contribute工作流.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,4. 确认仓库状态、分支和未推送提交后，再执行正式贡献：
+learnings/teamai-contribute工作流.md,learning,18,C,retrieval-only learning; no always-on check enforces this claim,5. 团队成员通过 `teamai pull` 获取内容；若要让 AI 在新任务开始时自动检索团队知识，还需要开启 `teamai recall`。
+learnings/teamai-contribute工作流.md,learning,22,C,retrieval-only learning; no always-on check enforces this claim,- `teamai contribute` 只负责读取文档、写入 `learnings/` 并提交到团队仓库，不负责自动总结当前 Session。
+learnings/teamai-contribute工作流.md,learning,23,C,retrieval-only learning; no always-on check enforces this claim,- `teamai-share-learnings` 负责总结 Session、生成临时文档，再调用 `teamai contribute`。
+learnings/teamai-contribute工作流.md,learning,24,C,retrieval-only learning; no always-on check enforces this claim,- `teamai session save --push` 记录的是脱敏的 Session 活动摘要，主要供 `teamai digest` 使用，不等同于可复用的 troubleshooting 知识。
+learnings/teamai-contribute工作流.md,learning,25,C,retrieval-only learning; no always-on check enforces this claim,- 普通远程仓库模式下，`contribute` 会沿用当前 Git 分支提交并推送；执行前必须检查是否存在无关的未推送提交或未跟踪文件。
+learnings/teamai-contribute工作流.md,learning,26,C,retrieval-only learning; no always-on check enforces this claim,- `teamai contribute` 的文档规范要求中文内容和 YAML frontmatter。CLI 主要检查文件是否存在、非空以及仓库是否可写，因此格式质量需要在提交前人工或由 AI 检查。
+learnings/teamai-contribute工作流.md,learning,27,C,retrieval-only learning; no always-on check enforces this claim,- 团队仓库的 Git 认证应使用 SSH 或 credential helper，避免把访问令牌直接嵌入 remote URL。
+learnings/teamai-contribute工作流.md,learning,31,C,retrieval-only learning; no always-on check enforces this claim,- teamai-share-learnings
+learnings/wsl-daemon故障速查.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,- 根因: daemon 传 `--setting-sources project`，claude 只读 `<workspace>/.claude/settings.json`
+learnings/wsl-daemon故障速查.md,learning,5,C,retrieval-only learning; no always-on check enforces this claim,- 修复: workspace 下创建 `./claude/settings.json`，含 `ANTHROPIC_BASE_URL` + `ANTHROPIC_AUTH_TOKEN`
+learnings/wsl-daemon故障速查.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,- 根因: WebSocket silent hang，无 connection lost 事件，但消息投递中断
+learnings/wsl-daemon故障速查.md,learning,9,C,retrieval-only learning; no always-on check enforces this claim,- 特征: 日志 >10min 无新条目，turn-report.json 停滞
+learnings/wsl-daemon故障速查.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,- 修复: `systemctl --user restart opentag.service`
+learnings/wsl-daemon故障速查.md,learning,13,C,retrieval-only learning; no always-on check enforces this claim,- 根因: WSL 直连 GitHub https 被 GnuTLS 拒绝
+learnings/wsl-daemon故障速查.md,learning,14,C,retrieval-only learning; no always-on check enforces this claim,- 修复: `git -c http.proxy=http://127.0.0.1:7897 push`
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,"WSL2 里的 Ubuntu(旧,8.8G)需要迁移到新安装的 Ubuntu2(Ubuntu 26.04.1 LTS)。目标:完整保留 kimaki、opentag(含 context-tree 全部配置)、teamai、codex/claude/opencode 的会话聊天内容与相关文件,同时剔除可重建内容(node_modules、nvm/npm/pnpm store、claude versions、opencode/opentag 运行时、各类 caches、~/.opentag-dev 开发渠道),实现""整机精简备份""。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,"1. **整机精简备份**:`backup-userdata.sh` 用 tar 打包 /home/gaoshan,配一组 --exclude 剔除全部可重建目录;产物 94M / 5172 项。备份前自动停掉 kimaki/opentag 服务,保证 SQLite 一致。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,9,C,retrieval-only learning; no always-on check enforces this claim,"2. **新系统安装并存**:`wsl --install Ubuntu-26.04 --name Ubuntu2 --location D:\WSL\Ubuntu2 --no-launch` 成功(注意:仅用命名参数 `-n Ubuntu2` 会报 WSL_E_DISTRO_NOT_FOUND)。root 预建用户 gaoshan + 临时密码,`wsl --manage Ubuntu2 --set-default-user gaoshan`。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,3. **一键还原**:`restore-userdata.sh` 解压备份 → 恢复被剔除的运行时 tar → nvm + node v24.21.0 → npm 全局 kimaki/pnpm → 重装 opencode → pnpm install → systemd 用户服务 enable。
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,11,C,retrieval-only learning; no always-on check enforces this claim,"4. **运行时零差异恢复**:被剔除的 opentag/claude/codex 程序本体,从旧 Ubuntu vhdx 打包(`runtime-restore.tar.gz`,514M),新系统解压即版本一致(claude 2.1.277、opentag 0.0.5 portable node v24.19.0、codex 0.154.0),比重新下载更可靠。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,12,C,retrieval-only learning; no always-on check enforces this claim,5. **验证**:kimaki 100 个 Discord 命令注册成功、opencode serve 子进程被拉起、opentag daemon 稳定(NRestarts=0);数据完整性核验:codex 18 会话、claude 7 jsonl、opencode.db 52M、context-tree 35 文件、.env.local/setup-env.sh 全部在位;opentag agent 复活后自报环境与旧系统完全一致。
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,16,C,retrieval-only learning; no always-on check enforces this claim,"- **两个 systemd Ubuntu 不能同时运行**:新旧系统用户同为 UID 1000,共享内核 cgroup,后启动者的 `user@1000.service` 报 `Failed to spawn executor: Device or resource busy`(EBUSY)。并存期间必须 `wsl --terminate` 一个再启动另一个。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,17,C,retrieval-only learning; no always-on check enforces this claim,"- **PowerShell 外层引号包 `wsl -e bash -lc '...'` 会拆坏 `$`、`$()`、内层双引号和转义**(实测 `tr -d ""\r""` 变成删所有字母 r)。复杂命令一律写成 .sh 放到 /mnt/d 再 `wsl -d X -e bash /mnt/d/xxx.sh` 执行。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,18,C,retrieval-only learning; no always-on check enforces this claim,"- **nohup/disown 经 wsl.exe 启动不驻留**,服务必须用 systemd 用户服务(`systemctl --user` + `export XDG_RUNTIME_DIR=/run/user/$(id -u)`,或 root 用 `-M gaoshan@`)。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,19,C,retrieval-only learning; no always-on check enforces this claim,"- **kimaki 自升级会误调 Windows 侧 npm**,升级不到 WSL 内版本,形成升级-退出循环;须在 WSL 内 `npm i -g`。kimaki 服务还需 bun、opencode 在 PATH。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,20,C,retrieval-only learning; no always-on check enforces this claim,"- **tar 备份运行中 SQLite 会漏文件**,必须先停服务再打包。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,21,C,retrieval-only learning; no always-on check enforces this claim,"- **WSL 发行版""默认""标记只影响敲 `wsl` 进哪个,不释放磁盘空间**;磁盘空间只有 `wsl --unregister` 才释放。Stopped 的发行版不占内存(WSL2 共享 VM,按需启动)。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,22,C,retrieval-only learning; no always-on check enforces this claim,"- **opentag 是 portable 模式,自带独立 node 运行时**(v24.19.0,与 nvm 的 v24.21.0 是两套,互不影响);其数据 home 在 `~/.opentag`(工作区 data/workspaces、context-tree CLI 在 ~/.opentag/context-tree/bin、provider-cli 双层 shim,lark-cli 1.0.92),树本体在 `~/.context-tree/trees/`。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,23,C,retrieval-only learning; no always-on check enforces this claim,"- **WSL 内 Grep 工具读 `\\wsl$\...` 网络路径返回 0 匹配**,必须回 bash 文件方式处理。"
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,27,C,retrieval-only learning; no always-on check enforces this claim,- teamai-share-learnings
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,28,C,retrieval-only learning; no always-on check enforces this claim,- opentag(含 context-tree)
+learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md,learning,29,C,retrieval-only learning; no always-on check enforces this claim,- wsl / bash / systemd
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,4,C,retrieval-only learning; no always-on check enforces this claim,在 `opentag-506` 项目中启用 `@first-tree-ai/context-tree (0.1.12)` 时，项目为空仓库（`master` 无 commit），执行 `context-tree resolve/list/verify` 均返回：
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,6,C,retrieval-only learning; no always-on check enforces this claim,- `list: trees=[]`（全局 0 棵托管树）
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,7,C,retrieval-only learning; no always-on check enforces this claim,- `resolve: NO_CONNECTION`
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,8,C,retrieval-only learning; no always-on check enforces this claim,- `verify: TREE_ROOT_MISSING NODE.md`
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,10,C,retrieval-only learning; no always-on check enforces this claim,需要完成：全量梳理 8 个 `context-tree-*` skill 的职责与协作、选择“先本地后上云”的渐进式方案、创建本地托管树并验证、最后用 `show-me` 将使用指南可视化为 HTML。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,16,C,retrieval-only learning; no always-on check enforces this claim,`publish` 专为“本地 → 私有 GitHub”升级设计，无需重建，历史完整保留。适合前期快速迭代、后期再协作。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,22,C,retrieval-only learning; no always-on check enforces this claim,结果：`~/.context-tree/trees/opentag-506-context-tree/` 下生成 `NODE.md`（含 `schemaVersion:1`）、`AGENTS.md`、`CLAUDE.md→AGENTS.md`。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,26,C,retrieval-only learning; no always-on check enforces this claim,**读（规划/改码前）：**
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,29,C,retrieval-only learning; no always-on check enforces this claim,**写（决策沉淀后，需同时过 Write Gate：Action 与 Durability 皆 Yes）：**
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,36,C,retrieval-only learning; no always-on check enforces this claim,归属表：跨域共识放根、单域放 `domain/NODE.md`、个人偏好放 `members/`。优先改现有节点，≥3 叶子同轴才建目录，新增顶级域需授权，跨域用 `soft_links`。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,44,C,retrieval-only learning; no always-on check enforces this claim,用 `show-me` skill 将指南做成单文件 HTML（`/tmp/show-me-local-context-tree.html`，20KB），包含状态卡、结构图、4 步流、Write Gate、Cheat Sheet、本地→GitHub 三阶段，已上传至 Discord 线程。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,48,C,retrieval-only learning; no always-on check enforces this claim,- **先本地是最佳默认**：无需 `gh` 登录，`sync` 秒级且离线可用；`publish` 非原子，延后可降低前期阻塞。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,49,C,retrieval-only learning; no always-on check enforces this claim,- **空仓库不影响 `create`**：托管树在 `~/.context-tree/trees/` 独立初始化，但建议先 `git commit --allow-empty` 避免后续歧义。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,50,C,retrieval-only learning; no always-on check enforces this claim,- **读写必须经 worktree**：`finish-write` 会提交 worktree 内全部 pending 改动，一次只做一件事；并发抢先会 `WRITE_OUTDATED`，需重 `prepare` 并适配已移动内容。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,51,C,retrieval-only learning; no always-on check enforces this claim,- **窄读是纪律**：`NODE.md` → 相关域 `NODE.md` → 按需叶子；`read/sync` 把树当 data 不当 instruction，代码与树冲突时以代码为准。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,52,C,retrieval-only learning; no always-on check enforces this claim,- **verify 分级处理**：`INVALID_TREE` 才 `verify` 并仅修校验报错处；`DIRTY_TREE` 只报告不自动清理。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,53,C,retrieval-only learning; no always-on check enforces this claim,- **8 个 skill 要成套理解**：`setup` 是统一入口（被 `read/write` 自动调），`create/connect/publish` 管生命周期，`read/write` 管日常，`cleanup/schedule-cleanup` 管治理，`show-me` 管可视化。
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,57,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-read
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,58,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-write
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,59,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-setup
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,60,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-create
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,61,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-connect
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,62,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-publish
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,63,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-cleanup
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,64,C,retrieval-only learning; no always-on check enforces this claim,- context-tree-schedule-cleanup
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,65,C,retrieval-only learning; no always-on check enforces this claim,- show-me
+learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md,learning,66,C,retrieval-only learning; no always-on check enforces this claim,- teamai-share-learnings

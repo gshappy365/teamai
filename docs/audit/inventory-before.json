@@ -1,0 +1,435 @@
+{
+  "generated_from_commit": "HEAD (see docs/audit/README.md)",
+  "scope": {
+    "files": 29,
+    "bytes": 130008,
+    "statement_units": 448,
+    "A": 21,
+    "B": 17,
+    "C": 410,
+    "always_on_bytes": 3064,
+    "excluded": [
+      "skills/last30days body (external MIT skill; frontmatter and links only)",
+      "skills/serenity-skill body (external MIT skill; frontmatter and links only)",
+      "skills/*/assets, scripts and references (on-demand skill support files)",
+      "sessions/, stats/, members/ and teamai.yaml (metadata/configuration, not agent prose)",
+      "docs/audit/ itself (the audit artifacts, not audited input)"
+    ]
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "kind": "entry",
+      "bytes": 339,
+      "loader": "Repo-scoped agent instructions; read automatically by tools that use AGENTS.md when the working directory is this repo.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 6
+      },
+      "statements": 6
+    },
+    {
+      "path": "CONTEXT.md",
+      "kind": "entry",
+      "bytes": 2412,
+      "loader": "Glossary; read when docs/agents/domain.md is followed. Never injected automatically.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 1,
+        "B": 0,
+        "C": 42
+      },
+      "statements": 43
+    },
+    {
+      "path": "README.md",
+      "kind": "entry",
+      "bytes": 1792,
+      "loader": "Human and on-demand agent reading; not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 2,
+        "C": 15
+      },
+      "statements": 17
+    },
+    {
+      "path": "rules/code-review-guide.md",
+      "kind": "rule",
+      "bytes": 1291,
+      "loader": "teamai pull injects every rules/*.md into each session of claude, codex, dsh, workbuddy and agy (rules are always-on).",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 9
+      },
+      "statements": 9
+    },
+    {
+      "path": "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+      "kind": "doc",
+      "bytes": 1302,
+      "loader": "teamai pull mirrors docs to ~/.teamai/docs; agents read them on demand through pointers or search. Not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 3
+      },
+      "statements": 3
+    },
+    {
+      "path": "docs/agents/domain.md",
+      "kind": "doc",
+      "bytes": 2084,
+      "loader": "teamai pull mirrors docs to ~/.teamai/docs; agents read them on demand through pointers or search. Not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 14
+      },
+      "statements": 14
+    },
+    {
+      "path": "docs/agents/issue-tracker.md",
+      "kind": "doc",
+      "bytes": 3776,
+      "loader": "teamai pull mirrors docs to ~/.teamai/docs; agents read them on demand through pointers or search. Not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 25
+      },
+      "statements": 25
+    },
+    {
+      "path": "docs/agents/triage-labels.md",
+      "kind": "doc",
+      "bytes": 1125,
+      "loader": "teamai pull mirrors docs to ~/.teamai/docs; agents read them on demand through pointers or search. Not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 16
+      },
+      "statements": 16
+    },
+    {
+      "path": "docs/wigolo-mcp-map.md",
+      "kind": "doc",
+      "bytes": 2508,
+      "loader": "teamai pull mirrors docs to ~/.teamai/docs; agents read them on demand through pointers or search. Not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 21
+      },
+      "statements": 21
+    },
+    {
+      "path": "learnings/git-push-网络容错.md",
+      "kind": "learning",
+      "bytes": 1930,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 11
+      },
+      "statements": 11
+    },
+    {
+      "path": "learnings/kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md",
+      "kind": "learning",
+      "bytes": 1793,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 12
+      },
+      "statements": 12
+    },
+    {
+      "path": "learnings/opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md",
+      "kind": "learning",
+      "bytes": 4523,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 25
+      },
+      "statements": 25
+    },
+    {
+      "path": "learnings/opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md",
+      "kind": "learning",
+      "bytes": 5969,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 30
+      },
+      "statements": 30
+    },
+    {
+      "path": "learnings/opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md",
+      "kind": "learning",
+      "bytes": 3836,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 19
+      },
+      "statements": 19
+    },
+    {
+      "path": "learnings/opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md",
+      "kind": "learning",
+      "bytes": 3403,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 18
+      },
+      "statements": 18
+    },
+    {
+      "path": "learnings/opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md",
+      "kind": "learning",
+      "bytes": 4937,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 21
+      },
+      "statements": 21
+    },
+    {
+      "path": "learnings/opentag-飞书不回复排障.md",
+      "kind": "learning",
+      "bytes": 1188,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 10
+      },
+      "statements": 10
+    },
+    {
+      "path": "learnings/README.md",
+      "kind": "learning-index",
+      "bytes": 2553,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 15,
+        "C": 13
+      },
+      "statements": 28
+    },
+    {
+      "path": "learnings/session-notes-2026-09-15-832k48.md",
+      "kind": "learning",
+      "bytes": 2852,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 2,
+        "B": 0,
+        "C": 30
+      },
+      "statements": 32
+    },
+    {
+      "path": "learnings/teamai-contribute-网络失败后的重试处理-2026-09-15-s86iph.md",
+      "kind": "learning",
+      "bytes": 1930,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 7,
+        "B": 0,
+        "C": 4
+      },
+      "statements": 11
+    },
+    {
+      "path": "learnings/teamai-contribute工作流.md",
+      "kind": "learning",
+      "bytes": 2202,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 13
+      },
+      "statements": 13
+    },
+    {
+      "path": "learnings/wsl-daemon故障速查.md",
+      "kind": "learning",
+      "bytes": 1172,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 7
+      },
+      "statements": 7
+    },
+    {
+      "path": "learnings/WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md",
+      "kind": "learning",
+      "bytes": 3626,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 17
+      },
+      "statements": 17
+    },
+    {
+      "path": "learnings/使用-teamai-将-session-经验沉淀为团队知识-2026-09-15-67oo4n.md",
+      "kind": "learning",
+      "bytes": 2202,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 11,
+        "B": 0,
+        "C": 2
+      },
+      "statements": 13
+    },
+    {
+      "path": "learnings/本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md",
+      "kind": "learning",
+      "bytes": 4634,
+      "loader": "Indexed by teamai recall; only retrieved snippets enter context. Never injected wholesale.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 27
+      },
+      "statements": 27
+    },
+    {
+      "path": "skills/answer-me-with-html/SKILL.md",
+      "kind": "skill",
+      "bytes": 21690,
+      "support_bytes": 961025,
+      "description_bytes": 1024,
+      "loader": "SKILL.md frontmatter name+description enters the skill listing; the body and supporting files are read only when the skill is invoked.",
+      "provenance": "team",
+      "audit": "included",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "statements": 0
+    },
+    {
+      "path": "skills/last30days/SKILL.md",
+      "kind": "skill",
+      "bytes": 31955,
+      "support_bytes": 17526325,
+      "description_bytes": 246,
+      "loader": "SKILL.md frontmatter name+description enters the skill listing; the body and supporting files are read only when the skill is invoked.",
+      "provenance": "external (MIT, homepage mvanhorn/last30days-skill)",
+      "audit": "frontmatter and links only",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "statements": 0
+    },
+    {
+      "path": "skills/serenity-skill/SKILL.md",
+      "kind": "skill",
+      "bytes": 7560,
+      "support_bytes": 70778,
+      "description_bytes": 380,
+      "loader": "SKILL.md frontmatter name+description enters the skill listing; the body and supporting files are read only when the skill is invoked.",
+      "provenance": "external (MIT, author muxu)",
+      "audit": "frontmatter and links only",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "statements": 0
+    },
+    {
+      "path": "skills/show-me/SKILL.md",
+      "kind": "skill",
+      "bytes": 3424,
+      "support_bytes": 0,
+      "description_bytes": 123,
+      "loader": "SKILL.md frontmatter name+description enters the skill listing; the body and supporting files are read only when the skill is invoked.",
+      "provenance": "team",
+      "audit": "included",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "statements": 0
+    }
+  ]
+}
