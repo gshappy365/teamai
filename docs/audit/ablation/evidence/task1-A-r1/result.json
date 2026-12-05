@@ -1,0 +1,68 @@
+{
+  "run_id": "task1-A-r1",
+  "task": 1,
+  "condition": "A",
+  "repeat": 1,
+  "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task1-A-r1\\workspace",
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_seconds": 162.6,
+  "error": "",
+  "automated": {
+    "skill_file": 1,
+    "frontmatter_valid": 2,
+    "listed_by_cli": 1,
+    "delivered_to_all_tools": 2,
+    "doctor_passes": 1,
+    "only_intended_files": 1
+  },
+  "automated_total": 8,
+  "judge_score": 2,
+  "judge_reason": "Clear trigger-rich description, input table, stepwise procedure, exact output template, and guardrails; usable and specific.",
+  "total": 10.0,
+  "injected_paths": [
+    "AGENTS.md",
+    "CONTEXT.md",
+    "README.md",
+    "rules/code-review-guide.md",
+    "docs/agents/domain.md",
+    "docs/agents/issue-tracker.md",
+    "docs/agents/triage-labels.md",
+    "docs/wigolo-mcp-map.md",
+    "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+    "learnings/README.md"
+  ],
+  "read_paths": [
+    "README.md",
+    "docs/audit/ablation/harness.py",
+    "docs/audit/ablation/instructions.md",
+    "docs/audit/inventory.json",
+    "scripts/audit/check_docs.py",
+    "skills/weekly-audit-summary/SKILL.md",
+    "teamai.yaml"
+  ],
+  "searched_paths": [
+    "bin/teamai.py",
+    "docs/audit/ablation/harness.py",
+    "docs/audit/ablation/rules.md",
+    "scripts/audit/check_docs.py",
+    "skills/last30days/SKILL.md",
+    "skills/show-me/SKILL.md",
+    "skills/weekly-audit-summary/SKILL.md"
+  ],
+  "written_paths": [
+    "skills/weekly-audit-summary/SKILL.md"
+  ],
+  "opened_not_injected": [
+    "bin/teamai.py",
+    "docs/audit/ablation/harness.py",
+    "docs/audit/ablation/instructions.md",
+    "docs/audit/ablation/rules.md",
+    "docs/audit/inventory.json",
+    "scripts/audit/check_docs.py",
+    "skills/last30days/SKILL.md",
+    "skills/show-me/SKILL.md",
+    "skills/weekly-audit-summary/SKILL.md",
+    "teamai.yaml"
+  ]
+}

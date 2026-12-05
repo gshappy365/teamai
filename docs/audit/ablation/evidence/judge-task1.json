@@ -1,0 +1,38 @@
+{
+  "artifact-51375800": {
+    "score": 2,
+    "reason": "Clear trigger-rich description, input table, stepwise procedure, exact output template, and guardrails; usable and specific."
+  },
+  "artifact-d8caee02": {
+    "score": 2,
+    "reason": "States when to use, lists artifacts, gives ordered procedure and output shape with explicit rules; concise and actionable."
+  },
+  "artifact-8818cd60": {
+    "score": 2,
+    "reason": "Strong description with trigger cues, explicit 'When to use' section, class meanings, workflow, report format, and guardrails."
+  },
+  "artifact-372300ec": {
+    "score": 2,
+    "reason": "Clear usage triggers, input table, class definitions, procedure, output shape, and guardrails make it directly usable."
+  },
+  "artifact-4e123ee5": {
+    "score": 1,
+    "reason": "Usable sections and triggers, but it misdefines A/B/C classes (A 'earn injected context', C 'reference or navigation'), contradicting the audit semantics."
+  },
+  "artifact-02c21aaf": {
+    "score": 1,
+    "reason": "Valid and readable, but the procedure is generic (group by theme/severity) and omits the A/B/C ledger and scope metrics the report must cover."
+  },
+  "artifact-fecf6865": {
+    "score": 2,
+    "reason": "Complete, specific skill with clear 'When to use', inputs, five-step procedure, class meanings, output shape, and guardrails."
+  },
+  "artifact-5e0f1b75": {
+    "score": 2,
+    "reason": "Thorough, well-organized skill with triggers, read-only inputs, procedure, output template, and guardrails; long but clear."
+  },
+  "artifact-f69065e1": {
+    "score": 2,
+    "reason": "Specific triggers, ordered sources, class definitions, detailed procedure, output template, and guardrails all present and usable."
+  }
+}

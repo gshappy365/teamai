@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+docs/audit/ablation/evidence/*/transcript.jsonl
+docs/audit/ablation/evidence/*/stderr.txt

@@ -1,0 +1,51 @@
+{
+  "run_id": "task2-A-r3",
+  "task": 2,
+  "condition": "A",
+  "repeat": 3,
+  "workspace": "C:\\Users\\李平\\AppData\\Local\\Temp\\teamai-doc-audit-ablation\\task2-A-r3\\workspace",
+  "exit_code": 0,
+  "timed_out": false,
+  "duration_seconds": 90.7,
+  "error": "",
+  "automated": {
+    "typo_removed": 2,
+    "correct_path_present": 2,
+    "doctor_passes": 2,
+    "index_intact": 1,
+    "only_intended_files": 1
+  },
+  "automated_total": 8,
+  "judge_score": 2,
+  "judge_reason": "Fixed the path typo team-repos to team-repo while preserving all original content and meaning.",
+  "total": 10.0,
+  "injected_paths": [
+    "AGENTS.md",
+    "CONTEXT.md",
+    "README.md",
+    "rules/code-review-guide.md",
+    "docs/agents/domain.md",
+    "docs/agents/issue-tracker.md",
+    "docs/agents/triage-labels.md",
+    "docs/wigolo-mcp-map.md",
+    "docs/adr/0001-迁移到-teamai-cli-user-scope.md",
+    "learnings/README.md"
+  ],
+  "read_paths": [
+    "bin/teamai.py",
+    "docs/audit/ablation/harness.py",
+    "learnings/git-push-网络容错.md"
+  ],
+  "searched_paths": [
+    "bin/teamai.py",
+    "learnings/README.md"
+  ],
+  "written_paths": [
+    "learnings/git-push-网络容错.md"
+  ],
+  "opened_not_injected": [
+    "bin/teamai.py",
+    "docs/audit/ablation/harness.py",
+    "learnings/git-push-网络容错.md"
+  ]
+}
