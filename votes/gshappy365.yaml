@@ -15,10 +15,10 @@ votes:
     last_recalled_at: 2026-11-12T07:35:04.339Z
     recalled_session_count: 4
   opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk:
-    recalled_count: 4
+    recalled_count: 5
     upvoted_count: 0
-    last_recalled_at: 2026-12-05T03:25:49.305Z
-    recalled_session_count: 3
+    last_recalled_at: 2026-12-05T06:08:36.976Z
+    recalled_session_count: 4
   opentag-codex-运行时缺失代理-2026-09-19-yxs0hw:
     recalled_count: 2
     upvoted_count: 0
@@ -58,9 +58,10 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-10-10T07:46:31.229Z
   WSL2 Ubuntu 整机精简备份与迁移到新发行版实战:
-    recalled_count: 2
+    recalled_count: 3
     upvoted_count: 0
-    last_recalled_at: 2026-11-03T23:57:47.722Z
+    last_recalled_at: 2026-12-05T06:08:36.976Z
+    recalled_session_count: 3
   teamai-contribute-网络失败后的重试处理-2026-09-15-s86iph:
     recalled_count: 1
     upvoted_count: 0
@@ -85,11 +86,11 @@ votes:
     last_recalled_at: 2026-12-05T03:26:28.888Z
     recalled_session_count: 2
   wigolo-mcp-map:
-    recalled_count: 8
+    recalled_count: 9
     upvoted_count: 1
-    last_recalled_at: 2026-12-05T03:25:49.305Z
+    last_recalled_at: 2026-12-05T06:08:36.976Z
     last_upvoted_at: 2026-11-16T06:13:42.709Z
-    recalled_session_count: 8
+    recalled_session_count: 9
   setup-matt-pocock-skills:
     recalled_count: 1
     upvoted_count: 0
@@ -103,10 +104,10 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 9
+    recalled_count: 10
     upvoted_count: 0
-    last_recalled_at: 2026-12-05T03:26:28.888Z
-    recalled_session_count: 4
+    last_recalled_at: 2026-12-05T06:08:36.976Z
+    recalled_session_count: 5
   show-me:
     recalled_count: 1
     upvoted_count: 0
@@ -144,13 +145,12 @@ votes:
     last_recalled_at: 2026-11-17T07:44:26.580Z
     recalled_session_count: 1
   agents/domain:
-    recalled_count: 1
+    recalled_count: 2
     upvoted_count: 0
-    last_recalled_at: 2026-11-17T07:44:26.580Z
-    recalled_session_count: 1
+    last_recalled_at: 2026-12-05T06:08:36.976Z
+    recalled_session_count: 2
 deltas: {}
 deliveredSyncIds:
-  - c67c069f-67e9-46e5-93eb-0a1378344017
   - 7f79e1cc-fe2e-418c-9069-3e8dd7cc72c1
   - 66726a55-7e47-4c18-9a44-1a21b85ca7c5
   - 432c79a4-29bc-440f-bdef-dd95574ebdf2
@@ -160,3 +160,4 @@ deliveredSyncIds:
   - 83035809-b437-4b15-b8f9-417cd10768f8
   - 1db1450b-af56-4e8c-8fd4-e273b9dbd4a6
   - 48dd8fe8-78f6-4bc0-b583-993720d471b5
+  - 39faa667-b9b8-4ce6-a67f-16dd85e0454d
