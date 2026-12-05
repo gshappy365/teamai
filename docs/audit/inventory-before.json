@@ -4,9 +4,9 @@
     "files": 29,
     "bytes": 130008,
     "statement_units": 448,
-    "A": 21,
+    "A": 36,
     "B": 17,
-    "C": 410,
+    "C": 395,
     "always_on_bytes": 3064,
     "excluded": [
       "skills/last30days body (external MIT skill; frontmatter and links only)",
@@ -109,9 +109,9 @@
       "provenance": "team",
       "audit": "full",
       "classes": {
-        "A": 0,
+        "A": 15,
         "B": 0,
-        "C": 25
+        "C": 10
       },
       "statements": 25
     },

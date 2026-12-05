@@ -1,12 +1,12 @@
 {
   "generated_from_commit": "HEAD (see docs/audit/README.md)",
   "scope": {
-    "files": 27,
-    "bytes": 119112,
-    "statement_units": 376,
+    "files": 28,
+    "bytes": 120860,
+    "statement_units": 407,
     "A": 0,
     "B": 21,
-    "C": 355,
+    "C": 386,
     "always_on_bytes": 2823,
     "excluded": [
       "skills/last30days body (external MIT skill; frontmatter and links only)",
@@ -86,6 +86,20 @@
         "C": 3
       },
       "statements": 3
+    },
+    {
+      "path": "docs/adr/0002-enforce-agent-facing-docs.md",
+      "kind": "doc",
+      "bytes": 1748,
+      "loader": "teamai pull mirrors docs to ~/.teamai/docs; agents read them on demand through pointers or search. Not injected.",
+      "provenance": "team",
+      "audit": "full",
+      "classes": {
+        "A": 0,
+        "B": 0,
+        "C": 31
+      },
+      "statements": 31
     },
     {
       "path": "docs/agents/domain.md",

@@ -78,6 +78,37 @@ rules/code-review-guide.md,rule,11,C,"judgment, history, trigger or trade-off; n
 docs/adr/0001-迁移到-teamai-cli-user-scope.md,doc,3,C,navigation or historical context; the check is not triggered by this sentence,此前本机以手动方式部署团队资源：仓库克隆到 `~/.agents/teamai`，用 Windows junction 将 53 个 skill 链接进 5 个 AI 工具的扫描目录（claude/codex/opencode/workbuddy/豆包工作），并手工编辑 4 个工具的 MCP 配置文件。我们决定全面迁移到官方 teamai-cli（npm 包 `teamai-cli`），以 user scope 安装，仓库由 CLI 克隆到 `~/.teamai/team-repo`，skills/rules/docs/env/MCP 全部自动分发。
 docs/adr/0001-迁移到-teamai-cli-user-scope.md,doc,5,C,navigation or historical context; the check is not triggered by this sentence,"替代方案：保留手动 junction 体系仅修补仓库内容——被放弃，因为它没有诊断能力（无从验证资源真正送达）、每次资源变更需手工同步 5 个目录，且 `teamai.yaml` 本就是官方 CLI 格式，维护两套分发机制成本更高。project scope——被放弃，因为需求是""本机全局的公共路径自动发现""，user scope 正是官方定义的对应机制。"
 docs/adr/0001-迁移到-teamai-cli-user-scope.md,doc,7,C,navigation or historical context; the check is not triggered by this sentence,后果：手动部署已退役（内容备份于 `~/.agents/teamai-manual-backup`，配置备份于 `~/.agents/_teamai-migrate-20261004-062439`）；weknora 知识库暂不安装（已从 `mcp/mcp.yaml` 移除，待需要时再接入）；豆包工作不在官方工具列表，通过 `.agents/skills` 下的 junction 指向官方 clone 继续消费同一份资源。
+docs/adr/0002-enforce-agent-facing-docs.md,doc,3,C,navigation or historical context; the check is not triggered by this sentence,Status: accepted.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,3,C,navigation or historical context; the check is not triggered by this sentence,Date: 2026-12-05.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,7,C,navigation or historical context; the check is not triggered by this sentence,"The documentation audit found duplicated learnings, stale tree claims and"
+docs/adr/0002-enforce-agent-facing-docs.md,doc,8,C,navigation or historical context; the check is not triggered by this sentence,commands that only repeated CLI help.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,8,C,navigation or historical context; the check is not triggered by this sentence,Nothing in the repository tested those
+docs/adr/0002-enforce-agent-facing-docs.md,doc,9,C,navigation or historical context; the check is not triggered by this sentence,"claims, so they could drift again after this cleanup."
+docs/adr/0002-enforce-agent-facing-docs.md,doc,9,C,navigation or historical context; the check is not triggered by this sentence,`teamai doctor` validates
+docs/adr/0002-enforce-agent-facing-docs.md,doc,10,C,navigation or historical context; the check is not triggered by this sentence,"the installed resources but needs per-machine credentials, so it cannot be the"
+docs/adr/0002-enforce-agent-facing-docs.md,doc,11,C,navigation or historical context; the check is not triggered by this sentence,only gate in CI.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,15,C,navigation or historical context; the check is not triggered by this sentence,`scripts/audit/check_docs.py` is the repository's static documentation gate.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,16,C,navigation or historical context; the check is not triggered by this sentence,`.github/workflows/docs-audit.yml` runs it with `--strict --online` on every
+docs/adr/0002-enforce-agent-facing-docs.md,doc,17,C,navigation or historical context; the check is not triggered by this sentence,push to `main` and every pull request.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,17,C,navigation or historical context; the check is not triggered by this sentence,It enforces skill frontmatter and
+docs/adr/0002-enforce-agent-facing-docs.md,doc,18,C,navigation or historical context; the check is not triggered by this sentence,"directory/name consistency, rule registration, the learnings index, relative"
+docs/adr/0002-enforce-agent-facing-docs.md,doc,19,C,navigation or historical context; the check is not triggered by this sentence,"links, repository paths, README coverage, duplicate files and paragraphs, the"
+docs/adr/0002-enforce-agent-facing-docs.md,doc,20,C,navigation or historical context; the check is not triggered by this sentence,"triage-label mirror, secret patterns, and the ablation pre-registration hash."
+docs/adr/0002-enforce-agent-facing-docs.md,doc,22,C,navigation or historical context; the check is not triggered by this sentence,`teamai doctor` stays a local check.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,22,C,navigation or historical context; the check is not triggered by this sentence,Contributors run it after changing
+docs/adr/0002-enforce-agent-facing-docs.md,doc,23,C,navigation or historical context; the check is not triggered by this sentence,"`skills/`, `rules/`, `mcp/` or `env/` because CI cannot reproduce the installed"
+docs/adr/0002-enforce-agent-facing-docs.md,doc,24,C,navigation or historical context; the check is not triggered by this sentence,tools.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,24,C,navigation or historical context; the check is not triggered by this sentence,The audit report records this as the remaining verification gap.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,28,C,navigation or historical context; the check is not triggered by this sentence,"- A prose change that breaks a link, path, index row or frontmatter fails CI."
+docs/adr/0002-enforce-agent-facing-docs.md,doc,29,C,navigation or historical context; the check is not triggered by this sentence,"- An intentional exception belongs in the allowlist constants in the script,"
+docs/adr/0002-enforce-agent-facing-docs.md,doc,30,C,navigation or historical context; the check is not triggered by this sentence,"with a comment explaining why, rather than in a skipped check."
+docs/adr/0002-enforce-agent-facing-docs.md,doc,31,C,navigation or historical context; the check is not triggered by this sentence,- Deleting a resource uses `teamai remove`; deleting a learning also removes
+docs/adr/0002-enforce-agent-facing-docs.md,doc,32,C,navigation or historical context; the check is not triggered by this sentence,its index row in the same change.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,33,C,navigation or historical context; the check is not triggered by this sentence,- The audit's ablation did not show that more injected text improves task
+docs/adr/0002-enforce-agent-facing-docs.md,doc,34,C,navigation or historical context; the check is not triggered by this sentence,scores; it reached the automated ceiling in every condition.
+docs/adr/0002-enforce-agent-facing-docs.md,doc,34,C,navigation or historical context; the check is not triggered by this sentence,The check
+docs/adr/0002-enforce-agent-facing-docs.md,doc,35,C,navigation or historical context; the check is not triggered by this sentence,"therefore enforces structure and accuracy, not a minimum amount of prose."
+docs/adr/0002-enforce-agent-facing-docs.md,doc,37,C,navigation or historical context; the check is not triggered by this sentence,Evidence and limits: `docs/audit/README.md`.
 docs/agents/domain.md,doc,3,C,"judgment, history, trigger or trade-off; no check can settle it",Read this before exploring the repository for a design or naming decision.
 docs/agents/domain.md,doc,5,C,"judgment, history, trigger or trade-off; no check can settle it",- Read `CONTEXT.md` at the repository root. It is the glossary; use its terms and avoid the synonyms it marks.
 docs/agents/domain.md,doc,6,C,"judgment, history, trigger or trade-off; no check can settle it","- Read the ADRs under `docs/adr/` that touch the area you are about to change. If a file is missing, proceed silently; do not ask for it to be created."

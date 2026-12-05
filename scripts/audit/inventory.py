@@ -174,6 +174,7 @@ B_PATTERNS = [
 ]
 A_PATTERNS = [
     (re.compile(r"^gh (issue|pr|api) "), "gh CLI help expresses the syntax"),
+    (re.compile(r"\*\*(?:Create|Read|List|Comment|Apply|Close|Map|Child ticket|Blocking|Frontier|Claim|Resolve)[^*]*\*\*.*`gh "), "gh CLI help expresses the syntax"),
     (re.compile(r"^git -C |^git push|^git status|^git log"), "git CLI help expresses the syntax"),
     (re.compile(r"Junction|hooks/hooks\.yaml|culture\.md"), "contradicted by the current repository tree"),
 ]
