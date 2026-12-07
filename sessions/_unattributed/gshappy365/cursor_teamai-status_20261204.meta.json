@@ -1,0 +1,57 @@
+{
+  "agent": {
+    "v": 1,
+    "tool": {
+      "name": "cursor"
+    },
+    "model": {
+      "requested": "default"
+    },
+    "team": {
+      "revision": "2063489691d0477b9c5f9459fb4b8833939da951",
+      "localChanges": true,
+      "selection": {
+        "scope": "user",
+        "additionalRoles": [],
+        "projects": []
+      }
+    },
+    "project": {
+      "commit": "b3285ad2f3fb607d259d00ab7d069101f211c251",
+      "dirty": false
+    },
+    "teamai": "0.30.0",
+    "driver": "session"
+  },
+  "origin": {
+    "platform": "cursor",
+    "title": "teamai status",
+    "author": "gshappy365",
+    "cwd": "",
+    "repoIdentity": null,
+    "createdAt": "2026-12-04T07:55:21.530Z",
+    "sessionId": "a4728e49-a486-42af-9bb6-43ead1e6ceca"
+  },
+  "migration": {
+    "migratedAt": null,
+    "sourcePlatform": null,
+    "targetPlatform": null,
+    "fidelityScore": 1,
+    "degradations": []
+  },
+  "sync": {
+    "version": 1,
+    "pushedAt": "2026-12-07T06:54:14.264Z"
+  },
+  "status": "active",
+  "commits": {
+    "start": {
+      "commit": "b3285ad2f3fb607d259d00ab7d069101f211c251",
+      "dirty": false
+    },
+    "end": {
+      "commit": "b3285ad2f3fb607d259d00ab7d069101f211c251",
+      "dirty": false
+    }
+  }
+}

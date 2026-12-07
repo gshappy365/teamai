@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "repoIdentity": null,
+  "updatedAt": "2026-12-07T06:54:14.266Z",
+  "sessions": [
+    {
+      "sessionName": "cursor_teamai-status_20261204",
+      "author": "gshappy365",
+      "platform": "cursor",
+      "title": "teamai status",
+      "cwd": "",
+      "repoIdentity": null,
+      "messageCount": 55,
+      "createdAt": "2026-12-04T07:55:21.530Z",
+      "updatedAt": "2026-12-07T06:54:08.860Z",
+      "status": "active",
+      "sessionId": "a4728e49-a486-42af-9bb6-43ead1e6ceca",
+      "teamRevision": "2063489691d0477b9c5f9459fb4b8833939da951",
+      "commits": {
+        "start": {
+          "commit": "b3285ad2f3fb607d259d00ab7d069101f211c251",
+          "dirty": false
+        },
+        "end": {
+          "commit": "b3285ad2f3fb607d259d00ab7d069101f211c251",
+          "dirty": false
+        }
+      }
+    }
+  ]
+}
