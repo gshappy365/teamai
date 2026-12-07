@@ -81,9 +81,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-01T10:07:44.530Z
   agents/issue-tracker:
-    recalled_count: 6
+    recalled_count: 7
     upvoted_count: 0
-    last_recalled_at: 2026-12-07T06:49:12.809Z
+    last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 5
   wigolo-mcp-map:
     recalled_count: 11
@@ -104,9 +104,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 11
+    recalled_count: 12
     upvoted_count: 0
-    last_recalled_at: 2026-12-07T06:49:12.809Z
+    last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 8
   show-me:
     recalled_count: 1
@@ -145,9 +145,9 @@ votes:
     last_recalled_at: 2026-11-17T07:44:26.580Z
     recalled_session_count: 1
   agents/domain:
-    recalled_count: 3
+    recalled_count: 4
     upvoted_count: 0
-    last_recalled_at: 2026-12-07T06:49:12.809Z
+    last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 3
   adr/0002-enforce-agent-facing-docs:
     recalled_count: 1
@@ -175,13 +175,17 @@ votes:
     last_recalled_at: 2026-12-07T03:38:24.140Z
     recalled_session_count: 1
   code-review-guide:
+    recalled_count: 2
+    upvoted_count: 0
+    last_recalled_at: 2026-12-07T07:00:42.737Z
+    recalled_session_count: 1
+  agents/triage-labels:
     recalled_count: 1
     upvoted_count: 0
-    last_recalled_at: 2026-12-07T06:49:12.809Z
+    last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - a1b24d2b-d968-42ec-ad47-c3d112c2d6ac
   - 941a5af8-5109-46e8-8734-c001ac06e972
   - f5f8aa41-ae60-43e5-ac76-625133e1ffb7
   - 83035809-b437-4b15-b8f9-417cd10768f8
@@ -191,3 +195,4 @@ deliveredSyncIds:
   - 7ca41b23-797a-4035-bfc0-03c44c8a93e4
   - 093ae725-3f78-45db-acb0-8c698eafe11f
   - fe933314-d141-42a3-be2d-bd986ce1a74b
+  - 2876bf49-c4b1-482c-a415-c16c344f6d84
