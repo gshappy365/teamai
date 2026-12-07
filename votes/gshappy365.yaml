@@ -29,10 +29,10 @@ votes:
     last_recalled_at: 2026-11-17T07:44:18.495Z
     recalled_session_count: 8
   本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2:
-    recalled_count: 7
+    recalled_count: 8
     upvoted_count: 0
-    last_recalled_at: 2026-11-12T08:24:03.222Z
-    recalled_session_count: 7
+    last_recalled_at: 2026-12-07T03:38:24.140Z
+    recalled_session_count: 8
   kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24:
     recalled_count: 6
     upvoted_count: 0
@@ -86,11 +86,11 @@ votes:
     last_recalled_at: 2026-12-05T03:26:28.888Z
     recalled_session_count: 4
   wigolo-mcp-map:
-    recalled_count: 10
+    recalled_count: 11
     upvoted_count: 1
-    last_recalled_at: 2026-12-05T07:43:17.560Z
+    last_recalled_at: 2026-12-07T03:38:24.140Z
     last_upvoted_at: 2026-11-16T06:13:42.709Z
-    recalled_session_count: 11
+    recalled_session_count: 12
   setup-matt-pocock-skills:
     recalled_count: 1
     upvoted_count: 0
@@ -155,18 +155,27 @@ votes:
     last_recalled_at: 2026-12-05T07:43:17.560Z
     recalled_session_count: 1
   audit/README:
-    recalled_count: 1
+    recalled_count: 2
     upvoted_count: 0
-    last_recalled_at: 2026-12-05T07:43:17.560Z
-    recalled_session_count: 1
+    last_recalled_at: 2026-12-07T03:38:24.140Z
+    recalled_session_count: 2
   audit/ablation/rules:
     recalled_count: 1
     upvoted_count: 0
     last_recalled_at: 2026-12-05T07:43:17.560Z
     recalled_session_count: 1
+  README:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-07T03:38:24.140Z
+    recalled_session_count: 1
+  audit/ablation/README:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-07T03:38:24.140Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 66726a55-7e47-4c18-9a44-1a21b85ca7c5
   - 432c79a4-29bc-440f-bdef-dd95574ebdf2
   - a1b24d2b-d968-42ec-ad47-c3d112c2d6ac
   - 941a5af8-5109-46e8-8734-c001ac06e972
@@ -176,3 +185,4 @@ deliveredSyncIds:
   - 48dd8fe8-78f6-4bc0-b583-993720d471b5
   - 39faa667-b9b8-4ce6-a67f-16dd85e0454d
   - 7ca41b23-797a-4035-bfc0-03c44c8a93e4
+  - 093ae725-3f78-45db-acb0-8c698eafe11f
