@@ -75,7 +75,7 @@ votes:
     recalled_count: 6
     upvoted_count: 0
     last_recalled_at: 2026-12-07T09:02:43.776Z
-    recalled_session_count: 6
+    recalled_session_count: 7
   prototype:
     recalled_count: 1
     upvoted_count: 0
@@ -191,7 +191,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 83035809-b437-4b15-b8f9-417cd10768f8
   - 1db1450b-af56-4e8c-8fd4-e273b9dbd4a6
   - 48dd8fe8-78f6-4bc0-b583-993720d471b5
   - 39faa667-b9b8-4ce6-a67f-16dd85e0454d
@@ -201,3 +200,4 @@ deliveredSyncIds:
   - 2876bf49-c4b1-482c-a415-c16c344f6d84
   - 8c009bed-32d4-4b6d-8dcb-f11c3c088702
   - 14dbbfc6-08b2-4d00-8124-5a675d44a6d6
+  - 9c0f7cf6-8d6f-4d14-938f-eba40daf5e4f
