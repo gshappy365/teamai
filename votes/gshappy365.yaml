@@ -1,10 +1,10 @@
 version: 2
 votes:
   opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj:
-    recalled_count: 6
+    recalled_count: 7
     upvoted_count: 0
-    last_recalled_at: 2026-11-12T07:35:04.339Z
-    recalled_session_count: 6
+    last_recalled_at: 2026-12-07T08:59:10.887Z
+    recalled_session_count: 7
   opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc:
     recalled_count: 2
     upvoted_count: 0
@@ -49,10 +49,10 @@ votes:
     last_recalled_at: 2026-12-07T06:49:12.809Z
     recalled_session_count: 7
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
-    recalled_count: 4
+    recalled_count: 5
     upvoted_count: 0
-    last_recalled_at: 2026-11-16T07:02:37.833Z
-    recalled_session_count: 3
+    last_recalled_at: 2026-12-07T08:59:10.887Z
+    recalled_session_count: 4
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
     recalled_count: 4
     upvoted_count: 0
@@ -86,11 +86,11 @@ votes:
     last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 5
   wigolo-mcp-map:
-    recalled_count: 11
+    recalled_count: 12
     upvoted_count: 1
-    last_recalled_at: 2026-12-07T03:38:24.140Z
+    last_recalled_at: 2026-12-07T08:59:10.887Z
     last_upvoted_at: 2026-11-16T06:13:42.709Z
-    recalled_session_count: 12
+    recalled_session_count: 13
   setup-matt-pocock-skills:
     recalled_count: 1
     upvoted_count: 0
@@ -104,9 +104,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 12
+    recalled_count: 13
     upvoted_count: 0
-    last_recalled_at: 2026-12-07T07:00:42.737Z
+    last_recalled_at: 2026-12-07T08:59:10.887Z
     recalled_session_count: 8
   show-me:
     recalled_count: 1
@@ -184,9 +184,13 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 1
+  skills123-外部教程接入选型-专题知识库而非技能包-2026-12-07-usmsmf:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-07T08:59:10.887Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 941a5af8-5109-46e8-8734-c001ac06e972
   - f5f8aa41-ae60-43e5-ac76-625133e1ffb7
   - 83035809-b437-4b15-b8f9-417cd10768f8
   - 1db1450b-af56-4e8c-8fd4-e273b9dbd4a6
@@ -196,3 +200,4 @@ deliveredSyncIds:
   - 093ae725-3f78-45db-acb0-8c698eafe11f
   - fe933314-d141-42a3-be2d-bd986ce1a74b
   - 2876bf49-c4b1-482c-a415-c16c344f6d84
+  - 8c009bed-32d4-4b6d-8dcb-f11c3c088702
