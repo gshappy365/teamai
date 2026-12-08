@@ -86,9 +86,9 @@ votes:
     last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 5
   wigolo-mcp-map:
-    recalled_count: 13
+    recalled_count: 14
     upvoted_count: 1
-    last_recalled_at: 2026-12-07T09:03:58.886Z
+    last_recalled_at: 2026-12-08T03:04:07.047Z
     last_upvoted_at: 2026-11-16T06:13:42.709Z
     recalled_session_count: 13
   setup-matt-pocock-skills:
@@ -113,9 +113,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-06T08:51:21.276Z
   answer-me-with-html:
-    recalled_count: 2
+    recalled_count: 3
     upvoted_count: 0
-    last_recalled_at: 2026-12-08T02:57:46.943Z
+    last_recalled_at: 2026-12-08T03:04:07.047Z
     recalled_session_count: 2
   grill-me:
     recalled_count: 1
@@ -186,14 +186,23 @@ votes:
     last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 1
   skills123-外部教程接入选型-专题知识库而非技能包-2026-12-07-usmsmf:
-    recalled_count: 4
+    recalled_count: 5
     upvoted_count: 1
-    last_recalled_at: 2026-12-08T02:57:46.943Z
-    recalled_session_count: 1
+    last_recalled_at: 2026-12-08T03:04:07.047Z
     last_upvoted_at: 2026-12-08T03:00:58.490Z
+    recalled_session_count: 1
+  audit/ablation/results:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-08T03:04:07.047Z
+    recalled_session_count: 1
+  audit/inventory:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-08T03:04:07.047Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 48dd8fe8-78f6-4bc0-b583-993720d471b5
   - 39faa667-b9b8-4ce6-a67f-16dd85e0454d
   - 7ca41b23-797a-4035-bfc0-03c44c8a93e4
   - 093ae725-3f78-45db-acb0-8c698eafe11f
@@ -203,3 +212,4 @@ deliveredSyncIds:
   - 14dbbfc6-08b2-4d00-8124-5a675d44a6d6
   - 9c0f7cf6-8d6f-4d14-938f-eba40daf5e4f
   - 43300dc3-fafc-4752-b8b3-47848a4c5e59
+  - c712a57f-a61f-47ee-af52-0fe34fb66db4
