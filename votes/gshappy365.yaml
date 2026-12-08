@@ -24,10 +24,10 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-12T07:35:04.339Z
   first-tree-与-teamai-的分层协同及-context-tree-seed-修复-2026-09-27-2w6ccn:
-    recalled_count: 8
+    recalled_count: 9
     upvoted_count: 0
-    last_recalled_at: 2026-11-17T07:44:18.495Z
-    recalled_session_count: 8
+    last_recalled_at: 2026-12-08T03:30:49.694Z
+    recalled_session_count: 9
   本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2:
     recalled_count: 8
     upvoted_count: 0
@@ -58,19 +58,19 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-10-10T07:46:31.229Z
   WSL2 Ubuntu 整机精简备份与迁移到新发行版实战:
-    recalled_count: 3
+    recalled_count: 4
     upvoted_count: 0
-    last_recalled_at: 2026-12-05T06:08:36.976Z
-    recalled_session_count: 3
+    last_recalled_at: 2026-12-08T03:30:49.694Z
+    recalled_session_count: 4
   teamai-contribute-网络失败后的重试处理-2026-09-15-s86iph:
     recalled_count: 1
     upvoted_count: 0
     last_recalled_at: 2026-09-27T06:39:18.350Z
   first-tree-与三仓库协作的变更路由-2026-09-27-bof5fz:
-    recalled_count: 4
+    recalled_count: 5
     upvoted_count: 0
-    last_recalled_at: 2026-11-17T07:44:18.495Z
-    recalled_session_count: 4
+    last_recalled_at: 2026-12-08T03:30:49.694Z
+    recalled_session_count: 5
   session-notes-2026-10-10-7bffcp:
     recalled_count: 6
     upvoted_count: 0
@@ -104,9 +104,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 16
+    recalled_count: 17
     upvoted_count: 0
-    last_recalled_at: 2026-12-08T02:57:46.943Z
+    last_recalled_at: 2026-12-08T03:30:49.694Z
     recalled_session_count: 8
   show-me:
     recalled_count: 1
@@ -186,9 +186,9 @@ votes:
     last_recalled_at: 2026-12-07T07:00:42.737Z
     recalled_session_count: 1
   skills123-外部教程接入选型-专题知识库而非技能包-2026-12-07-usmsmf:
-    recalled_count: 5
+    recalled_count: 6
     upvoted_count: 1
-    last_recalled_at: 2026-12-08T03:04:07.047Z
+    last_recalled_at: 2026-12-08T03:30:49.694Z
     last_upvoted_at: 2026-12-08T03:00:58.490Z
     recalled_session_count: 1
   audit/ablation/results:
@@ -203,7 +203,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 39faa667-b9b8-4ce6-a67f-16dd85e0454d
   - 7ca41b23-797a-4035-bfc0-03c44c8a93e4
   - 093ae725-3f78-45db-acb0-8c698eafe11f
   - fe933314-d141-42a3-be2d-bd986ce1a74b
@@ -213,3 +212,4 @@ deliveredSyncIds:
   - 9c0f7cf6-8d6f-4d14-938f-eba40daf5e4f
   - 43300dc3-fafc-4752-b8b3-47848a4c5e59
   - c712a57f-a61f-47ee-af52-0fe34fb66db4
+  - 6d3416b4-9dc7-4bd7-9675-aef2afd5b150
