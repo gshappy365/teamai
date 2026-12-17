@@ -27,8 +27,8 @@ votes:
     recalled_count: 13
     upvoted_count: 1
     last_recalled_at: 2026-12-14T07:06:57.900Z
-    recalled_session_count: 11
     last_upvoted_at: 2026-12-13T08:26:13.483Z
+    recalled_session_count: 11
   本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2:
     recalled_count: 9
     upvoted_count: 0
@@ -43,20 +43,20 @@ votes:
     recalled_count: 8
     upvoted_count: 1
     last_recalled_at: 2026-12-14T04:20:47.747Z
-    recalled_session_count: 8
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 8
   teamai-contribute工作流:
     recalled_count: 13
     upvoted_count: 1
     last_recalled_at: 2026-12-14T07:06:57.900Z
-    recalled_session_count: 11
     last_upvoted_at: 2026-12-15T12:25:14.352Z
+    recalled_session_count: 11
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
     recalled_count: 9
     upvoted_count: 1
     last_recalled_at: 2026-12-14T02:57:48.708Z
-    recalled_session_count: 6
     last_upvoted_at: 2026-12-13T08:26:13.483Z
+    recalled_session_count: 6
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
     recalled_count: 9
     upvoted_count: 0
@@ -77,10 +77,10 @@ votes:
     last_recalled_at: 2026-12-14T04:09:59.865Z
     recalled_session_count: 6
   session-notes-2026-10-10-7bffcp:
-    recalled_count: 7
+    recalled_count: 8
     upvoted_count: 0
-    last_recalled_at: 2026-12-08T05:44:45.981Z
-    recalled_session_count: 7
+    last_recalled_at: 2026-12-17T05:07:17.792Z
+    recalled_session_count: 8
   prototype:
     recalled_count: 1
     upvoted_count: 0
@@ -89,8 +89,8 @@ votes:
     recalled_count: 14
     upvoted_count: 1
     last_recalled_at: 2026-12-14T07:51:11.226Z
-    recalled_session_count: 10
     last_upvoted_at: 2026-12-15T12:25:14.352Z
+    recalled_session_count: 10
   wigolo-mcp-map:
     recalled_count: 23
     upvoted_count: 3
@@ -113,8 +113,8 @@ votes:
     recalled_count: 42
     upvoted_count: 3
     last_recalled_at: 2026-12-14T07:51:11.226Z
-    recalled_session_count: 19
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 19
   show-me:
     recalled_count: 3
     upvoted_count: 0
@@ -124,8 +124,8 @@ votes:
     recalled_count: 7
     upvoted_count: 1
     last_recalled_at: 2026-12-14T06:28:46.048Z
-    recalled_session_count: 4
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 4
   grill-me:
     recalled_count: 1
     upvoted_count: 0
@@ -163,14 +163,14 @@ votes:
     recalled_count: 12
     upvoted_count: 2
     last_recalled_at: 2026-12-14T06:28:46.048Z
-    recalled_session_count: 6
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 6
   audit/README:
     recalled_count: 18
     upvoted_count: 2
     last_recalled_at: 2026-12-14T07:04:46.303Z
-    recalled_session_count: 12
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 12
   audit/ablation/rules:
     recalled_count: 6
     upvoted_count: 0
@@ -206,17 +206,16 @@ votes:
     recalled_count: 10
     upvoted_count: 1
     last_recalled_at: 2026-12-14T07:04:46.303Z
-    recalled_session_count: 9
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 9
   audit/inventory:
     recalled_count: 11
     upvoted_count: 1
     last_recalled_at: 2026-12-14T07:51:11.226Z
-    recalled_session_count: 7
     last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 7
 deltas: {}
 deliveredSyncIds:
-  - 14dbbfc6-08b2-4d00-8124-5a675d44a6d6
   - 9c0f7cf6-8d6f-4d14-938f-eba40daf5e4f
   - 43300dc3-fafc-4752-b8b3-47848a4c5e59
   - c712a57f-a61f-47ee-af52-0fe34fb66db4
@@ -226,3 +225,4 @@ deliveredSyncIds:
   - 7eb9d93d-03ae-4436-8a82-37ade7262e39
   - 951543ee-b772-4169-9f88-9874bd2b7c6b
   - ee847f84-2859-4c27-a0d2-720926e45474
+  - 1ce2f183-5f55-46c1-8748-881a7f97bc04
