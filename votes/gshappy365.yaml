@@ -25,9 +25,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-12T07:35:04.339Z
   first-tree-与-teamai-的分层协同及-context-tree-seed-修复-2026-09-27-2w6ccn:
-    recalled_count: 15
+    recalled_count: 16
     upvoted_count: 1
-    last_recalled_at: 2026-12-17T06:18:58.169Z
+    last_recalled_at: 2026-12-17T06:21:51.828Z
     last_upvoted_at: 2026-12-13T08:26:13.483Z
     recalled_session_count: 12
   本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2:
@@ -59,9 +59,9 @@ votes:
     last_upvoted_at: 2026-12-13T08:26:13.483Z
     recalled_session_count: 6
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
-    recalled_count: 10
+    recalled_count: 11
     upvoted_count: 0
-    last_recalled_at: 2026-12-17T06:18:58.169Z
+    last_recalled_at: 2026-12-17T06:21:51.828Z
     recalled_session_count: 10
   WSL2 Ubuntu 整机精简备份与迁移到新发行版实战:
     recalled_count: 7
@@ -210,9 +210,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 12
+    recalled_count: 13
     upvoted_count: 1
-    last_recalled_at: 2026-12-17T06:10:08.721Z
+    last_recalled_at: 2026-12-17T06:21:51.828Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
@@ -220,9 +220,13 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-12-14T08:33:18.336Z
     recalled_session_count: 1
+  wsl-daemon故障速查:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-17T06:21:51.828Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - cb0b893f-9c3b-4333-a2f8-2f9de07bd1aa
   - 618063c7-9fec-467f-b818-dc56f8380c69
   - 7eb9d93d-03ae-4436-8a82-37ade7262e39
   - 951543ee-b772-4169-9f88-9874bd2b7c6b
@@ -232,3 +236,4 @@ deliveredSyncIds:
   - 03f31dac-d7db-49f3-9122-13f12337d0b3
   - fafd205c-0d6f-45ef-9630-8fe9bcc966f9
   - 7b8e8873-aa69-4097-b3dd-5e2e52cb5cb5
+  - 7e63ff5a-3896-4172-833c-695994f1cf60
