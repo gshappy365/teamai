@@ -15,10 +15,10 @@ votes:
     last_recalled_at: 2026-12-14T02:57:48.708Z
     recalled_session_count: 6
   opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk:
-    recalled_count: 7
+    recalled_count: 8
     upvoted_count: 0
-    last_recalled_at: 2026-12-13T08:36:55.992Z
-    recalled_session_count: 7
+    last_recalled_at: 2026-12-17T06:10:08.721Z
+    recalled_session_count: 8
   opentag-codex-运行时缺失代理-2026-09-19-yxs0hw:
     recalled_count: 2
     upvoted_count: 0
@@ -92,11 +92,11 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 10
   wigolo-mcp-map:
-    recalled_count: 23
+    recalled_count: 24
     upvoted_count: 3
-    last_recalled_at: 2026-12-14T07:51:11.226Z
+    last_recalled_at: 2026-12-17T06:10:08.721Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 19
+    recalled_session_count: 20
   setup-matt-pocock-skills:
     recalled_count: 1
     upvoted_count: 0
@@ -160,17 +160,17 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 12
+    recalled_count: 13
     upvoted_count: 2
-    last_recalled_at: 2026-12-14T06:28:46.048Z
+    last_recalled_at: 2026-12-17T06:10:08.721Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 6
+    recalled_session_count: 7
   audit/README:
-    recalled_count: 18
+    recalled_count: 19
     upvoted_count: 2
-    last_recalled_at: 2026-12-14T07:04:46.303Z
+    last_recalled_at: 2026-12-17T06:10:08.721Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 12
+    recalled_session_count: 13
   audit/ablation/rules:
     recalled_count: 6
     upvoted_count: 0
@@ -209,14 +209,13 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 11
+    recalled_count: 12
     upvoted_count: 1
-    last_recalled_at: 2026-12-14T07:51:11.226Z
+    last_recalled_at: 2026-12-17T06:10:08.721Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 7
+    recalled_session_count: 8
 deltas: {}
 deliveredSyncIds:
-  - 9c0f7cf6-8d6f-4d14-938f-eba40daf5e4f
   - 43300dc3-fafc-4752-b8b3-47848a4c5e59
   - c712a57f-a61f-47ee-af52-0fe34fb66db4
   - 6d3416b4-9dc7-4bd7-9675-aef2afd5b150
@@ -226,3 +225,4 @@ deliveredSyncIds:
   - 951543ee-b772-4169-9f88-9874bd2b7c6b
   - ee847f84-2859-4c27-a0d2-720926e45474
   - 1ce2f183-5f55-46c1-8748-881a7f97bc04
+  - cf8b8e3f-7f08-4e7b-a992-d97998e506f1
