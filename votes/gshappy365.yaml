@@ -188,9 +188,9 @@ votes:
     last_recalled_at: 2026-12-13T14:54:31.677Z
     recalled_session_count: 5
   code-review-guide:
-    recalled_count: 5
+    recalled_count: 6
     upvoted_count: 0
-    last_recalled_at: 2026-12-13T05:32:18.168Z
+    last_recalled_at: 2026-12-17T07:21:51.570Z
     recalled_session_count: 2
   agents/triage-labels:
     recalled_count: 2
@@ -210,11 +210,11 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 13
+    recalled_count: 14
     upvoted_count: 1
-    last_recalled_at: 2026-12-17T06:21:51.828Z
+    last_recalled_at: 2026-12-17T07:21:51.570Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 8
+    recalled_session_count: 9
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
     recalled_count: 1
     upvoted_count: 0
@@ -227,7 +227,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 618063c7-9fec-467f-b818-dc56f8380c69
   - 7eb9d93d-03ae-4436-8a82-37ade7262e39
   - 951543ee-b772-4169-9f88-9874bd2b7c6b
   - ee847f84-2859-4c27-a0d2-720926e45474
@@ -237,3 +236,4 @@ deliveredSyncIds:
   - fafd205c-0d6f-45ef-9630-8fe9bcc966f9
   - 7b8e8873-aa69-4097-b3dd-5e2e52cb5cb5
   - 7e63ff5a-3896-4172-833c-695994f1cf60
+  - a1cd1e03-6629-4101-9c66-cf810d97cccc
