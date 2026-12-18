@@ -71,6 +71,7 @@ Keep existing `.prose`, `.prose h2/h3/h4`, and `.prose :is(h2, h3, h4)` rules un
   }
   .band-prose { grid-column: 1; }
   .band-aside { grid-column: 2; margin: 0; }
+  .prose-band[data-band-lead="preamble"] > .band-aside { padding-top: 0px; }
   .prose-band[data-band-lead="h2"] > .band-aside { padding-top: 52px; }
   .prose-band[data-band-lead="h3"] > .band-aside { padding-top: 34px; }
   .prose-band[data-band-lead="h4"] > .band-aside { padding-top: 24px; }
@@ -78,9 +79,11 @@ Keep existing `.prose`, `.prose h2/h3/h4`, and `.prose :is(h2, h3, h4)` rules un
 }
 ```
 
+When `deck.lightOnly === true` and the source HTML does not define `--bg: #f5f4ed`, `applyMarginBands` injects the Kami parchment palette tokens and CJK serif/sans `.prose` rules automatically while keeping source HTML archived untouched.
+
 ## 4. Derived Tier Policy (760px CJK Serif Measure)
 
-Estimate prose height at `16px / 1.85` (`~46` CJK chars/line, `29.6px`/line + heading/list/table heights) and derive tier automatically:
+Estimate prose height at `16px / 1.85` (`~46` CJK chars/line, `29.6px`/line + heading/list/table heights + `500px` per `<figure>`) and derive tier automatically:
 
 | Tier | Estimated prose height | Target card height | Max overhang ratio |
 |---|---|---|---|
@@ -88,9 +91,12 @@ Estimate prose height at `16px / 1.85` (`~46` CJK chars/line, `29.6px`/line + he
 | `M` | `460–940px` | `260–500px` | `1.15x` |
 | `L` | `>= 940px` | `440–780px` (bounded sticky) | `1.0x` |
 
-## 5. Closed `VisualSpec` Data Shapes
+## 5. Closed `VisualSpec` & `MarginDeck` Data Shapes
 
-Each `BandSpec` declares `{ id, startId, kicker, title, caption?, visual }` — no `endId`, no `tier`, no raw HTML:
+A `MarginDeck` declares `{ id, lightOnly, requireProseHash?, preambleBand?, bands }`:
+- `requireProseHash?: boolean`: when `true`, `applyMarginBands` throws if any band (including `preambleBand`) omits `proseHash` or mismatches its band's current prose + `<img alt>` hash.
+- `preambleBand?: { id, proseHash?, kicker, title, caption?, visual }`: optional card paired with pre-first-heading prose blocks (`data-band-lead="preamble"`).
+- Each `BandSpec` declares `{ id, startId, proseHash?, kicker, title, caption?, visual }` (no `endId`, no `tier`, no raw HTML):
 
 - `metric-strip`: `{ kind, items: [{ value, label, tone?: "brand" | "neutral" }], formula? }`
 - `compare-split`: `{ kind, left: { heading, emphasis: "muted" | "brand", points[] }, right: { ... }, verdict? }`
@@ -100,10 +106,27 @@ Each `BandSpec` declares `{ id, startId, kicker, title, caption?, visual }` — 
 - `loop-diagram`: `{ kind, centerLabel, stages: [{ label, detail }], exitRule? }`
 - `case-atlas`: `{ kind, clusters: [{ sector, items: [{ name, proof }] }], programsTitle?, programs? }`
 
-## 6. Reference Implementation (`skills123.cc`)
+## 6. Fact-Checking & Grounding Audit Contract
+
+CSS and Playwright checks validate layout, not truth. Pair every authored deck with three factual accuracy guards:
+
+1. **Layer 1 (`proseHash` build-time lock):** `proseHash` is the first 12 lowercase hex chars of `SHA-256` over `${proseText}\n${imgAlts.join("\n")}` (or `proseText` when `imgAlts` is empty). When `proseHash` is present, any drift in that band's text or `<img alt>` fails `applyMarginBands` with both hashes so the card must be reviewed before re-stamping.
+2. **Layer 2 (Deterministic token grounding):** `report.bands[i]` and `--audit-facts <outDir>` export:
+   `{ index, id, tier, startId, proseHash, proseText, imgAlts, cardText, ungroundedTokens: { english[], numbers[] } }`.
+   `cardText` strips `.mg-kicker`, `<svg>`, and auto-generated `.mg-loop-num` indices before scanning. Any English token (`>= 3` chars) or number (excluding `01`..`09` step indices) not found in that band's own `proseText` + `imgAlts` is listed in `ungroundedTokens`.
+3. **Layer 3 (Independent read-only per-band Critic):** Run a fresh read-only subagent on the exported JSON with strict scope rules (judge each band ONLY against its own `proseText` + `imgAlts`; do not excuse cross-band knowledge):
+
+| Verdict | Meaning | Required action |
+|---|---|---|
+| `SUPPORTED` | Every claim, term, quantifier, and order is grounded in this band's own prose or `<img alt>` | Pass |
+| `CROSS_BAND_LEAK` | Fact/acronym belongs to another section of the article, not this band | Remove or move to the owning band |
+| `OVERSTATEMENT_OR_DRIFT` | Subtle quantifier shift (e.g., "most" -> "all"), inverted sequence, or dropped caveat | Tighten wording to match prose exactly |
+| `UNSUPPORTED_FACT` | Claim, number, or metric not stated anywhere in the band | Delete and replace with grounded prose facts |
+
+## 7. Reference Implementation (`skills123.cc`)
 
 When working inside `skills123.cc`, reuse the existing engine directly instead of re-implementing it:
-- Engine & geometry evaluator: `scripts/margin-bands.mjs`
-- Example 35-band deck: `scripts/founders-playbook-visuals.mjs`
-- Publisher opt-in hook: `scripts/publish-anthropic-playbooks.mjs`
-- Static & E2E verification: `tests/margin-bands.test.mjs`, `tests/founders-playbook.test.mjs`, `scripts/verify-site.mjs --scenario founders-playbook`, `tests/e2e/founders-playbook-margin.test.cjs`
+- Engine, `proseHash` lock, token grounding, and geometry evaluator: `scripts/margin-bands.mjs`
+- Locked decks: `scripts/founders-playbook-visuals.mjs` (35 bands), `scripts/ideas-into-ai-agents-visuals.mjs` (19 bands, `preambleBand` + Kami surface upgrade + 19/19 `SUPPORTED`)
+- Publisher & fact-audit CLI: `scripts/publish-anthropic-playbooks.mjs` (`--audit-facts [outDir]`)
+- Static & E2E verification: `tests/margin-bands.test.mjs`, `tests/founders-playbook.test.mjs`, `tests/ideas-into-ai-agents.test.mjs`, `scripts/verify-site.mjs --scenario <guide-id>`, `tests/e2e/<guide-id>-margin.test.cjs`
