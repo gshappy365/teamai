@@ -21,4 +21,4 @@ jobs:
       - name: Check agent-facing documentation and resources
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/audit/check_docs.py --strict --online
+        run: bash scripts/check.sh --online
