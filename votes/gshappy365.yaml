@@ -1,29 +1,29 @@
 version: 2
 votes:
   opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj:
-    recalled_count: 10
+    recalled_count: 11
     upvoted_count: 0
-    last_recalled_at: 2026-12-14T04:09:59.865Z
+    last_recalled_at: 2026-12-19T09:17:23.107Z
     recalled_session_count: 8
   opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc:
-    recalled_count: 3
+    recalled_count: 4
     upvoted_count: 0
-    last_recalled_at: 2026-12-14T08:33:18.336Z
+    last_recalled_at: 2026-12-19T09:17:23.107Z
     recalled_session_count: 3
   opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn:
-    recalled_count: 7
-    upvoted_count: 0
-    last_recalled_at: 2026-12-14T08:33:18.336Z
-    recalled_session_count: 6
-  opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk:
     recalled_count: 8
     upvoted_count: 0
-    last_recalled_at: 2026-12-17T06:10:08.721Z
+    last_recalled_at: 2026-12-19T09:17:23.107Z
+    recalled_session_count: 6
+  opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk:
+    recalled_count: 9
+    upvoted_count: 0
+    last_recalled_at: 2026-12-19T09:17:23.107Z
     recalled_session_count: 8
   opentag-codex-运行时缺失代理-2026-09-19-yxs0hw:
-    recalled_count: 2
+    recalled_count: 3
     upvoted_count: 0
-    last_recalled_at: 2026-11-12T07:35:04.339Z
+    last_recalled_at: 2026-12-19T09:17:23.107Z
   first-tree-与-teamai-的分层协同及-context-tree-seed-修复-2026-09-27-2w6ccn:
     recalled_count: 16
     upvoted_count: 1
@@ -36,14 +36,14 @@ votes:
     last_recalled_at: 2026-12-08T05:44:45.981Z
     recalled_session_count: 9
   kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24:
-    recalled_count: 8
+    recalled_count: 9
     upvoted_count: 0
-    last_recalled_at: 2026-12-17T06:16:13.371Z
+    last_recalled_at: 2026-12-19T09:17:23.339Z
     recalled_session_count: 7
   git-push-网络容错:
-    recalled_count: 8
+    recalled_count: 9
     upvoted_count: 1
-    last_recalled_at: 2026-12-14T04:20:47.747Z
+    last_recalled_at: 2026-12-19T09:17:23.577Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   teamai-contribute工作流:
@@ -161,21 +161,21 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 14
+    recalled_count: 16
     upvoted_count: 2
-    last_recalled_at: 2026-12-17T06:18:58.169Z
+    last_recalled_at: 2026-12-19T09:17:38.441Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 7
   audit/README:
-    recalled_count: 21
+    recalled_count: 23
     upvoted_count: 2
-    last_recalled_at: 2026-12-17T06:18:58.169Z
+    last_recalled_at: 2026-12-19T09:17:38.441Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 13
   audit/ablation/rules:
-    recalled_count: 6
+    recalled_count: 7
     upvoted_count: 0
-    last_recalled_at: 2026-12-14T03:19:45.320Z
+    last_recalled_at: 2026-12-19T09:17:38.441Z
     recalled_session_count: 6
   README:
     recalled_count: 1
@@ -204,15 +204,15 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 4
   audit/ablation/results:
-    recalled_count: 10
+    recalled_count: 12
     upvoted_count: 1
-    last_recalled_at: 2026-12-14T07:04:46.303Z
+    last_recalled_at: 2026-12-19T09:17:38.441Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 14
+    recalled_count: 19
     upvoted_count: 1
-    last_recalled_at: 2026-12-17T07:21:51.570Z
+    last_recalled_at: 2026-12-19T09:17:38.441Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
@@ -225,9 +225,12 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-12-17T06:21:51.828Z
     recalled_session_count: 1
+  ubuntu-多用户下稳定运行-kimaki-2026-09-26-lhf6lg:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-19T09:17:23.339Z
 deltas: {}
 deliveredSyncIds:
-  - 7eb9d93d-03ae-4436-8a82-37ade7262e39
   - 951543ee-b772-4169-9f88-9874bd2b7c6b
   - ee847f84-2859-4c27-a0d2-720926e45474
   - 1ce2f183-5f55-46c1-8748-881a7f97bc04
@@ -237,3 +240,4 @@ deliveredSyncIds:
   - 7b8e8873-aa69-4097-b3dd-5e2e52cb5cb5
   - 7e63ff5a-3896-4172-833c-695994f1cf60
   - a1cd1e03-6629-4101-9c66-cf810d97cccc
+  - e5160b12-4b0b-4b49-b1fc-28c093773d77
