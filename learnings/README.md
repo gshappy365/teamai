@@ -15,21 +15,11 @@
 | 文件 | 主题 |
 |---|---|
 | `git-push-网络容错.md` | git push 网络失败的处理 |
-| `kimaki-与-teamai-本地配置排障-freellmapi-鉴权和-cli-恢复-2026-09-20-npqw24.md` | freellmapi 鉴权与 CLI 恢复 |
-| `opentag-codex-运行时缺失代理-2026-09-19-yxs0hw.md` | Codex 运行时缺代理 |
-| `opentag-qdr-wsl-claude-provider-failed-零凭证-2026-09-19-7xq3kn.md` | WSL Claude provider 零凭证 |
-| `opentag-websocket-silent-hang-与-session-上下文累积-2026-09-20-evyuaj.md` | WebSocket 挂起与会话上下文累积 |
-| `opentag-wsl-中-codex-代理继承与-computer-离线排障-2026-09-20-6srorc.md` | WSL Codex 代理继承与离线 |
-| `opentag-新-agent-provider-failed-全链排障-2026-09-15-pgjzlk.md` | agent provider failed 全链排障 |
-| `opentag-飞书不回复排障.md` | 飞书不回复 |
-| `wsl-daemon故障速查.md` | WSL daemon 故障速查 |
 
 ### 操作指南
 
 | 文件 | 主题 |
 |---|---|
-| `WSL2 Ubuntu 整机精简备份与迁移到新发行版实战.md` | WSL2 整机备份迁移 |
-| `本地托管-context-tree-搭建与使用指南-2026-09-19-ylq7o2.md` | context-tree 搭建使用 |
 | `teamai-contribute工作流.md` | contribute 工作流 |
 
 ### 流程与经验
