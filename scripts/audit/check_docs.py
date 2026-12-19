@@ -58,6 +58,14 @@ FIRST_PARTY_MARKDOWN = [
 # and links, but their prose is not audited or edited here.
 TEAM_SKILLS = {"show-me", "answer-me-with-html"}
 EXTERNAL_SKILLS = {"last30days", "serenity-skill"}
+# Context budget guardrails (always-on bytes injected into every session).
+# Grandfathered ceilings ratchet existing skills so they cannot grow; any new
+# skill must stay within SKILL_DESC_BUDGET_CHARS.
+SKILL_DESC_BUDGET_CHARS = 400
+SKILL_DESC_GRANDFATHERED = {
+    "guide-margin-infographics": 506,
+}
+ALWAYS_ON_BYTES_BUDGET = 3700
 # Paths that live outside this repository, or that are deliberately examples.
 PATH_ALLOWLIST_PREFIXES = (
     "~",
@@ -434,7 +442,10 @@ def check_ablation_preregistration() -> CheckResult:
     if not rules.is_file():
         result.fail("docs/audit/ablation/rules.md is missing")
         return result
-    frozen_hash = hashlib.sha256(rules.read_bytes()).hexdigest()
+    # Normalize CRLF so Windows checkouts match the LF hash recorded in CI.
+    frozen_hash = hashlib.sha256(
+        rules.read_bytes().replace(b"\r\n", b"\n")
+    ).hexdigest()
     if results.is_file():
         text = results.read_text(encoding="utf-8")
         if frozen_hash not in text:
@@ -442,6 +453,52 @@ def check_ablation_preregistration() -> CheckResult:
                 "docs/audit/ablation/results.md does not record the current rules.md "
                 f"hash ({frozen_hash}); results must be judged against the pre-registered rules"
             )
+    return result
+
+
+def check_context_budget() -> CheckResult:
+    result = CheckResult("context-budget", True)
+    if yaml is None:
+        result.fail("PyYAML is missing: python -m pip install pyyaml")
+        return result
+
+    rule_bytes = 0
+    for rule_md in sorted((ROOT / "rules").rglob("*.md")):
+        rule_bytes += len(rule_md.read_text(encoding="utf-8").encode("utf-8"))
+
+    desc_bytes = 0
+    for skill_md in sorted((ROOT / "skills").glob("*/SKILL.md")):
+        name = skill_md.parent.name
+        text = skill_md.read_text(encoding="utf-8")
+        match = re.match(r"---\n(.*?)\n---\n", text, flags=re.DOTALL)
+        if not match:
+            continue
+        try:
+            frontmatter = yaml.safe_load(match.group(1))
+        except yaml.YAMLError:
+            continue
+        if not isinstance(frontmatter, dict):
+            continue
+        description = frontmatter.get("description")
+        if not isinstance(description, str):
+            continue
+        desc = description.strip()
+        desc_bytes += len(desc.encode("utf-8"))
+        ceiling = SKILL_DESC_GRANDFATHERED.get(name, SKILL_DESC_BUDGET_CHARS)
+        if len(desc) > ceiling:
+            kind = "grandfathered ceiling" if name in SKILL_DESC_GRANDFATHERED else "budget"
+            result.fail(
+                f"{rel(skill_md)}: description is {len(desc)} characters "
+                f"(exceeds {kind} of {ceiling})"
+            )
+
+    total_bytes = rule_bytes + desc_bytes
+    if total_bytes > ALWAYS_ON_BYTES_BUDGET:
+        result.fail(
+            f"always-on context is {total_bytes} bytes "
+            f"(rules={rule_bytes}, skill descriptions={desc_bytes}); "
+            f"exceeds budget of {ALWAYS_ON_BYTES_BUDGET} bytes"
+        )
     return result
 
 
@@ -499,6 +556,7 @@ def main() -> int:
         check_duplicate_paragraphs(),
         check_triage_labels(),
         check_secrets(),
+        check_context_budget(),
         check_ablation_preregistration(),
     ]
     if args.online:

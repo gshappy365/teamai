@@ -9,64 +9,6 @@ repository: https://github.com/mvanhorn/last30days-skill
 author: mvanhorn
 license: MIT
 user-invocable: true
-metadata:
-  openclaw:
-    emoji: "📰"
-    requires:
-      env: []
-      optionalEnv:
-        - SCRAPECREATORS_API_KEY
-        - OPENAI_API_KEY
-        - XAI_API_KEY
-        - X_BEARER_TOKEN
-        - OPENROUTER_API_KEY
-        - PERPLEXITY_API_KEY
-        - PARALLEL_API_KEY
-        - BRAVE_API_KEY
-        - APIFY_API_TOKEN
-        - AUTH_TOKEN
-        - CT0
-        - BSKY_HANDLE
-        - BSKY_APP_PASSWORD
-        - TRUTHSOCIAL_TOKEN
-        - XIAOHONGSHU_API_BASE
-      bins:
-        - node
-        - python3
-    primaryEnv: SCRAPECREATORS_API_KEY
-    files:
-      - "scripts/*"
-      - "references/*"
-    homepage: https://github.com/mvanhorn/last30days-skill
-    tags:
-      - research
-      - deep-research
-      - reddit
-      - x
-      - twitter
-      - youtube
-      - tiktok
-      - instagram
-      - linkedin
-      - hackernews
-      - devto
-      - polymarket
-      - digg
-      - bluesky
-      - truthsocial
-      - xiaohongshu
-      - rednote
-      - trends
-      - recency
-      - news
-      - citations
-      - multi-source
-      - social-media
-      - analysis
-      - web-search
-      - hiring-signals
-      - ai-skill
-      - clawhub
 ---
 
 
@@ -227,35 +169,7 @@ After the response and required citations, stop and wait unless governing instru
 
 ## Security & Permissions
 
-**What this skill does:**
-- Sends search queries to ScrapeCreators API (`api.scrapecreators.com`) for TikTok and Instagram search. With SCRAPECREATORS_API_KEY set, Reddit search queries also go to `api.scrapecreators.com` whenever the free Reddit path returns fewer than 5 items (the default floor; at most one backfill per distinct query, date window, and subreddit set per run, and each backfill is several API calls, roughly 10 at default depth), which spends credits. Set `LAST30DAYS_REDDIT_SC_MIN_ITEMS=0` to send Reddit queries only when the free path returns nothing (see also `LAST30DAYS_REDDIT_BACKEND`)
-- Legacy: Sends search queries to OpenAI's Responses API (`api.openai.com`) for Reddit discovery (fallback if no SCRAPECREATORS_API_KEY)
-- Sends search queries to X/Twitter via the official X API v2 (`api.x.com`, app-only bearer from `X_BEARER_TOKEN`, sent only in the Authorization header; the engine's default X path on a Grok Bot host next to xAI's API), optional user-provided `AUTH_TOKEN`/`CT0` env vars, explicit browser-cookie opt-in (`FROM_BROWSER` or setup consent), xAI's API (`api.x.ai` by default), Xquik's API (`xquik.com` by default), or the official X API v2 via xurl CLI (OAuth2, auto-detected when installed and authenticated)
-- Accepts a host-provided `--x-posts` envelope (a `.json` file of posts the hosting model fetched through its own X connector) as untrusted input: it replaces the engine's X fetch for that run, every row is validated and its citation URL rebuilt from the post id, and no X backend is called
-- Sends search queries to Algolia HN Search API (`hn.algolia.com`) for Hacker News story and comment discovery (free, no auth)
-- dev.to API only on `--devto-tags`/`INCLUDE_SOURCES=devto`
-- Sends search queries to Polymarket Gamma API (`gamma-api.polymarket.com`) for prediction market discovery (free, no auth)
-- Runs `yt-dlp` locally for YouTube search and transcript extraction (no API key, public data)
-- Sends TikTok/Instagram search, YouTube search backfill below the configured floor (default 3; `LAST30DAYS_YT_SC_MIN_ITEMS=0` means empty-only), and transcripts to ScrapeCreators (`api.scrapecreators.com`); keyed calls spend credits (10,000 free, then PAYG).
-- Optionally sends search queries to Brave Search API, Parallel AI API, Perplexity API (`api.perplexity.ai`), or OpenRouter API for web search / synthesis
-- Fetches public Reddit thread data from `reddit.com` for engagement metrics
-- Stores research findings in local SQLite database (watchlist mode only)
-- Saves research briefings as .md files to `LAST30DAYS_MEMORY_DIR` (defaults to `~/Documents/Last30Days`)
-- Generates a local `index.html`, Atom `feed.xml`, and rendered brief pages from saved research when the user asks for the library feed
-- Publishes the library, feed, and referenced briefs to `ht-ml.app` only after explicit opt-in; hosted pages are public by default unless the user chooses password protection
-- Provides `--preflight` as an opt-in permission inspector (config source, planned writes, available sources); it does not read browser-cookie values, write files, or run live research. Do not run it as a required first-run step.
-
-**What this skill does NOT do:**
-- Does not post, like, or modify content on any platform
-- Does not access browser cookies unless explicitly configured or consented (`FROM_BROWSER`, manual X cookies, or setup with `--allow-browser-cookies`); `--preflight` and `--diagnose` do not read browser-cookie values
-- Does not use Codex ChatGPT auth as an OpenAI provider credential
-- Does not share API keys between providers, except the TikTok legacy fallback: when `SCRAPECREATORS_API_KEY` is unset, `APIFY_API_TOKEN` is sent to ScrapeCreators (`get_tiktok_token` in `scripts/lib/env.py`)
-- Does not log, cache, or write API keys to output files
-- Endpoint destinations follow configured provider base URLs; `--preflight` reports active and ignored endpoint overrides without printing secrets
-- Hacker News and Polymarket sources are always available (no API key, no binary dependency)
-- TikTok and Instagram sources require SCRAPECREATORS_API_KEY (10,000 free calls, then PAYG). With the key set, Reddit spends ScrapeCreators credits on search backfill when the free path returns fewer than 5 items (default); `LAST30DAYS_REDDIT_SC_MIN_ITEMS=0` limits that to empty runs, and `LAST30DAYS_REDDIT_BACKEND=scrapecreators` makes ScrapeCreators primary.
-- Agent hosts invoke the slash-command skill contract; if `--agent` appears in the user's slash-command arguments, treat it as skill-level mode guidance, not a Python CLI flag.
-
-**Bundled scripts:** `scripts/last30days.py` (main research engine), `scripts/lib/` (search, enrichment, rendering modules), `scripts/lib/vendor/bird-search/` (vendored X search client, MIT licensed)
-
-Review scripts before first use to verify behavior.
+- **Outbound calls:** queries configured backends (free/keyless: Algolia HN, Polymarket Gamma, `yt-dlp`, public Reddit threads; optional keyed/paid: ScrapeCreators for TikTok/Instagram/backfill, X API v2 / xAI / Xquik / xurl, Brave, Parallel, Perplexity, OpenRouter, legacy OpenAI). Pass `--preflight` to inspect active sources, endpoints, and planned writes without reading secrets or running live queries.
+- **Local writes:** saves `.md` briefs to `LAST30DAYS_MEMORY_DIR` (default `~/Documents/Last30Days`) and watchlist items to local SQLite; generates local library HTML/Atom only on request.
+- **Hard boundaries:** never posts/likes/modifies external platforms; never reads browser cookies without explicit consent/`FROM_BROWSER`; never logs or shares API keys (except the legacy TikTok fallback sending `APIFY_API_TOKEN` when `SCRAPECREATORS_API_KEY` is unset); never publishes to `ht-ml.app` without explicit opt-in and public-link disclosure.
+- **Bundled code:** `scripts/last30days.py`, `scripts/lib/`, `scripts/lib/vendor/bird-search/` (MIT). Review scripts before first use.
