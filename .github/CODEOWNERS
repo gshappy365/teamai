@@ -1,0 +1,6 @@
+# Files that decide what passes, or distribute config to every tool
+/.github/       @gshappy365
+/.claude/       @gshappy365
+/scripts/       @gshappy365
+/teamai.yaml    @gshappy365
+/rules/         @gshappy365
