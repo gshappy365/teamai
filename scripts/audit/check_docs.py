@@ -59,13 +59,10 @@ FIRST_PARTY_MARKDOWN = [
 TEAM_SKILLS = {"show-me", "answer-me-with-html"}
 EXTERNAL_SKILLS = {"last30days", "serenity-skill"}
 # Context budget guardrails (always-on bytes injected into every session).
-# Grandfathered ceilings ratchet existing skills so they cannot grow; any new
-# skill must stay within SKILL_DESC_BUDGET_CHARS.
+# Every skill must stay within SKILL_DESC_BUDGET_CHARS (no grandfathered exemptions).
 SKILL_DESC_BUDGET_CHARS = 400
-SKILL_DESC_GRANDFATHERED = {
-    "guide-margin-infographics": 506,
-}
-ALWAYS_ON_BYTES_BUDGET = 3700
+SKILL_DESC_GRANDFATHERED: dict[str, int] = {}
+ALWAYS_ON_BYTES_BUDGET = 3450
 # Paths that live outside this repository, or that are deliberately examples.
 PATH_ALLOWLIST_PREFIXES = (
     "~",

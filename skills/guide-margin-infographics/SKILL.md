@@ -1,6 +1,6 @@
 ---
 name: guide-margin-infographics
-description: Apply the Kami parchment margin-band infographic layout (248px TOC + 760px left-aligned prose + right-margin S/M/L height-matched cards) to a static HTML reading guide, with proseHash drift locks and independent per-band fact-checking. Use when filling wide-screen reading-page right whitespace with section-paired infographics, adopting the founders-playbook reading layout on another guide, authoring or fact-checking a MarginDeck visual manifest, or auditing margin-band geometry and inline degradation.
+description: Apply Kami parchment margin-band infographics (248px TOC, 760px prose, S/M/L cards) to a static HTML reading guide with proseHash locks and fact-checking. Use when authoring or auditing a MarginDeck layout, filling wide-screen reading whitespace, or checking inline degradation.
 ---
 
 # Guide Margin Infographics

@@ -20,7 +20,7 @@ fi
 failed=()
 
 echo "==> check_docs.py --strict"
-if ! "$PYTHON" scripts/audit/check_docs.py --strict; then
+if ! "$PYTHON" scripts/audit/check_docs.py --strict "$@"; then
   failed+=("check_docs.py --strict")
 fi
 
