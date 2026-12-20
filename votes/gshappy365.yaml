@@ -53,9 +53,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 11
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
-    recalled_count: 10
+    recalled_count: 11
     upvoted_count: 1
-    last_recalled_at: 2026-12-20T01:22:57.095Z
+    last_recalled_at: 2026-12-20T01:28:32.349Z
     last_upvoted_at: 2026-12-13T08:26:13.483Z
     recalled_session_count: 7
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
@@ -111,9 +111,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 44
+    recalled_count: 45
     upvoted_count: 3
-    last_recalled_at: 2026-12-20T01:22:57.095Z
+    last_recalled_at: 2026-12-20T01:28:32.349Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   show-me:
@@ -161,15 +161,15 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 16
+    recalled_count: 17
     upvoted_count: 2
-    last_recalled_at: 2026-12-19T09:17:38.441Z
+    last_recalled_at: 2026-12-20T01:28:32.349Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 7
+    recalled_session_count: 8
   audit/README:
-    recalled_count: 24
+    recalled_count: 25
     upvoted_count: 2
-    last_recalled_at: 2026-12-20T01:22:57.095Z
+    last_recalled_at: 2026-12-20T01:28:32.349Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/ablation/rules:
@@ -210,11 +210,11 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 19
+    recalled_count: 20
     upvoted_count: 1
-    last_recalled_at: 2026-12-19T09:17:38.441Z
+    last_recalled_at: 2026-12-20T01:28:32.349Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 9
+    recalled_session_count: 10
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
     recalled_count: 1
     upvoted_count: 0
@@ -231,7 +231,6 @@ votes:
     last_recalled_at: 2026-12-19T09:17:23.339Z
 deltas: {}
 deliveredSyncIds:
-  - 1ce2f183-5f55-46c1-8748-881a7f97bc04
   - cf8b8e3f-7f08-4e7b-a992-d97998e506f1
   - 03f31dac-d7db-49f3-9122-13f12337d0b3
   - fafd205c-0d6f-45ef-9630-8fe9bcc966f9
@@ -241,3 +240,4 @@ deliveredSyncIds:
   - e5160b12-4b0b-4b49-b1fc-28c093773d77
   - 4d0d6005-bb97-46c2-a569-7acfda31350a
   - e97118f8-9787-4b1a-be46-f9763050410f
+  - f57c97cf-8f30-4e90-ad5a-c40bdcdfad8c
