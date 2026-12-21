@@ -47,17 +47,17 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   teamai-contribute工作流:
-    recalled_count: 17
+    recalled_count: 18
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:28:10.286Z
+    last_recalled_at: 2026-12-21T05:21:07.537Z
     last_upvoted_at: 2026-12-15T12:25:14.352Z
-    recalled_session_count: 12
+    recalled_session_count: 13
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
-    recalled_count: 15
+    recalled_count: 16
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T05:14:04.177Z
+    last_recalled_at: 2026-12-21T05:21:07.537Z
     last_upvoted_at: 2026-12-13T08:26:13.483Z
-    recalled_session_count: 7
+    recalled_session_count: 8
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
     recalled_count: 11
     upvoted_count: 0
@@ -111,11 +111,11 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 53
+    recalled_count: 55
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T05:14:04.177Z
+    last_recalled_at: 2026-12-21T05:21:07.537Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 21
+    recalled_session_count: 22
   show-me:
     recalled_count: 3
     upvoted_count: 0
@@ -161,17 +161,17 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 21
+    recalled_count: 22
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T05:14:04.177Z
+    last_recalled_at: 2026-12-21T05:20:50.690Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 8
+    recalled_session_count: 9
   audit/README:
-    recalled_count: 35
+    recalled_count: 37
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T05:14:04.177Z
+    last_recalled_at: 2026-12-21T05:21:07.537Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 14
+    recalled_session_count: 15
   audit/ablation/rules:
     recalled_count: 7
     upvoted_count: 0
@@ -204,17 +204,17 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 5
   audit/ablation/results:
-    recalled_count: 12
+    recalled_count: 13
     upvoted_count: 1
-    last_recalled_at: 2026-12-19T09:17:38.441Z
-    last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 9
-  audit/inventory:
-    recalled_count: 24
-    upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:23:03.649Z
+    last_recalled_at: 2026-12-21T05:20:50.690Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 10
+  audit/inventory:
+    recalled_count: 26
+    upvoted_count: 1
+    last_recalled_at: 2026-12-21T05:21:07.537Z
+    last_upvoted_at: 2026-12-15T12:25:14.372Z
+    recalled_session_count: 11
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
     recalled_count: 1
     upvoted_count: 0
@@ -246,7 +246,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - e97118f8-9787-4b1a-be46-f9763050410f
   - f57c97cf-8f30-4e90-ad5a-c40bdcdfad8c
   - a1162639-1af8-4f2c-a25c-4005bbfb87bf
   - b22f07fa-1cac-425f-b443-49dd3a106de5
@@ -256,3 +255,4 @@ deliveredSyncIds:
   - 43b795bf-fe4c-42f8-8179-f74c54e06950
   - 50b7b93e-716d-4bda-ae2f-c25f0b84bcc6
   - f77342ca-9339-4b36-8c09-4726258911b1
+  - 6483b99d-bdff-4867-b16f-43b94239e1c4
