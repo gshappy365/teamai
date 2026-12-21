@@ -87,11 +87,11 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-01T10:07:44.530Z
   agents/issue-tracker:
-    recalled_count: 14
+    recalled_count: 15
     upvoted_count: 1
-    last_recalled_at: 2026-12-14T07:51:11.226Z
+    last_recalled_at: 2026-12-21T04:22:36.544Z
     last_upvoted_at: 2026-12-15T12:25:14.352Z
-    recalled_session_count: 10
+    recalled_session_count: 11
   wigolo-mcp-map:
     recalled_count: 29
     upvoted_count: 3
@@ -161,15 +161,15 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 17
+    recalled_count: 19
     upvoted_count: 2
-    last_recalled_at: 2026-12-20T01:28:32.349Z
+    last_recalled_at: 2026-12-21T04:23:03.649Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   audit/README:
-    recalled_count: 29
+    recalled_count: 31
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:17:34.458Z
+    last_recalled_at: 2026-12-21T04:23:03.649Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/ablation/rules:
@@ -188,10 +188,10 @@ votes:
     last_recalled_at: 2026-12-13T14:54:31.677Z
     recalled_session_count: 5
   code-review-guide:
-    recalled_count: 6
+    recalled_count: 8
     upvoted_count: 0
-    last_recalled_at: 2026-12-17T07:21:51.570Z
-    recalled_session_count: 2
+    last_recalled_at: 2026-12-21T04:23:03.649Z
+    recalled_session_count: 3
   agents/triage-labels:
     recalled_count: 2
     upvoted_count: 0
@@ -210,9 +210,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 22
+    recalled_count: 24
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:16:21.285Z
+    last_recalled_at: 2026-12-21T04:23:03.649Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 10
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
@@ -230,13 +230,12 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-12-19T09:17:23.339Z
   claude-code-最佳实践-从提示词转到可检查的-setup-2026-12-21-sy567l:
-    recalled_count: 1
+    recalled_count: 2
     upvoted_count: 0
-    last_recalled_at: 2026-12-21T04:16:21.285Z
+    last_recalled_at: 2026-12-21T04:23:03.649Z
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 7e63ff5a-3896-4172-833c-695994f1cf60
   - a1cd1e03-6629-4101-9c66-cf810d97cccc
   - e5160b12-4b0b-4b49-b1fc-28c093773d77
   - 4d0d6005-bb97-46c2-a569-7acfda31350a
@@ -246,3 +245,4 @@ deliveredSyncIds:
   - b22f07fa-1cac-425f-b443-49dd3a106de5
   - d501c221-3851-4ae3-a3a2-cfc32e605f2c
   - aed8a621-3d18-45b8-97b0-5f3f7ca22f4f
+  - 33fcd322-1955-404b-b11c-99ce28a334d9
