@@ -53,9 +53,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 12
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
-    recalled_count: 14
+    recalled_count: 15
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:25:48.894Z
+    last_recalled_at: 2026-12-21T05:14:04.177Z
     last_upvoted_at: 2026-12-13T08:26:13.483Z
     recalled_session_count: 7
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
@@ -93,9 +93,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 11
   wigolo-mcp-map:
-    recalled_count: 30
+    recalled_count: 31
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:27:20.966Z
+    last_recalled_at: 2026-12-21T05:14:04.177Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   setup-matt-pocock-skills:
@@ -111,9 +111,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 52
+    recalled_count: 53
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:28:10.286Z
+    last_recalled_at: 2026-12-21T05:14:04.177Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   show-me:
@@ -161,15 +161,15 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 20
+    recalled_count: 21
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:25:48.894Z
+    last_recalled_at: 2026-12-21T05:14:04.177Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   audit/README:
-    recalled_count: 34
+    recalled_count: 35
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:28:10.286Z
+    last_recalled_at: 2026-12-21T05:14:04.177Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/ablation/rules:
@@ -246,7 +246,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 4d0d6005-bb97-46c2-a569-7acfda31350a
   - e97118f8-9787-4b1a-be46-f9763050410f
   - f57c97cf-8f30-4e90-ad5a-c40bdcdfad8c
   - a1162639-1af8-4f2c-a25c-4005bbfb87bf
@@ -256,3 +255,4 @@ deliveredSyncIds:
   - 33fcd322-1955-404b-b11c-99ce28a334d9
   - 43b795bf-fe4c-42f8-8179-f74c54e06950
   - 50b7b93e-716d-4bda-ae2f-c25f0b84bcc6
+  - f77342ca-9339-4b36-8c09-4726258911b1
