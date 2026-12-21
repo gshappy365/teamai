@@ -41,21 +41,21 @@ votes:
     last_recalled_at: 2026-12-19T09:17:23.339Z
     recalled_session_count: 7
   git-push-网络容错:
-    recalled_count: 10
+    recalled_count: 11
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:09:29.536Z
+    last_recalled_at: 2026-12-21T04:17:34.458Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   teamai-contribute工作流:
-    recalled_count: 14
+    recalled_count: 15
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:09:29.536Z
+    last_recalled_at: 2026-12-21T04:17:34.458Z
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 12
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
-    recalled_count: 12
+    recalled_count: 13
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:09:29.536Z
+    last_recalled_at: 2026-12-21T04:17:34.458Z
     last_upvoted_at: 2026-12-13T08:26:13.483Z
     recalled_session_count: 7
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
@@ -111,9 +111,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 48
+    recalled_count: 49
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:16:21.285Z
+    last_recalled_at: 2026-12-21T04:17:34.458Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   show-me:
@@ -167,9 +167,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   audit/README:
-    recalled_count: 28
+    recalled_count: 29
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:16:21.285Z
+    last_recalled_at: 2026-12-21T04:17:34.458Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/ablation/rules:
@@ -236,7 +236,6 @@ votes:
     recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - 7b8e8873-aa69-4097-b3dd-5e2e52cb5cb5
   - 7e63ff5a-3896-4172-833c-695994f1cf60
   - a1cd1e03-6629-4101-9c66-cf810d97cccc
   - e5160b12-4b0b-4b49-b1fc-28c093773d77
@@ -246,3 +245,4 @@ deliveredSyncIds:
   - a1162639-1af8-4f2c-a25c-4005bbfb87bf
   - b22f07fa-1cac-425f-b443-49dd3a106de5
   - d501c221-3851-4ae3-a3a2-cfc32e605f2c
+  - aed8a621-3d18-45b8-97b0-5f3f7ca22f4f
