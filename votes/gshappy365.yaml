@@ -41,21 +41,21 @@ votes:
     last_recalled_at: 2026-12-19T09:17:23.339Z
     recalled_session_count: 7
   git-push-网络容错:
-    recalled_count: 11
+    recalled_count: 13
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:17:34.458Z
+    last_recalled_at: 2026-12-21T04:27:20.966Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   teamai-contribute工作流:
-    recalled_count: 15
+    recalled_count: 16
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:17:34.458Z
+    last_recalled_at: 2026-12-21T04:27:20.966Z
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 12
   定位-teamai-内置技能并核对经验贡献分支-2026-09-27-q3vljx:
-    recalled_count: 13
+    recalled_count: 14
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:17:34.458Z
+    last_recalled_at: 2026-12-21T04:25:48.894Z
     last_upvoted_at: 2026-12-13T08:26:13.483Z
     recalled_session_count: 7
   context-tree-seed-phase-1-的-pr-发布与自动审查边界-2026-09-27-649smg:
@@ -87,15 +87,15 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-01T10:07:44.530Z
   agents/issue-tracker:
-    recalled_count: 15
+    recalled_count: 16
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:22:36.544Z
+    last_recalled_at: 2026-12-21T04:26:14.257Z
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 11
   wigolo-mcp-map:
-    recalled_count: 29
+    recalled_count: 30
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:16:21.285Z
+    last_recalled_at: 2026-12-21T04:27:20.966Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   setup-matt-pocock-skills:
@@ -111,9 +111,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 49
+    recalled_count: 51
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:17:34.458Z
+    last_recalled_at: 2026-12-21T04:27:20.966Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   show-me:
@@ -161,15 +161,15 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 19
+    recalled_count: 20
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:23:03.649Z
+    last_recalled_at: 2026-12-21T04:25:48.894Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   audit/README:
-    recalled_count: 31
+    recalled_count: 33
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:23:03.649Z
+    last_recalled_at: 2026-12-21T04:27:20.966Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/ablation/rules:
@@ -234,9 +234,13 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-12-21T04:23:03.649Z
     recalled_session_count: 1
+  开-pr-之后-审查-跟进与合并门槛-2026-12-21-apwu6m:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-21T04:26:14.257Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - a1cd1e03-6629-4101-9c66-cf810d97cccc
   - e5160b12-4b0b-4b49-b1fc-28c093773d77
   - 4d0d6005-bb97-46c2-a569-7acfda31350a
   - e97118f8-9787-4b1a-be46-f9763050410f
@@ -246,3 +250,4 @@ deliveredSyncIds:
   - d501c221-3851-4ae3-a3a2-cfc32e605f2c
   - aed8a621-3d18-45b8-97b0-5f3f7ca22f4f
   - 33fcd322-1955-404b-b11c-99ce28a334d9
+  - 43b795bf-fe4c-42f8-8179-f74c54e06950
