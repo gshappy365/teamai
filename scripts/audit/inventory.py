@@ -36,6 +36,7 @@ SKILL_DIRS = {
     "answer-me-with-html": ("team", "included"),
     "last30days": ("external (MIT, homepage mvanhorn/last30days-skill)", "frontmatter and links only"),
     "serenity-skill": ("external (MIT, author muxu)", "frontmatter and links only"),
+    "socratic-tutor": ("external (MIT, Jane Street agent_skills)", "frontmatter and links only"),
 }
 
 

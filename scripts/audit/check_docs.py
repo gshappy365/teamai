@@ -57,12 +57,13 @@ FIRST_PARTY_MARKDOWN = [
 # Skills owned by this repository. External skills are checked for frontmatter
 # and links, but their prose is not audited or edited here.
 TEAM_SKILLS = {"show-me", "answer-me-with-html"}
-EXTERNAL_SKILLS = {"last30days", "serenity-skill"}
+EXTERNAL_SKILLS = {"last30days", "serenity-skill", "socratic-tutor"}
 # Context budget guardrails (always-on bytes injected into every session).
 # Every skill must stay within SKILL_DESC_BUDGET_CHARS (no grandfathered exemptions).
 SKILL_DESC_BUDGET_CHARS = 400
 SKILL_DESC_GRANDFATHERED: dict[str, int] = {}
-ALWAYS_ON_BYTES_BUDGET = 3450
+# 3450 left 134 bytes of headroom; socratic-tutor's upstream description is 341 bytes.
+ALWAYS_ON_BYTES_BUDGET = 3800
 # Paths that live outside this repository, or that are deliberately examples.
 PATH_ALLOWLIST_PREFIXES = (
     "~",

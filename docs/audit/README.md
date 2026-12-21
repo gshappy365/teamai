@@ -24,10 +24,10 @@ sentences; headings and fenced code are not statements. "Always-on bytes" is
 only the rules injected into every session plus the skill descriptions in every
 skill listing. Docs and learnings are on demand and cost nothing when unused.
 
-Excluded: the bodies and support files of `last30days` and `serenity-skill`
-(external MIT skills; frontmatter and links are still checked), on-demand skill
-assets/scripts/references, `sessions/`, `stats/`, `members/`, `teamai.yaml`
-(configuration), and `docs/audit/` itself.
+Excluded: the bodies and support files of `last30days`, `serenity-skill`, and
+`socratic-tutor` (external MIT skills; frontmatter and links are still checked),
+on-demand skill assets/scripts/references, `sessions/`, `stats/`, `members/`,
+`teamai.yaml` (configuration), and `docs/audit/` itself.
 
 Every unit is classified in the CSV ledgers. A unit is **A** when an executable
 artifact already expresses it (a byte-identical file, a command whose syntax is
