@@ -93,9 +93,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 10
   wigolo-mcp-map:
-    recalled_count: 28
+    recalled_count: 29
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:12:59.841Z
+    last_recalled_at: 2026-12-21T04:16:21.285Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   setup-matt-pocock-skills:
@@ -111,9 +111,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 47
+    recalled_count: 48
     upvoted_count: 3
-    last_recalled_at: 2026-12-21T04:12:59.841Z
+    last_recalled_at: 2026-12-21T04:16:21.285Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 21
   show-me:
@@ -167,9 +167,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 8
   audit/README:
-    recalled_count: 27
+    recalled_count: 28
     upvoted_count: 2
-    last_recalled_at: 2026-12-21T04:12:59.841Z
+    last_recalled_at: 2026-12-21T04:16:21.285Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/ablation/rules:
@@ -210,9 +210,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 9
   audit/inventory:
-    recalled_count: 21
+    recalled_count: 22
     upvoted_count: 1
-    last_recalled_at: 2026-12-21T04:12:59.841Z
+    last_recalled_at: 2026-12-21T04:16:21.285Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 10
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
@@ -229,9 +229,13 @@ votes:
     recalled_count: 1
     upvoted_count: 0
     last_recalled_at: 2026-12-19T09:17:23.339Z
+  claude-code-最佳实践-从提示词转到可检查的-setup-2026-12-21-sy567l:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-21T04:16:21.285Z
+    recalled_session_count: 1
 deltas: {}
 deliveredSyncIds:
-  - fafd205c-0d6f-45ef-9630-8fe9bcc966f9
   - 7b8e8873-aa69-4097-b3dd-5e2e52cb5cb5
   - 7e63ff5a-3896-4172-833c-695994f1cf60
   - a1cd1e03-6629-4101-9c66-cf810d97cccc
@@ -241,3 +245,4 @@ deliveredSyncIds:
   - f57c97cf-8f30-4e90-ad5a-c40bdcdfad8c
   - a1162639-1af8-4f2c-a25c-4005bbfb87bf
   - b22f07fa-1cac-425f-b443-49dd3a106de5
+  - d501c221-3851-4ae3-a3a2-cfc32e605f2c
