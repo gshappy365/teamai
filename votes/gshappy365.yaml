@@ -87,15 +87,15 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-01T10:07:44.530Z
   agents/issue-tracker:
-    recalled_count: 17
+    recalled_count: 18
     upvoted_count: 1
-    last_recalled_at: 2026-12-25T23:00:00.004Z
+    last_recalled_at: 2027-01-01T10:18:19.648Z
     last_upvoted_at: 2026-12-15T12:25:14.352Z
     recalled_session_count: 12
   wigolo-mcp-map:
-    recalled_count: 32
+    recalled_count: 33
     upvoted_count: 3
-    last_recalled_at: 2026-12-24T05:43:19.138Z
+    last_recalled_at: 2027-01-01T10:18:19.648Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 22
   setup-matt-pocock-skills:
@@ -111,9 +111,9 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 60
+    recalled_count: 61
     upvoted_count: 3
-    last_recalled_at: 2026-12-24T05:46:41.678Z
+    last_recalled_at: 2027-01-01T10:18:19.648Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 25
   show-me:
@@ -161,9 +161,9 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 30
+    recalled_count: 31
     upvoted_count: 2
-    last_recalled_at: 2026-12-25T23:00:00.004Z
+    last_recalled_at: 2027-01-01T10:18:19.648Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/README:
@@ -210,9 +210,9 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/inventory:
-    recalled_count: 38
+    recalled_count: 39
     upvoted_count: 1
-    last_recalled_at: 2026-12-25T23:00:00.004Z
+    last_recalled_at: 2027-01-01T10:18:19.648Z
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 16
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
@@ -246,7 +246,6 @@ votes:
     recalled_session_count: 2
 deltas: {}
 deliveredSyncIds:
-  - 33fcd322-1955-404b-b11c-99ce28a334d9
   - 43b795bf-fe4c-42f8-8179-f74c54e06950
   - 50b7b93e-716d-4bda-ae2f-c25f0b84bcc6
   - f77342ca-9339-4b36-8c09-4726258911b1
@@ -256,3 +255,4 @@ deliveredSyncIds:
   - c2df25da-c3f3-45a2-bb4b-c8fd31a5a93f
   - 05b73ade-0f7c-4ebc-b02e-119aa4e6fade
   - baf7b62d-9d63-49a9-9933-3dc1754f842d
+  - 5e83b51e-7ffb-4bd1-818a-7f2486ec8862
