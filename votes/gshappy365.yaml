@@ -87,17 +87,17 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-01T10:07:44.530Z
   agents/issue-tracker:
-    recalled_count: 18
-    upvoted_count: 1
-    last_recalled_at: 2027-01-01T10:18:19.648Z
-    last_upvoted_at: 2026-12-15T12:25:14.352Z
-    recalled_session_count: 12
+    recalled_count: 19
+    upvoted_count: 2
+    last_recalled_at: 2027-01-01T10:25:33.926Z
+    last_upvoted_at: 2027-01-01T10:53:29.335Z
+    recalled_session_count: 14
   wigolo-mcp-map:
-    recalled_count: 33
-    upvoted_count: 3
-    last_recalled_at: 2027-01-01T10:18:19.648Z
-    last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 22
+    recalled_count: 34
+    upvoted_count: 4
+    last_recalled_at: 2027-01-01T10:25:33.926Z
+    last_upvoted_at: 2027-01-01T10:53:29.335Z
+    recalled_session_count: 24
   setup-matt-pocock-skills:
     recalled_count: 1
     upvoted_count: 0
@@ -111,11 +111,11 @@ votes:
     upvoted_count: 0
     last_recalled_at: 2026-11-03T08:15:35.279Z
   adr/0001-迁移到-teamai-cli-user-scope:
-    recalled_count: 61
-    upvoted_count: 3
-    last_recalled_at: 2027-01-01T10:18:19.648Z
-    last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 25
+    recalled_count: 62
+    upvoted_count: 4
+    last_recalled_at: 2027-01-01T10:25:33.926Z
+    last_upvoted_at: 2027-01-01T10:53:29.335Z
+    recalled_session_count: 27
   show-me:
     recalled_count: 3
     upvoted_count: 0
@@ -161,11 +161,11 @@ votes:
     last_recalled_at: 2026-12-13T08:41:33.050Z
     recalled_session_count: 4
   adr/0002-enforce-agent-facing-docs:
-    recalled_count: 31
-    upvoted_count: 2
-    last_recalled_at: 2027-01-01T10:18:19.648Z
-    last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 14
+    recalled_count: 32
+    upvoted_count: 3
+    last_recalled_at: 2027-01-01T10:25:33.926Z
+    last_upvoted_at: 2027-01-01T10:53:29.335Z
+    recalled_session_count: 16
   audit/README:
     recalled_count: 48
     upvoted_count: 2
@@ -210,11 +210,11 @@ votes:
     last_upvoted_at: 2026-12-15T12:25:14.372Z
     recalled_session_count: 14
   audit/inventory:
-    recalled_count: 39
-    upvoted_count: 1
-    last_recalled_at: 2027-01-01T10:18:19.648Z
-    last_upvoted_at: 2026-12-15T12:25:14.372Z
-    recalled_session_count: 16
+    recalled_count: 40
+    upvoted_count: 2
+    last_recalled_at: 2027-01-01T10:25:33.926Z
+    last_upvoted_at: 2027-01-01T10:53:29.335Z
+    recalled_session_count: 18
   teamai-在-wsl-上的-agent-适配认知-2026-12-07-et0p7i:
     recalled_count: 3
     upvoted_count: 0
@@ -246,7 +246,6 @@ votes:
     recalled_session_count: 2
 deltas: {}
 deliveredSyncIds:
-  - 43b795bf-fe4c-42f8-8179-f74c54e06950
   - 50b7b93e-716d-4bda-ae2f-c25f0b84bcc6
   - f77342ca-9339-4b36-8c09-4726258911b1
   - 6483b99d-bdff-4867-b16f-43b94239e1c4
@@ -256,3 +255,4 @@ deliveredSyncIds:
   - 05b73ade-0f7c-4ebc-b02e-119aa4e6fade
   - baf7b62d-9d63-49a9-9933-3dc1754f842d
   - 5e83b51e-7ffb-4bd1-818a-7f2486ec8862
+  - 7d7477e5-5220-4e2c-95f8-59b11b165692
