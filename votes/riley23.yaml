@@ -1,0 +1,30 @@
+version: 2
+votes:
+  audit/inventory:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-23T23:29:16.110Z
+    recalled_session_count: 1
+  audit/README:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-23T23:29:16.110Z
+    recalled_session_count: 1
+  adr/0001-迁移到-teamai-cli-user-scope:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-23T23:29:16.110Z
+    recalled_session_count: 1
+  git-push-网络容错:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-23T23:29:16.110Z
+    recalled_session_count: 1
+  audit/ablation/results:
+    recalled_count: 1
+    upvoted_count: 0
+    last_recalled_at: 2026-12-23T23:29:16.110Z
+    recalled_session_count: 1
+deltas: {}
+deliveredSyncIds:
+  - 05f0ac87-3cd6-42b8-be32-69f0a3511630
